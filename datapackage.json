@@ -1,0 +1,477 @@
+{
+  "profile": "tabular-data-package",
+  "name": "small-hotels-europe-open-data",
+  "title": "What 2,036 small hotels in Europe say on their own websites",
+  "description": "Structured open dataset of parking, breakfast, dog fees, lifts, wheelchair rooms, check-in hours, pools, and in-room wellness read directly from 25,567 pages of 2,036 European small hotels' own websites (23 to 25 Dec 2026), plus 36 winter 2027 ski and spa towns.",
+  "version": "2026.12",
+  "homepage": "https://founden-bot.github.io/small-hotels-europe-open-data/",
+  "id": "https://doi.org/10.5281/zenodo.25645396",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Boutiqo",
+      "path": "https://boutiqo.co",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "boutique hotels",
+    "small hotels",
+    "Europe",
+    "hotel parking",
+    "hotel breakfast",
+    "dog friendly hotels",
+    "accessibility",
+    "ski towns",
+    "winter 2027",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "hotels",
+      "path": "hotels.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/hotels.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per hotel (2,036 small and boutique hotels across 60 European cities) with website-verified parking, breakfast, dog fees, lift, wheelchair room, check-in, pool, in-room wellness, and Boutiqo page URL.",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "website",
+            "type": "string"
+          },
+          {
+            "name": "pages_read",
+            "type": "string"
+          },
+          {
+            "name": "parking",
+            "type": "string"
+          },
+          {
+            "name": "parking_price",
+            "type": "string"
+          },
+          {
+            "name": "parking_currency",
+            "type": "string"
+          },
+          {
+            "name": "parking_unit",
+            "type": "string"
+          },
+          {
+            "name": "breakfast",
+            "type": "string"
+          },
+          {
+            "name": "breakfast_price",
+            "type": "string"
+          },
+          {
+            "name": "breakfast_currency",
+            "type": "string"
+          },
+          {
+            "name": "pets",
+            "type": "string"
+          },
+          {
+            "name": "dog_fee",
+            "type": "string"
+          },
+          {
+            "name": "dog_fee_currency",
+            "type": "string"
+          },
+          {
+            "name": "dog_fee_unit",
+            "type": "string"
+          },
+          {
+            "name": "lift",
+            "type": "string"
+          },
+          {
+            "name": "air_conditioning",
+            "type": "string"
+          },
+          {
+            "name": "check_in_from",
+            "type": "string"
+          },
+          {
+            "name": "check_out_by",
+            "type": "string"
+          },
+          {
+            "name": "late_arrival",
+            "type": "string"
+          },
+          {
+            "name": "luggage_storage",
+            "type": "string"
+          },
+          {
+            "name": "children",
+            "type": "string"
+          },
+          {
+            "name": "cancellation",
+            "type": "string"
+          },
+          {
+            "name": "in_room_wellness",
+            "type": "string"
+          },
+          {
+            "name": "pool",
+            "type": "string"
+          },
+          {
+            "name": "wheelchair",
+            "type": "string"
+          },
+          {
+            "name": "connecting_rooms",
+            "type": "string"
+          },
+          {
+            "name": "adults_only",
+            "type": "string"
+          },
+          {
+            "name": "whole_hotel",
+            "type": "string"
+          },
+          {
+            "name": "meeting_room",
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "claims",
+      "path": "claims.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/claims.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "One row per verified claim (13,455 rows) with plain-English statement, price/currency/unit, source website, source path, source language, and read date (2026-12-23 to 2026-12-25).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "topic",
+            "type": "string"
+          },
+          {
+            "name": "answer",
+            "type": "string"
+          },
+          {
+            "name": "statement",
+            "type": "string"
+          },
+          {
+            "name": "price",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "price_unit",
+            "type": "string"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "source_path",
+            "type": "string"
+          },
+          {
+            "name": "source_language",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "city_index",
+      "path": "city_index.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/city_index.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "City-level counts, medians, and quartiles (Q1/Q3) for parking, breakfast, and dog fees across all 60 European cities.",
+      "schema": {
+        "fields": [
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "hotels_read",
+            "type": "string"
+          },
+          {
+            "name": "parking_priced",
+            "type": "string"
+          },
+          {
+            "name": "parking_currency",
+            "type": "string"
+          },
+          {
+            "name": "parking_median",
+            "type": "string"
+          },
+          {
+            "name": "parking_q1",
+            "type": "string"
+          },
+          {
+            "name": "parking_q3",
+            "type": "string"
+          },
+          {
+            "name": "parking_free",
+            "type": "string"
+          },
+          {
+            "name": "parking_none",
+            "type": "string"
+          },
+          {
+            "name": "breakfast_priced",
+            "type": "string"
+          },
+          {
+            "name": "breakfast_currency",
+            "type": "string"
+          },
+          {
+            "name": "breakfast_median",
+            "type": "string"
+          },
+          {
+            "name": "breakfast_q1",
+            "type": "string"
+          },
+          {
+            "name": "breakfast_q3",
+            "type": "string"
+          },
+          {
+            "name": "breakfast_included",
+            "type": "string"
+          },
+          {
+            "name": "dogs_yes",
+            "type": "string"
+          },
+          {
+            "name": "dogs_no",
+            "type": "string"
+          },
+          {
+            "name": "dog_fee_priced",
+            "type": "string"
+          },
+          {
+            "name": "dog_fee_currency",
+            "type": "string"
+          },
+          {
+            "name": "dog_fee_median",
+            "type": "string"
+          },
+          {
+            "name": "lift_yes",
+            "type": "string"
+          },
+          {
+            "name": "lift_no",
+            "type": "string"
+          },
+          {
+            "name": "air_conditioning_yes",
+            "type": "string"
+          },
+          {
+            "name": "arrive_any_hour",
+            "type": "string"
+          },
+          {
+            "name": "in_room_wellness",
+            "type": "string"
+          },
+          {
+            "name": "pool",
+            "type": "string"
+          },
+          {
+            "name": "wheelchair_room",
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ski_spa_towns_2027",
+      "path": "ski_spa_towns_2027.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/ski_spa_towns_2027.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "36 European alpine ski villages and thermal spa towns for winter 2027: altitude, highest lift, piste km, season end date, rail station access, airport transfer time, and public baths.",
+      "schema": {
+        "fields": [
+          {
+            "name": "town",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "ski_area",
+            "type": "string"
+          },
+          {
+            "name": "village_m",
+            "type": "string"
+          },
+          {
+            "name": "top_m",
+            "type": "string"
+          },
+          {
+            "name": "piste_km",
+            "type": "string"
+          },
+          {
+            "name": "lifts_until",
+            "type": "string"
+          },
+          {
+            "name": "station",
+            "type": "string"
+          },
+          {
+            "name": "station_in_town",
+            "type": "string"
+          },
+          {
+            "name": "airport",
+            "type": "string"
+          },
+          {
+            "name": "airport_minutes",
+            "type": "string"
+          },
+          {
+            "name": "car_free",
+            "type": "string"
+          },
+          {
+            "name": "public_bath",
+            "type": "string"
+          },
+          {
+            "name": "events_2027",
+            "type": "string"
+          },
+          {
+            "name": "sources",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
