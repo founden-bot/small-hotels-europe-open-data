@@ -12,6 +12,16 @@ Two nights of hotel parking plus breakfast for two people ranges from **€264 i
 - **Direct CSV (42 cities with at least one median price):** [`hotel-weekend-costs.csv`](https://boutiqo.co/hotel-weekend-costs/data.csv)
 - **Shareable vertical maps (1000x1500 PNG):** [EN](https://boutiqo.co/hotel-weekend-costs/picture/tall-en) · [DE](https://boutiqo.co/hotel-weekend-costs/picture/tall-de) · [FR](https://boutiqo.co/hotel-weekend-costs/picture/tall-fr) · [NL](https://boutiqo.co/hotel-weekend-costs/picture/tall-nl)
 
+## 2027 Major European Events: Live Room-Availability Guides
+
+Companion live guides on [Boutiqo](https://boutiqo.co) tracking hotel room scarcity ahead of Europe's tightest 2027 event dates (checked Dec 25-26, 2026):
+
+- **Six Nations 2027 (all 15 match weekends):** Cardiff down to 23 hotels for Wales v England (Mar 5-7) and 27 for Wales v Ireland (Feb 19-21); Dublin down to 96 for Ireland v France on St Patrick's Festival weekend (Mar 12-14). [Full 15-match table & open stays](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend)
+- **Total Solar Eclipse 2027 in Spain (Aug 2, 2027):** 26 towns on the path of totality from Ceuta and Tarifa (4m 39s-4m 49s) to Cadiz, Jerez, Ronda, and Malaga. [Full 26-town totality & room table](https://boutiqo.co/events/solar-eclipse-2027-spain)
+- **Ryder Cup 2027 at Adare Manor (Sept 16-20):** Only 5 hotels left across 20 surrounding Irish towns (plus 94 homes and apartments). [20-town rail & room guide](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay)
+- **The Open 2027 at St Andrews (July 14-19):** 1 hotel left in Fife (10 km south of St Andrews), 2 in Dundee, and 1 in Perth across 22 towns. [22-town room guide](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay)
+- **Eurovision 2027 in Burgas (May 2027):** Burgas and nearby Black Sea coast hotel & apartment counts. [Burgas & coast room guide](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay)
+
 ## What it shows
 
 - **Parking:** half of the 493 hotels that state a price in euro ask €25 or less a night. 591 more say they have parking and give no price.
