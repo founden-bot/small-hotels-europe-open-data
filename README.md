@@ -2,6 +2,16 @@
 
 What small hotels charge for parking, breakfast and dogs, and whether they have a lift, a room for a wheelchair, a pool or a hot tub in the room. For 2,036 small and boutique hotels in 60 European cities, read on 25,567 pages of the hotels' own websites on 23 to 25 December 2026. Also: 36 ski and spa towns in the Alps and around them for winter 2027.
 
+## 2027 European Hotel City Tax Rates (30 Cities, Effective 1 January 2027)
+
+Official 2027 municipal hotel tourist tax rules verified on 26 December 2026 across 30 major European city-break destinations, paired with median boutique hotel parking and breakfast costs from our 2,036-hotel audit (`city_taxes_2027.csv`):
+
+- **Biggest 2027 tax rises:** Amsterdam rises from 12.5% to **16%** of the net room rate on 1 January 2027 (EUR 105.60 tax on a 3-night EUR 220/night stay); Vienna rises from 5% to **8%** on 1 July 2027; Salzburg rises to **EUR 4.05** in January and **EUR 4.65** in May 2027; Edinburgh applies its **5%** Visitor Levy (capped at 5 nights); Krakow introduces **PLN 5** (~EUR 1.15)/night on 1 January 2027.
+- **Highest flat per-person rates (4-star):** Paris **EUR 8.45**/adult/night, Barcelona **EUR 8.40**/adult/night, Rome **EUR 7.50**, Florence **EUR 7.00**, Bologna up to **EUR 7.00**.
+- **Seven zero-tax capitals (EUR 0 statutory city tax):** London, Dublin, Madrid, Munich, Copenhagen, Stockholm, and Zurich (optional CHF 3.50 hospitality fee).
+- **Interactive 5-language 2027 City Tax & Extras Calculators:** [English](https://boutiqo.co/europe-hotel-tax-calculator?utm_source=github&utm_medium=open-data&utm_campaign=city-taxes-2027) · [Deutsch](https://boutiqo.co/de/hotelsteuer-rechner?utm_source=github&utm_medium=open-data&utm_campaign=city-taxes-2027) · [Français](https://boutiqo.co/fr/calculateur-taxe-sejour?utm_source=github&utm_medium=open-data&utm_campaign=city-taxes-2027) · [Nederlands](https://boutiqo.co/nl/toeristenbelasting-hotel-rekenhulp?utm_source=github&utm_medium=open-data&utm_campaign=city-taxes-2027) · [Español](https://boutiqo.co/es/calculadora-tasa-turistica?utm_source=github&utm_medium=open-data&utm_campaign=city-taxes-2027)
+- **January & Q1 2027 Boutique City Breaks (`january_q1_2027_city_breaks.csv`, 119 curated stays):** Filter by verified in-room hot tub or sauna, indoor heated pool, quiet quarter, and dated weekend availability on [Boutiqo January 2027](https://boutiqo.co/january-2027?utm_source=github&utm_medium=open-data&utm_campaign=january-q1-2027) and [Valentine's Weekend 2027 (Feb 12-15)](https://boutiqo.co/valentines-2027?utm_source=github&utm_medium=open-data&utm_campaign=january-q1-2027).
+
 ## Interactive 25-City European Hotel Weekend Cost Map (4 Languages)
 
 ![What a hotel weekend costs on top of the room across 25 European cities](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/weekend-costs-europe-2027-wide-en.png)
