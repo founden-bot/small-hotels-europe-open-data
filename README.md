@@ -2,6 +2,16 @@
 
 What small hotels charge for parking, breakfast and dogs, and whether they have a lift, a room for a wheelchair, a pool or a hot tub in the room. For 2,036 small and boutique hotels in 60 European cities, read on 25,567 pages of the hotels' own websites on 23 to 25 December 2026. Also: 36 ski and spa towns in the Alps and around them for winter 2027.
 
+## Interactive 25-City European Hotel Weekend Cost Map (4 Languages)
+
+![What a hotel weekend costs on top of the room across 25 European cities](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/weekend-costs-europe-2027-wide-en.png)
+
+Two nights of hotel parking plus breakfast for two people ranges from **€264 in Copenhagen** and **€246 in London** down to **€100 in Budapest** and **€108 in Dublin** (medians across small hotels stating each price on their own website, converted at ECB reference rates of 24 Dec 2026):
+
+- **Interactive map & calculator:** [English](https://boutiqo.co/hotel-weekend-costs) · [Deutsch](https://boutiqo.co/de/hotelwochenende-kosten) · [Français](https://boutiqo.co/fr/cout-week-end-hotel) · [Nederlands](https://boutiqo.co/nl/kosten-hotelweekend)
+- **Direct CSV (42 cities with at least one median price):** [`hotel-weekend-costs.csv`](https://boutiqo.co/hotel-weekend-costs/data.csv)
+- **Shareable vertical maps (1000x1500 PNG):** [EN](https://boutiqo.co/hotel-weekend-costs/picture/tall-en) · [DE](https://boutiqo.co/hotel-weekend-costs/picture/tall-de) · [FR](https://boutiqo.co/hotel-weekend-costs/picture/tall-fr) · [NL](https://boutiqo.co/hotel-weekend-costs/picture/tall-nl)
+
 ## What it shows
 
 - **Parking:** half of the 493 hotels that state a price in euro ask €25 or less a night. 591 more say they have parking and give no price.
