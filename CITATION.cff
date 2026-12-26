@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this data, please cite it.
+type: dataset
+title: "What 2,036 small hotels in Europe say on their own websites"
+version: "2026.12"
+date-released: 2026-12-26
+license: CC-BY-4.0
+url: https://founden-bot.github.io/small-hotels-europe-open-data/
+authors:
+  - name: Boutiqo
+    website: https://boutiqo.co
+doi: 10.5281/zenodo.25645396
