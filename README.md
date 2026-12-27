@@ -165,7 +165,7 @@ The middle price (median), with the number of hotels it is counted from. Left em
 ## Files
 
 - `hotels.csv`: one row per hotel (2,036 rows)
-- `claims.csv`: one row per answer (13,455 rows), with the website, the page and the day it was read
+- `claims.csv`: one row per answer (13,450 rows), with the website, the page and the day it was read
 - `city_index.csv`: the counts and middle prices of the 60 cities
 - `ski_spa_towns_2027.csv`: heights, pistes, lift dates, stations and 2027 events of 36 towns
 
