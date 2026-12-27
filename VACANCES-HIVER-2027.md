@@ -1,0 +1,71 @@
+# Vacances d'hiver 2027 : 51 hôtels dans les villes d'Europe avec une seule chambre pour cinq
+
+**Le 27 décembre 2026, nous avons trouvé 51 hôtels dans 28 villes et lieux d'Europe qui avaient, du 15 au 18 février 2027, une seule chambre, suite ou appartement pour deux adultes et trois enfants (10, 7 et 4 ans).**
+
+Ces jours-là, les zones A et C sont en vacances d'hiver ; la zone B commence le 20 février. Source : calendrier du ministère de l'Éducation nationale.
+
+- Le plus de choix : Florence (5), Paris (5), Athènes (3), Budapest (3).
+- 20 de ces hébergements n'ont pas besoin d'un canapé-lit : chacun a un vrai lit.
+- 23 ont plus d'une chambre à coucher.
+
+La liste avec ces nuits et les liens de réservation : **https://boutiqo.co/fr/chambres-familiales-cinq-personnes?checkin=2027-02-15&checkout=2027-02-18&adults=2&kids=10-7-4#rooms**.
+
+| Lieu | Hôtel | Hébergement | Lits |
+|---|---|---|---|
+| Amsterdam | [Backstage Hotel Amsterdam](https://boutiqo.co/stays/backstage-hotel-amsterdam-amsterdam) | Family Room (5 Adults), 28 m² | 5 lits simples |
+| Athènes | [NLH MONASTIRAKI - Neighborhood Lifestyle Hotels](https://boutiqo.co/stays/nlh-monastiraki-neighborhood-lifestyle-hotels-athens) | Deluxe Family Suite, 43 m² | 1 lit double, 3 canapés-lits |
+| Athènes | [The Modernist Athens](https://boutiqo.co/stays/the-modernist-athens-athens) | Family, 54 m² | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Athènes | [Trendy Hotel by Athens Prime Hotels](https://boutiqo.co/stays/trendy-hotel-by-athens-prime-hotels-athens) | Family Room, 40 m² | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Barcelone | [Hotel Boutique La Pau](https://boutiqo.co/stays/hotel-boutique-la-pau-barcelona) | Family Junior Suite, 78 m² | 2 lits doubles, 2 canapés-lits |
+| Barcelone | [Hotel El Palace Barcelona](https://boutiqo.co/stays/hotel-el-palace-barcelona-barcelona) | Family Suite, 100 m² | 1 lit simple, 2 lits doubles, 2 canapés-lits |
+| Bath | [Lady Margaret's](https://boutiqo.co/stays/lady-margaret-s-bath) | Five-Bedroom House, 140 m², 5 chambres à coucher | 4 lits simples, 4 lits doubles |
+| Bath | [The Paragon Townhouse](https://boutiqo.co/stays/the-paragon-townhouse-bath) | Four-Bedroom House, 140 m², 4 chambres à coucher | 6 lits simples, 1 lit double, 2 canapés-lits |
+| Berlin | [Hotel Transit Loft Berlin](https://boutiqo.co/stays/hotel-transit-loft-berlin-berlin) | Quintuple Room, 22 m² | 5 lits simples |
+| Bologne | [I Portici Hotel](https://boutiqo.co/stays/i-portici-hotel-bologna) | Imperial Suite with Terrace, 160 m², 2 chambres à coucher | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Budapest | [Gold Hotel Budapest](https://boutiqo.co/stays/gold-hotel-budapest-budapest) | Budget Family Apartment - Annex (5 adults), 50 m², 2 chambres à coucher | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Budapest | [Smart Hotel Budapest](https://boutiqo.co/stays/smart-hotel-budapest-budapest) | Economy apartment in side building, 50 m², 2 chambres à coucher | 3 lits doubles |
+| Budapest | [The Amberlyn Suite Hotel](https://boutiqo.co/stays/the-amberlyn-suite-hotel-budapest) | Superior Apartment, 64 m², 2 chambres à coucher | 2 lits doubles, 1 canapé-lit |
+| Dubrovnik | [Royal Palm Hotel](https://boutiqo.co/stays/royal-palm-hotel-dubrovnik) | Superior King Suite with Balcony, 68 m² | 2 lits doubles, 1 canapé-lit |
+| Florence | [Grand Hotel Minerva](https://boutiqo.co/stays/grand-hotel-minerva-florence) | Duplex Suite, 80 m² | 1 lit double, 3 canapés-lits |
+| Florence | [Hotel Regency - Small Luxury Hotels of the World](https://boutiqo.co/stays/hotel-regency-small-luxury-hotels-of-the-world-florence) | Family Room, 55 m² | 1 lit simple, 2 lits doubles |
+| Florence | [Rivoli Boutique Hotel](https://boutiqo.co/stays/rivoli-boutique-hotel-florence) | Deluxe Family Room, 50 m² | 1 lit simple, 2 lits doubles |
+| Florence | [Solo Experience Hotel](https://boutiqo.co/stays/solo-experience-hotel-florence) | Superior Family Room, 25 m² | 3 lits simples, 1 lit double |
+| Florence | [Villa Neroli - Place of Charme](https://boutiqo.co/stays/villa-neroli-place-of-charme-florence) | Family Room, 60 m² | 2 lits doubles, 2 canapés-lits |
+| Lac de Côme | [DBH – Boutique Hotel Lake Como](https://boutiqo.co/stays/dbh-boutique-hotel-lake-como-lake-como) | Two-Bedroom Suite, 65 m², 2 chambres à coucher | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Lisbonne | [AlmaLusa Baixa/Chiado](https://boutiqo.co/stays/almalusa-baixa-chiado-lisbon) | Two-Bedroom Studio Apartment, 133 m², 2 chambres à coucher | 5 lits simples |
+| Lisbonne | [Hotel Santa Justa](https://boutiqo.co/stays/hotel-santa-justa-lisbon) | Family Room with Street View, 50 m² | 3 lits simples, 1 lit double |
+| Lisbonne | [Independente Bica](https://boutiqo.co/stays/independente-bica-lisbon) | Family Room, 37 m² | 2 lits simples, 2 lits doubles |
+| Ljubljana | [ONE66 Hotel](https://boutiqo.co/stays/one66-hotel-ljubljana) | Two-Bedroom Apartment, 66 m², 2 chambres à coucher | 2 lits doubles, 1 canapé-lit |
+| Londres | [Limehouse Library Hotel](https://boutiqo.co/stays/limehouse-library-hotel-london) | King Suite, 55 m², 2 chambres à coucher | 2 lits doubles, 1 canapé-lit |
+| Lyon | [MiHotel](https://boutiqo.co/stays/mihotel-lyon) | Deluxe Suite "Hyggelig", 65 m² | 1 lit double, 3 canapés-lits |
+| Lyon | [Villa Florentine, A Beauvallon Hotel & Spa](https://boutiqo.co/stays/villa-florentine-a-beauvallon-hotel-spa-lyon) | Family Suite with panoramic view of Vieux Lyon, 113 m², 2 chambres à coucher | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Munich | [Boutique Hotel Germania](https://boutiqo.co/stays/boutique-hotel-germania-munich) | Superior Family-Arrangement - Quintupel Room, 40 m² | 1 lit simple, 2 lits doubles |
+| Nice | [Goldstar Resort & Suites](https://boutiqo.co/stays/goldstar-resort-suites-nice) | Two-Bedroom Apartment, 70 m², 2 chambres à coucher | 2 lits doubles, 1 canapé-lit |
+| Nice | [Palais Ségurane Nice Boutique Hôtel](https://boutiqo.co/stays/palais-segurane-nice-boutique-hotel-nice) | Prestige Suite, 65 m² | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Palma de Majorque | [Hotel Bosch Boutique](https://boutiqo.co/stays/hotel-bosch-boutique-palma-de-mallorca) | Two-Bedroom Apartment, 75 m², 2 chambres à coucher | 2 lits doubles, 1 canapé-lit |
+| Paris | [Cour des Vosges](https://boutiqo.co/stays/cour-des-vosges-paris) | Family Suite, 3 Bedrooms, 140 m², 3 chambres à coucher | 3 lits doubles |
+| Paris | [Hotel Le Mathurin](https://boutiqo.co/stays/hotel-le-mathurin-paris) | Two-Bedroom Suite, 48 m², 2 chambres à coucher | 2 lits doubles, 2 canapés-lits |
+| Paris | [Hôtel San Régis](https://boutiqo.co/stays/hotel-san-regis-paris) | Family Suite, 85 m² | 2 lits doubles, 1 canapé-lit |
+| Paris | [Maison Mère](https://boutiqo.co/stays/maison-mere-paris) | Family Suite, 47 m² | 2 lits doubles, 2 canapés-lits |
+| Paris | [Pavillon Faubourg Saint-Germain & Spa](https://boutiqo.co/stays/pavillon-faubourg-saint-germain-spa-paris) | Superior Family Room, 60 m² | 2 lits doubles, 1 canapé-lit |
+| Porto | [Hotel Spot Family Suites](https://boutiqo.co/stays/hotel-spot-family-suites-porto) | Superior Master Suite, 66 m² | 2 lits doubles, 2 canapés-lits |
+| Prague | [Hotel Bologna](https://boutiqo.co/stays/hotel-bologna-prague) | Family Room (6 Adults), 45 m² | 2 lits simples, 1 lit double, 2 canapés-lits |
+| Prague | [Hotel CUBE Prague](https://boutiqo.co/stays/hotel-cube-prague-prague) | Two-Bedroom Apartment, 225 m², 2 chambres à coucher | 2 lits doubles, 2 canapés-lits |
+| Rome | [Condotti Boutique Hotel](https://boutiqo.co/stays/condotti-boutique-hotel-rome) | Apartment with Terrace - Via di Ripetta 7, 120 m², 2 chambres à coucher | 2 lits doubles, 1 canapé-lit |
+| Rome | [Elizabeth Unique Hotel](https://boutiqo.co/stays/elizabeth-unique-hotel-a-member-of-design-hotels-rome) | Two-Bedroom Suite, 85 m², 2 chambres à coucher | 2 lits doubles, 2 canapés-lits |
+| Rome | [Hotel Palazzo Manfredi – Small Luxury Hotels of the World](https://boutiqo.co/stays/hotel-palazzo-manfredi-small-luxury-hotels-of-the-world-rome) | Suite with Balcony, 150 m², 2 chambres à coucher | 2 lits doubles, 1 canapé-lit |
+| Salzbourg | [Hotel Sacher Salzburg](https://boutiqo.co/stays/hotel-sacher-salzburg-salzburg) | Family Suite, 90 m² | 3 lits doubles |
+| Split | [Heritage hotel Santa Lucia](https://boutiqo.co/stays/heritage-hotel-santa-lucia-split) | Family Suite, 41 m², 2 chambres à coucher | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Valence | [Primus Valencia](https://boutiqo.co/stays/primus-valencia-valencia) | Family Room with Garden View, 40 m² | 3 lits simples, 1 lit double |
+| Venise | [Hotel Giorgione](https://boutiqo.co/stays/hotel-giorgione-venice) | Two Connecting Rooms, 40 m² | 1 lit simple, 2 lits doubles |
+| Vienne | [Hotel Atlanta](https://boutiqo.co/stays/hotel-atlanta-vienna) | Quintuple Room, 20 m² | 1 lit simple, 1 lit double, 2 canapés-lits |
+| Vienne | [Hotel Sacher Wien](https://boutiqo.co/stays/hotel-sacher-wien-vienna) | Family Suite, 144 m² | 3 lits doubles |
+| Zurich | [EMA House Hotel Suites](https://boutiqo.co/stays/ema-house-hotel-suites-zurich) | Executive Two-Bedroom Suite, 84 m², 2 chambres à coucher | 2 lits simples, 1 lit double, 1 canapé-lit |
+| Édimbourg | [The Pavilion at Lamb's House](https://boutiqo.co/stays/the-pavilion-at-lamb-s-house-edinburgh) | Three-Bedroom House, 86 m², 3 chambres à coucher | 2 lits simples, 2 lits doubles |
+| Édimbourg | [The Place](https://boutiqo.co/stays/the-place-edinburgh) | Two-Bedroom Apartment, 95 m², 2 chambres à coucher | 2 lits simples, 2 lits doubles |
+
+## Comment nous avons vérifié
+
+Le 27 décembre 2026, nous avons ouvert la page Booking.com de chaque hôtel pour ces trois nuits et cette famille. Nous n'avons gardé qu'un seul hébergement proposé pour les cinq, avec un couchage pour chacun : un lit double compte pour deux, un canapé-lit pour un, un lit bébé pour zéro. Faites confirmer les lits par l'hôtel avant de payer. Les chambres changent chaque jour.
+
+Libre d'utilisation en citant Boutiqo (https://boutiqo.co) comme source ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)).
