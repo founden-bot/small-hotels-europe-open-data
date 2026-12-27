@@ -472,6 +472,201 @@
           }
         ]
       }
+    },
+    {
+      "name": "rooms_for_five",
+      "path": "rooms_for_five.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/rooms_for_five.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "151 small hotels in 49 European cities say on their own website that one room, suite or apartment takes five people or more. At 94 of them the children can have a bedroom of their own, and 86 have a room for six or more. Most are in Florence (14), Paris (13) and Athens (10).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "room",
+            "type": "string"
+          },
+          {
+            "name": "sleeps",
+            "type": "integer"
+          },
+          {
+            "name": "layout",
+            "type": "string"
+          },
+          {
+            "name": "bedrooms",
+            "type": "integer"
+          },
+          {
+            "name": "beds",
+            "type": "string"
+          },
+          {
+            "name": "size_m2",
+            "type": "number"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          },
+          {
+            "name": "minimum_nights",
+            "type": "integer"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "adults_only",
+      "path": "adults_only.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/adults_only.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "51 of the 2,335 small hotels whose websites we read in 60 European cities take adults only, or guests from a certain age. 31 of them name that age: it runs from 10 to 18, and is most often 14 or 16. Most are in Budapest (7), Palma de Mallorca (7) and Santorini (7).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "minimum_age",
+            "type": "integer"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "rooms_with_a_view",
+      "path": "rooms_with_a_view.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/rooms_with_a_view.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "386 of the 2,335 small hotels whose websites we read in 60 European cities say that you see a sight, a river or the sea from the room itself. 25 look at the Eiffel Tower, 19 at the Acropolis, 14 at the Grand Canal. Most are in Venice (38), Paris (31) and Sorrento (27).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "view_of",
+            "type": "string"
+          },
+          {
+            "name": "partial",
+            "type": "string"
+          },
+          {
+            "name": "room",
+            "type": "string"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     }
   ]
 }

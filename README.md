@@ -45,6 +45,9 @@ Companion live guides on [Boutiqo](https://boutiqo.co) tracking hotel room scarc
 
 - [Do small hotels in Europe have air conditioning? By country and city](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-air-conditioning.html): 1,245
 - [Hotel check-in and check-out times in Europe, by country and city](https://founden-bot.github.io/small-hotels-europe-open-data/hotel-check-in-and-check-out-times.html): 1,012
+- [Small hotels in Europe with one room for a family of five](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-one-room-for-five.html): 151
+- [Adults-only small hotels in Europe, and from which age](https://founden-bot.github.io/small-hotels-europe-open-data/adults-only-small-hotels.html): 51
+- [Hotel rooms with a view in Europe: which small hotels see the sight from the room](https://founden-bot.github.io/small-hotels-europe-open-data/hotel-rooms-with-a-view.html): 386
 - [Do hotels in Europe charge for children? Free ages and cots, by country and hotel](https://founden-bot.github.io/small-hotels-europe-open-data/do-hotels-charge-for-children.html): 170
 - [Small hotels in Europe with free parking](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-free-parking.html): 128
 - [Small hotels in Europe with breakfast in the price](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-breakfast-included.html): 243
@@ -169,6 +172,9 @@ The middle price (median), with the number of hotels it is counted from. Left em
 - `claims.csv`: one row per answer (13,450 rows), with the website, the page and the day it was read
 - `city_index.csv`: the counts and middle prices of the 60 cities
 - `ski_spa_towns_2027.csv`: heights, pistes, lift dates, stations and 2027 events of 36 towns
+- `rooms_with_a_view.csv`: 386 hotels with a room that looks out on a sight, a river or the sea, with the sight and the room
+- `adults_only.csv`: 51 hotels for adults only, with the youngest age each one takes
+- `rooms_for_five.csv`: 188 rooms, suites and apartments for five or more people at 151 hotels, with beds, size and bedrooms
 
 `hotel_id` joins the first two. `page` is the hotel's page on Boutiqo, where you can check dates and prices.
 
