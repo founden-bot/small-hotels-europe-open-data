@@ -37,7 +37,7 @@ Companion live guides on [Boutiqo](https://boutiqo.co) tracking hotel room scarc
 - **Parking:** half of the 493 hotels that state a price in euro ask €25 or less a night. 591 more say they have parking and give no price.
 - **Breakfast:** the middle price is €20 a person, at the 286 hotels that state one in euro. 243 include it in the room, and 986 serve it without saying what it costs.
 - **Dogs:** 608 hotels say yes and 401 say no. The middle fee is €20 a night, at 202 hotels.
-- **A lift:** 455 say they have one, 62 say they have none, and 1,439 do not mention it. If stairs are a problem, ask. [Hotels with a lift, city by city](https://boutiqo.co/hotels-with-elevator).
+- **A lift:** 473 say they have one, 62 say they have none, and 1,439 do not mention it. If stairs are a problem, ask. [Hotels with a lift, city by city](https://boutiqo.co/hotels-with-elevator).
 - **Air conditioning:** 1,070 say they have it, 175 name it for some of their rooms and 30 say they have none. [City by city](https://boutiqo.co/hotels-with-air-conditioning).
 - **Arriving late:** 849 hotels say you can arrive at any hour. [Late check-in, city by city](https://boutiqo.co/blog/late-check-in-small-hotels-europe-what-hotels-say).
 
@@ -46,7 +46,7 @@ Companion live guides on [Boutiqo](https://boutiqo.co) tracking hotel room scarc
 - [Small hotels in Europe with free parking](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-free-parking.html): 128
 - [Small hotels in Europe with breakfast in the price](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-breakfast-included.html): 243
 - [Small hotels in Europe that take dogs, and what they charge](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-that-take-dogs.html): 608
-- [Small hotels in Europe that say they have a lift](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-a-lift.html): 455
+- [Small hotels in Europe that say they have a lift](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-a-lift.html): 473
 - [Small hotels in Europe with a room for a wheelchair](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-a-wheelchair-room.html): 510
 - [Small hotels in Europe with a hot tub, sauna or pool in the room](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-a-hot-tub-in-the-room.html): 279
 - [Small hotels in Europe with a pool](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-a-pool.html): 233

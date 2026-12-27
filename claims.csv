@@ -410,7 +410,7 @@ gartenhotel-altmannsdorf-vienna,Gartenhotel Altmannsdorf,Vienna,Austria,cancella
 gartenhotel-altmannsdorf-vienna,Gartenhotel Altmannsdorf,Vienna,Austria,check_in,time,"Check-in from 15:00 until 21:30, check-out before 11:00.",,,,garten-hotel.com,/accommodation/large-double-room-reedit/,en,2026-12-25
 gartenhotel-altmannsdorf-vienna,Gartenhotel Altmannsdorf,Vienna,Austria,children,yes,Cribs are available at a reduced price.,,,,garten-hotel.com,/terms-conditions/,en,2026-12-25
 gartenhotel-altmannsdorf-vienna,Gartenhotel Altmannsdorf,Vienna,Austria,late_arrival,hours,Check-in is possible until 21:30.,,,,garten-hotel.com,/accommodation/large-double-room-reedit/,en,2026-12-25
-gartenhotel-altmannsdorf-vienna,Gartenhotel Altmannsdorf,Vienna,Austria,lift,part,Upper floors are accessible by elevator.,,,,garten-hotel.com,/accommodation/large-double-room-reedit/,en,2026-12-25
+gartenhotel-altmannsdorf-vienna,Gartenhotel Altmannsdorf,Vienna,Austria,lift,yes,Upper floors are accessible by elevator.,,,,garten-hotel.com,/accommodation/large-double-room-reedit/,en,2026-12-25
 gartenhotel-altmannsdorf-vienna,Gartenhotel Altmannsdorf,Vienna,Austria,meeting_room,yes,"1 meeting room, the largest for 60.",,,,garten-hotel.com,/seminar/,en,2026-12-24
 gartenhotel-altmannsdorf-vienna,Gartenhotel Altmannsdorf,Vienna,Austria,pets,no,Pets are not allowed.,,,,garten-hotel.com,/accommodation/large-double-room-reedit/,en,2026-12-25
 graben-hotel-vienna,Graben Hotel,Vienna,Austria,air_conditioning,yes,Rooms have individually controllable air conditioning and heating.,,,,kremslehnerhotels.at,/en/hotels/,en,2026-12-25
@@ -944,7 +944,7 @@ boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW 
 boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW Hotel Collection,Bruges,Belgium,check_in,time,"Check-in from 3 PM, check-out until 11 AM.",,,,hotelsablon.be,/en/rooms-suites,en,2026-12-25
 boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW Hotel Collection,Bruges,Belgium,children,yes,"A baby crib is available on request, for a charge.",,,,hotelsablon.be,/en/rooms-suites,en,2026-12-25
 boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW Hotel Collection,Bruges,Belgium,late_arrival,any,Reception is staffed 24 hours.,,,,hotelsablon.be,/en/rooms-suites,en,2026-12-25
-boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW Hotel Collection,Bruges,Belgium,lift,part,A lift serves the higher floors.,,,,hotelsablon.be,/en/rooms-suites,en,2026-12-25
+boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW Hotel Collection,Bruges,Belgium,lift,yes,A lift serves the higher floors.,,,,hotelsablon.be,/en/rooms-suites,en,2026-12-25
 boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW Hotel Collection,Bruges,Belgium,luggage_storage,yes,Luggage storage is offered.,,,,hotelsablon.be,/en/rooms-suites,en,2026-12-25
 boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW Hotel Collection,Bruges,Belgium,parking,price,"Private parking 50 meters away costs €30 per night, reservation needed.",30,EUR,night,hotelsablon.be,/en/accessibility,en,2026-12-25
 boutique-hotel-sablon-by-cw-hotel-collection-bruges,Boutique Hotel Sablon by CW Hotel Collection,Bruges,Belgium,pets,no,No pets are allowed.,,,,hotelsablon.be,/en/rooms-suites,en,2026-12-25
@@ -1357,7 +1357,7 @@ hotel-bozica-dubrovnik,Hotel Bozica,Dubrovnik,Croatia,cancellation,terms,Cancell
 hotel-bozica-dubrovnik,Hotel Bozica,Dubrovnik,Croatia,check_in,time,Check-in from 14:00; check-out by 11:00.,,,,hotel-bozica.hr,/contact/,en,2026-12-25
 hotel-bozica-dubrovnik,Hotel Bozica,Dubrovnik,Croatia,children,yes,The Comfort Suite can take an extra bed in its living room.,,,,hotel-bozica.hr,/rooms/comfort-suite/,hu,2026-12-25
 hotel-bozica-dubrovnik,Hotel Bozica,Dubrovnik,Croatia,late_arrival,any,"Reception is staffed 24/7, so late arrivals can be handled.",,,,hotel-bozica.hr,/contact/,en,2026-12-25
-hotel-bozica-dubrovnik,Hotel Bozica,Dubrovnik,Croatia,lift,part,Only the upper floors are reached by lift.,,,,hotel-bozica.hr,/rooms/double-room-sea-view-extra/,en,2026-12-25
+hotel-bozica-dubrovnik,Hotel Bozica,Dubrovnik,Croatia,lift,yes,A lift serves the upper floors.,,,,hotel-bozica.hr,/rooms/double-room-sea-view-extra/,en,2026-12-25
 hotel-bozica-dubrovnik,Hotel Bozica,Dubrovnik,Croatia,pool,outdoor,"Pool: outdoor, heated, open 4 to 10.",,,,hotel-bozica.hr,/,en,2026-12-24
 hotel-bozica-dubrovnik,Hotel Bozica,Dubrovnik,Croatia,wheelchair,adapted room,"Island hotel; only a 'wheelchair accessible' tag, no details.",,,,hotel-bozica.hr,/rooms/double-room-sea-view-extra/,en,2026-12-24
 hotel-lapad-dubrovnik,Hotel Lapad,Dubrovnik,Croatia,air_conditioning,some,Family rooms have air conditioning and heating; other room types are not stated.,,,,hotel-lapad.hr,/rooms-suites/classic-wing/family-rooms-with-interconnecting-door/,en,2026-12-25
@@ -1410,7 +1410,7 @@ royal-blue-hotel-dubrovnik,Royal Blue Hotel,Dubrovnik,Croatia,wheelchair,adapted
 royal-neptun-hotel-dubrovnik,Royal Neptun Hotel,Dubrovnik,Croatia,air_conditioning,yes,Air conditioning is in the rooms.,,,,hotelneptundubrovnik.com,/en/family-suite-sea-view/,en,2026-12-25
 royal-neptun-hotel-dubrovnik,Royal Neptun Hotel,Dubrovnik,Croatia,breakfast,included,Full hot and continental breakfast is included in the room price.,,,,hotelneptundubrovnik.com,/en/family-suite-sea-view/,en,2026-12-25
 royal-neptun-hotel-dubrovnik,Royal Neptun Hotel,Dubrovnik,Croatia,children,yes,A complimentary crib is available on request.,,,,hotelneptundubrovnik.com,/en/family-suite-sea-view/,en,2026-12-25
-royal-neptun-hotel-dubrovnik,Royal Neptun Hotel,Dubrovnik,Croatia,lift,part,A lift serves the upper floors.,,,,hotelneptundubrovnik.com,/en/family-suite-sea-view/,en,2026-12-25
+royal-neptun-hotel-dubrovnik,Royal Neptun Hotel,Dubrovnik,Croatia,lift,yes,A lift serves the upper floors.,,,,hotelneptundubrovnik.com,/en/family-suite-sea-view/,en,2026-12-25
 royal-neptun-hotel-dubrovnik,Royal Neptun Hotel,Dubrovnik,Croatia,parking,free,Parking is free for this suite when booked directly with the hotel.,,,,hotelneptundubrovnik.com,/en/family-suite-sea-view/,en,2026-12-25
 royal-neptun-hotel-dubrovnik,Royal Neptun Hotel,Dubrovnik,Croatia,pool,indoor and outdoor,Pool: indoor and outdoor.,,,,hotelneptundubrovnik.com,/en/,en,2026-12-24
 royal-neptun-hotel-dubrovnik,Royal Neptun Hotel,Dubrovnik,Croatia,wheelchair,adapted room,"No entrance, door width or bathroom details are given.",,,,hotelneptundubrovnik.com,/en/classic-room-with-balcony/,en,2026-12-24
@@ -3412,7 +3412,7 @@ hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,check_in,time,
 hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,children,yes,A family suite for up to 3 people is available.,,,,richepanse.com,/en/faq,en,2026-12-25
 hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,connecting_rooms,yes,Two rooms that connect.,,,,richepanse.com,/en/family,en,2026-12-24
 hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,late_arrival,any,"The front desk is open 24 hours, so you can arrive at any time.",,,,richepanse.com,/en/faq,en,2026-12-25
-hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,lift,part,A lift serves the upper floors; the entrance has 3 steps with a removable ramp.,,,,richepanse.com,/en/faq,en,2026-12-25
+hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,lift,yes,A lift serves the upper floors; the entrance has 3 steps with a removable ramp.,,,,richepanse.com,/en/faq,en,2026-12-25
 hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,luggage_storage,yes,A luggage service is offered by the hotel.,,,,richepanse.com,/en,en,2026-12-25
 hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,parking,unpriced,"A covered car park, Madeleine-Tronchet, is 300 m away.",,,,richepanse.com,/foire-aux-questions,fr,2026-12-25
 hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,pets,yes,"Small pets, dogs and cats are welcome for an extra €30.",30,EUR,,richepanse.com,/en/faq,en,2026-12-25
@@ -3955,7 +3955,7 @@ le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,children,yes,Breakf
 le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,city_tax,extra,City tax is not included in the rate and is paid on top.,,,,hotel-relais-montmartre.com,/en/offer/wellness-immersion-stay.12890.html,en,2026-12-25
 le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,connecting_rooms,yes,Two rooms that connect.,,,,hotel-relais-montmartre.com,/en/page/rooms-suites-hotel-in-montmartre-le-relais-montmartre.49304.html,en,2026-12-24
 le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,late_arrival,any,The team is at the service of guests 24 hours a day.,,,,hotel-relais-montmartre.com,/en/page/our-services-hotel-paris-18-montmartre-le-relais-montmartre.49268.html,en,2026-12-25
-le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,lift,part,A lift serves from the breakfast room to the top floor only.,,,,hotel-relais-montmartre.com,/en/page/contact-directions-hotel-in-pariss-18th-arrondissement-relais-montmartre.49286.ht,en,2026-12-25
+le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,lift,yes,A lift runs from the breakfast room to the top floor.,,,,hotel-relais-montmartre.com,/en/page/contact-directions-hotel-in-pariss-18th-arrondissement-relais-montmartre.49286.ht,en,2026-12-25
 le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,luggage_storage,yes,Luggage can be stored free before check-in and after check-out.,,,,hotel-relais-montmartre.com,/en/page/faq-charming-hotel-in-montmartre-le-relais-montmartre.49289.html,en,2026-12-25
 le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,parking,price,Secure supervised parking is available on reservation at €79 per day.,79,EUR,24 hours,hotel-relais-montmartre.com,/en/page/faq-charming-hotel-in-montmartre-le-relais-montmartre.49289.html,en,2026-12-25
 le-relais-montmartre-paris,Le Relais Montmartre,Paris,France,pets,yes,Pets are welcome for a €15 surcharge.,,,,hotel-relais-montmartre.com,/en/page/our-services-hotel-paris-18-montmartre-le-relais-montmartre.49268.html,en,2026-12-25
@@ -5254,7 +5254,7 @@ belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens,Belle Athenes -
 belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens,Belle Athenes - Luxury Rooms at Monastiraki Railway Station,Athens,Greece,in_room_wellness,hot tub,Two Floor Suite with Hot Tub: hot tub of its own.,,,,belleathenes.com,/ux_room/two-floor-suite-with-hot-tub/,en,2026-12-24
 belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens,Belle Athenes - Luxury Rooms at Monastiraki Railway Station,Athens,Greece,in_room_wellness,whirlpool bath,Two Floor Suite with Hot Tub: whirlpool bath of its own.,,,,belleathenes.com,/ux_room/two-floor-suite-with-hot-tub/,en,2026-12-24
 belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens,Belle Athenes - Luxury Rooms at Monastiraki Railway Station,Athens,Greece,late_arrival,any,Self check-in with a lockbox lets you arrive at any hour.,,,,belleathenes.com,/ux_room/two-floor-suite-with-hot-tub/,en,2026-12-25
-belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens,Belle Athenes - Luxury Rooms at Monastiraki Railway Station,Athens,Greece,lift,part,A lift serves the upper floors.,,,,belleathenes.com,/ux_room/two-floor-suite-with-hot-tub/,en,2026-12-25
+belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens,Belle Athenes - Luxury Rooms at Monastiraki Railway Station,Athens,Greece,lift,yes,A lift serves the upper floors.,,,,belleathenes.com,/ux_room/two-floor-suite-with-hot-tub/,en,2026-12-25
 belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens,Belle Athenes - Luxury Rooms at Monastiraki Railway Station,Athens,Greece,luggage_storage,yes,Luggage is stored free of charge on check-in and check-out days.,,,,belleathenes.com,/faqs/,en,2026-12-25
 belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens,Belle Athenes - Luxury Rooms at Monastiraki Railway Station,Athens,Greece,pets,yes,Pets are allowed.,,,,belleathenes.com,/ux_room/two-floor-suite-with-hot-tub/,en,2026-12-25
 belle-epoque-suites-athens,Belle Epoque Suites,Athens,Greece,air_conditioning,yes,Guest rooms have air conditioning.,,,,belleepoquesuites.gr,/the-location/,en,2026-12-25
@@ -5331,7 +5331,7 @@ holiday-suites-athens,Holiday Suites,Athens,Greece,pets,yes,Pets are welcome at 
 holiday-suites-athens,Holiday Suites,Athens,Greece,pool,rooftop,Pool: rooftop.,,,,holiday-suites.com,/en/facilities,en,2026-12-24
 hotel-lozenge-athens,Hotel Lozenge,Athens,Greece,air_conditioning,some,The Deluxe Family room has air conditioning.,,,,lozengehotel.com,/deluxe-family.html,en,2026-12-25
 hotel-lozenge-athens,Hotel Lozenge,Athens,Greece,late_arrival,any,Reception is open 24 hours.,,,,lozengehotel.com,/,en,2026-12-25
-hotel-lozenge-athens,Hotel Lozenge,Athens,Greece,lift,part,The upper floors are accessible by elevator.,,,,lozengehotel.com,/deluxe-family.html,en,2026-12-25
+hotel-lozenge-athens,Hotel Lozenge,Athens,Greece,lift,yes,The upper floors are accessible by elevator.,,,,lozengehotel.com,/deluxe-family.html,en,2026-12-25
 ilisia-hotel-athens-athens,Ilisia Hotel Athens,Athens,Greece,air_conditioning,yes,Rooms have air conditioning.,,,,ilisiahotel.gr,/rooms/,en,2026-12-25
 ilisia-hotel-athens-athens,Ilisia Hotel Athens,Athens,Greece,breakfast,included,Breakfast is free for guests.,,,,ilisiahotel.gr,/,en,2026-12-25
 ilisia-hotel-athens-athens,Ilisia Hotel Athens,Athens,Greece,check_in,time,"Check-in from 14:00, check-out by 12:00.",,,,ilisiahotel.gr,/contact/,en,2026-12-25
@@ -7038,7 +7038,7 @@ villa-royal-florence,Villa Royal,Florence,Italy,air_conditioning,yes,Rooms have 
 villa-royal-florence,Villa Royal,Florence,Italy,breakfast,offered,Breakfast is served from 07:00 to 10:00.,,,,villaroyalfirenze.com,/en/breakfast/,en,2026-12-25
 villa-royal-florence,Villa Royal,Florence,Italy,cancellation,terms,Cancellation conditions depend on the booking; check the cancellation policy.,,,,villaroyalfirenze.com,/en/booking-conditions/,en,2026-12-25
 villa-royal-florence,Villa Royal,Florence,Italy,children,yes,Cots and small beds for children are listed among room features.,,,,villaroyalfirenze.com,/it/camera-matrimoniale-deluxe-con-terrazza/,it,2026-12-25
-villa-royal-florence,Villa Royal,Florence,Italy,lift,part,A lift serves the upper floors.,,,,villaroyalfirenze.com,/en/superior-single-room/,en,2026-12-25
+villa-royal-florence,Villa Royal,Florence,Italy,lift,yes,A lift serves the upper floors.,,,,villaroyalfirenze.com,/en/superior-single-room/,en,2026-12-25
 villa-royal-florence,Villa Royal,Florence,Italy,parking,price,Parking in the villa is €25 per car per day.,25,EUR,night,villaroyalfirenze.com,/en/parking/,en,2026-12-25
 villa-royal-florence,Villa Royal,Florence,Italy,pool,outdoor,Pool: outdoor.,,,,villaroyalfirenze.com,/en/queen-room-with-garden/,en,2026-12-24
 villa-royal-florence,Villa Royal,Florence,Italy,wheelchair,adapted room,Says it has an adapted room.,,,,villaroyalfirenze.com,/en/queen-room-with-garden/,en,2026-12-24
@@ -7095,7 +7095,7 @@ hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,breakfast,offered,Breakf
 hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,check_in,time,Check-in is from 2 pm (14:00) and check-out is by 11 am (11:00).,,,,centralehotel.it,/en/hotel-4-stars-cernobbio-lake-of-como/4-star-hotel-cernobbio,en,2026-12-25
 hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,children,yes,Baby cots are available for a supplement.,,,,centralehotel.it,/en/hotel-4-stars-cernobbio-lake-of-como/4-star-hotel-cernobbio,en,2026-12-25
 hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,late_arrival,any,Reception is staffed 24 hours a day.,,,,centralehotel.it,/en/hotel-4-stars-cernobbio-lake-of-como/4-star-hotel-cernobbio,en,2026-12-25
-hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,lift,part,"A lift reaches the first-floor rooms, which can also be reached by stairs.",,,,centralehotel.it,/en/hotel-4-stelle-cernobbio-lago-di-como/camere-suites,en,2026-12-25
+hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,lift,yes,"A lift reaches the first-floor rooms, which can also be reached by stairs.",,,,centralehotel.it,/en/hotel-4-stelle-cernobbio-lago-di-como/camere-suites,en,2026-12-25
 hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,luggage_storage,yes,Luggage storage is available.,,,,centralehotel.it,/en/hotel-4-stars-cernobbio-lake-of-como/4-star-hotel-cernobbio,en,2026-12-25
 hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,parking,price,Outdoor parking costs €15 per day.,15,EUR,24 hours,centralehotel.it,/en/hotel-4-stars-cernobbio-lake-of-como/4-star-hotel-cernobbio,en,2026-12-25
 hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,pets,yes,Small and medium pets are welcome for €15 per pet per night.,,,,centralehotel.it,/en/hotel-4-stelle-cernobbio-lago-di-como/vacanze-con-il-tuo-amico-4-zampe,en,2026-12-25
@@ -8413,7 +8413,7 @@ hotel-continental-sorrento,Hotel Continental,Sorrento,Italy,meeting_room,yes,"1 
 hotel-continental-sorrento,Hotel Continental,Sorrento,Italy,parking,unpriced,Parking is listed among the extra services; no price is stated.,,,,continentalsorrento.com,/en/family-room-with-balcony,en,2026-12-25
 hotel-continental-sorrento,Hotel Continental,Sorrento,Italy,pool,pool,Pool: kind not stated.,,,,continentalsorrento.com,/,it,2026-12-24
 hotel-cristina-sorrento,Hotel Cristina,Sorrento,Italy,air_conditioning,yes,Air conditioning is provided in each guest room.,,,,hotelcristinasorrento.it,/en/accomodation/rooms/family-suite,en,2026-12-25
-hotel-cristina-sorrento,Hotel Cristina,Sorrento,Italy,lift,part,A lift serves the upper floors.,,,,hotelcristinasorrento.it,/en/accomodation/rooms/family-suite,en,2026-12-25
+hotel-cristina-sorrento,Hotel Cristina,Sorrento,Italy,lift,yes,A lift serves the upper floors.,,,,hotelcristinasorrento.it,/en/accomodation/rooms/family-suite,en,2026-12-25
 hotel-cristina-sorrento,Hotel Cristina,Sorrento,Italy,parking,price,A nearby garage charges Euro 16.00 per day for cars of all sizes.,16,EUR,24 hours,hotelcristinasorrento.it,/en/hotel/services/parking,en,2026-12-25
 hotel-isabella-sorrento-sorrento,Hotel Isabella Sorrento,Sorrento,Italy,breakfast,offered,A continental breakfast buffet is served every morning.,,,,hotelisabellasorrento.com,/en/services,en,2026-12-25
 hotel-isabella-sorrento-sorrento,Hotel Isabella Sorrento,Sorrento,Italy,pool,outdoor,Pool: outdoor.,,,,hotelisabellasorrento.com,/en/services,en,2026-12-24
@@ -8850,7 +8850,7 @@ santa-croce-boutique-hotel-venice,Santa Croce Boutique Hotel,Venice,Italy,air_co
 santa-croce-boutique-hotel-venice,Santa Croce Boutique Hotel,Venice,Italy,breakfast,offered,Breakfast is served from 7:30 to 11:00 a.m.,,,,santacroceboutiquehotel.com,/en/faq/,en,2026-12-25
 santa-croce-boutique-hotel-venice,Santa Croce Boutique Hotel,Venice,Italy,check_in,time,Check-in begins at 15:00.,,,,santacroceboutiquehotel.com,/en/faq/,en,2026-12-25
 santa-croce-boutique-hotel-venice,Santa Croce Boutique Hotel,Venice,Italy,children,yes,Family rooms and rooms with an extra bed are available.,,,,santacroceboutiquehotel.com,/en/faq/,en,2026-12-25
-santa-croce-boutique-hotel-venice,Santa Croce Boutique Hotel,Venice,Italy,lift,part,Upper floors are reached by lift.,,,,santacroceboutiquehotel.com,/en/superior-room/,en,2026-12-25
+santa-croce-boutique-hotel-venice,Santa Croce Boutique Hotel,Venice,Italy,lift,yes,Upper floors are reached by lift.,,,,santacroceboutiquehotel.com,/en/superior-room/,en,2026-12-25
 santa-croce-boutique-hotel-venice,Santa Croce Boutique Hotel,Venice,Italy,parking,unpriced,The nearest partner car park is Garage San Marco; no price given.,,,,santacroceboutiquehotel.com,/en/faq/,en,2026-12-25
 santa-croce-boutique-hotel-venice,Santa Croce Boutique Hotel,Venice,Italy,pets,no,Animals are not accepted.,,,,santacroceboutiquehotel.com,/en/faq/,en,2026-12-25
 sina-centurion-palace-venice,Sina Centurion Palace,Venice,Italy,meeting_room,yes,"2 meeting rooms, the largest for 80.",,,,sinahotels.com,/en/h/sina-centurion-palace-venice/meetings-and-events/canal-grande-room.html,en,2026-12-24
@@ -9466,7 +9466,7 @@ ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,breakfast,offered,B
 ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,cancellation,terms,The card is charged according to the cancellation policy chosen.,,,,ascotpremium.pl,/ascot-premium-faq,pl,2026-12-25
 ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,children,yes,Cots for babies under 2 are available on request.,,,,ascotpremium.pl,/en/ascot-premium-faq,en,2026-12-25
 ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,late_arrival,any,"The reception desk is manned 24/7, so late arrivals can check in.",,,,ascotpremium.pl,/en/ascot-premium-faq,en,2026-12-25
-ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,lift,part,A lift serves the upper floors.,,,,ascotpremium.pl,/en/rooms/triple-room,en,2026-12-25
+ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,lift,yes,A lift serves the upper floors.,,,,ascotpremium.pl,/en/rooms/triple-room,en,2026-12-25
 ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,luggage_storage,yes,Luggage is stored free of charge in a ground-floor room.,,,,ascotpremium.pl,/en/ascot-premium-faq,en,2026-12-25
 ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,meeting_room,yes,1 meeting room.,,,,ascotpremium.pl,/oferta-dla-biznesu,pl,2026-12-24
 ascot-premium-hotel-krakow,Ascot Premium Hotel,Krakow,Poland,parking,price,Guarded parking 700 m away costs 90 PLN per day.,90,PLN,night,ascotpremium.pl,/en/hotel/services-amenities,en,2026-12-25
@@ -9535,7 +9535,7 @@ hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,breakfast,offered,Breakfast can
 hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,cancellation,terms,"After the free cancellation period, or on no-show, the deposit paid is non-refundable.",,,,bogoriahouse.com,/en/regulamin,en,2026-12-25
 hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,check_in,time,Check-in is from 15:00; check-out is by 10:00 the next day.,,,,bogoriahouse.com,/en/regulamin,en,2026-12-25
 hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,children,yes,Children up to 2 years stay free on existing beds.,,,,bogoriahouse.com,/en/rooms/studio-standard-2-osoby,en,2026-12-25
-hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,lift,part,A lift serves the upper floors.,,,,bogoriahouse.com,/en/rooms/studio-standard-2-osoby,en,2026-12-25
+hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,lift,yes,A lift serves the upper floors.,,,,bogoriahouse.com,/en/rooms/studio-standard-2-osoby,en,2026-12-25
 hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,meeting_room,yes,"1 meeting room, the largest for 40.",,,,bogoriahouse.com,/en/konferencje,en,2026-12-24
 hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,parking,none,The hotel has no parking; nearby car parks on Poselska and Straszewskiego streets can be used.,,,,bogoriahouse.com,/en/rooms/studio-standard-2-osoby,pl,2026-12-25
 hotel-bogoria-krakow,Hotel Bogoria,Krakow,Poland,pets,yes,Dogs are allowed for 100 zł per day per animal.,100,PLN,,bogoriahouse.com,/en/regulamin,en,2026-12-25
@@ -9543,7 +9543,7 @@ hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,air_condition
 hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,breakfast,offered,"Buffet breakfast is offered, as part of breakfast packages.",,,,hotel-centrum.pl,/en/special-packages/oferta-dluzej-taniej-ze-sniadaniem,en,2026-12-25
 hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,cancellation,terms,The non-refundable offer cannot be refunded if cancelled.,,,,hotel-centrum.pl,/en/special-packages/non-refundable-offer,en,2026-12-25
 hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,check_in,time,Check-in from 16:00; check-out by 11:00.,,,,hotel-centrum.pl,/en/special-packages/oferta-dluzej-taniej-ze-sniadaniem,en,2026-12-25
-hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,lift,part,A lift serves the upper floors.,,,,hotel-centrum.pl,/en/hotel/rooms/pokoj-dwuosobowy-superior,en,2026-12-25
+hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,lift,yes,A lift serves the upper floors.,,,,hotel-centrum.pl,/en/hotel/rooms/pokoj-dwuosobowy-superior,en,2026-12-25
 hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,meeting_room,yes,"3 meeting rooms, the largest for 80.",,,,hotel-centrum.pl,/biznes/konferencje,pl,2026-12-24
 hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,parking,free,"Parking is included in the package; limited, reservation required.",,,,hotel-centrum.pl,/en/special-packages/oferta-dluzej-taniej-ze-sniadaniem,en,2026-12-25
 hotel-centrum-business-krakow,Hotel Centrum Business,Krakow,Poland,pets,yes,Animals are allowed for an extra PLN 100 a night each.,100,PLN,,hotel-centrum.pl,/en/special-packages/oferta-dluzej-taniej-ze-sniadaniem,en,2026-12-25
@@ -10360,7 +10360,7 @@ urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slov
 urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slovenia,check_in,time,"Check-in from 15:00, check-out until 11:00.",,,,urbanhotel.si,/en/faq/,en,2026-12-25
 urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slovenia,children,yes,"Family rooms, extra beds and baby cots are offered on request.",,,,urbanhotel.si,/en/faq/,en,2026-12-25
 urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slovenia,city_tax,extra,Tourist tax is not in the price; pay the hotel on arrival day.,,,,urbanhotel.si,/en/terms-and-conditions/,en,2026-12-25
-urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slovenia,lift,part,The upper floors are reached by lift.,,,,urbanhotel.si,/en/rooms/comfort-room-with-kitchenette/,en,2026-12-25
+urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slovenia,lift,yes,The upper floors are reached by lift.,,,,urbanhotel.si,/en/rooms/comfort-room-with-kitchenette/,en,2026-12-25
 urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slovenia,luggage_storage,yes,Luggage can be stored free of charge before check-in or after check-out.,,,,urbanhotel.si,/en/faq/,en,2026-12-25
 urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slovenia,meeting_room,yes,"1 meeting room, the largest for 15.",,,,urbanhotel.si,/en/urban-lounge/,en,2026-12-24
 urban-boutique-hotel-center-ljubljana,Urban Boutique Hotel Center,Ljubljana,Slovenia,parking,free,"Free parking is at a partner location in front of Urban Ring Hotel, not at the hotel itself.",,,,urbanhotel.si,/en/faq/,en,2026-12-25
@@ -10464,7 +10464,7 @@ eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,cancel
 eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,check_in,time,Check-in is from 2:00 PM and check-out until 12:00.,,,,eurohotelbarcelona.com,/en/faqs,en,2026-12-25
 eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,children,yes,"Cots or extra beds are available on request, subject to availability.",,,,eurohotelbarcelona.com,/en/faqs,en,2026-12-25
 eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,late_arrival,any,"Reception is staffed 24/7, including for late check-in.",,,,eurohotelbarcelona.com,/en/services,en,2026-12-25
-eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,lift,part,"A lift serves the hotel, but the rooftop can only be reached by stairs.",,,,eurohotelbarcelona.com,/en/faqs,en,2026-12-25
+eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,lift,yes,"A lift serves the hotel, but the rooftop can only be reached by stairs.",,,,eurohotelbarcelona.com,/en/faqs,en,2026-12-25
 eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,luggage_storage,yes,Luggage can be stored before check-in or after check-out.,,,,eurohotelbarcelona.com,/en/services,en,2026-12-25
 eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,meeting_room,yes,1 meeting room.,,,,eurohotelbarcelona.com,/en/events,en,2026-12-24
 eurohotel-diagonal-port-barcelona,Eurohotel Diagonal Port,Barcelona,Spain,parking,unpriced,The hotel offers private guest parking with direct access; no price is given.,,,,eurohotelbarcelona.com,/en/services,en,2026-12-25
@@ -13360,7 +13360,7 @@ the-windermere-hotel-london-london,"The Windermere Hotel, London",London,United 
 the-windermere-hotel-london-london,"The Windermere Hotel, London",London,United Kingdom,check_in,time,Check-in from 15:00 (24-hour check-in); check-out at 12:00.,,,,windermere-hotel.co.uk,/contact-us,en,2026-12-25
 the-windermere-hotel-london-london,"The Windermere Hotel, London",London,United Kingdom,children,yes,Family rooms suit 2 adults and 1 child; children are welcome.,,,,windermere-hotel.co.uk,/rooms,en,2026-12-25
 the-windermere-hotel-london-london,"The Windermere Hotel, London",London,United Kingdom,late_arrival,any,"Reception is staffed 24 hours, so late check-in is possible.",,,,windermere-hotel.co.uk,/facilities,en,2026-12-25
-the-windermere-hotel-london-london,"The Windermere Hotel, London",London,United Kingdom,lift,part,"A lift serves the upper floor, according to the rooms page.",,,,windermere-hotel.co.uk,/rooms,en,2026-12-25
+the-windermere-hotel-london-london,"The Windermere Hotel, London",London,United Kingdom,lift,yes,A lift serves the upper floor.,,,,windermere-hotel.co.uk,/rooms,en,2026-12-25
 the-windermere-hotel-london-london,"The Windermere Hotel, London",London,United Kingdom,parking,unpriced,A 24/7 underground car park is under 50 metres away; no price given.,,,,windermere-hotel.co.uk,/contact-us,en,2026-12-25
 the-windermere-hotel-london-london,"The Windermere Hotel, London",London,United Kingdom,pets,no,Pets are not allowed.,,,,windermere-hotel.co.uk,/contact-us,en,2026-12-25
 the-zetter-marylebone-london,The Zetter Marylebone,London,United Kingdom,breakfast,offered,Breakfast is included on the bed and breakfast offer when booking direct with a promo code.,,,,thezetter.com,/offer/bed-and-breakfast/,en,2026-12-25
