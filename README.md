@@ -43,6 +43,8 @@ Companion live guides on [Boutiqo](https://boutiqo.co) tracking hotel room scarc
 
 ## By what you need
 
+- [Do small hotels in Europe have air conditioning? By country and city](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-air-conditioning.html): 1,245
+- [Hotel check-in and check-out times in Europe, by country and city](https://founden-bot.github.io/small-hotels-europe-open-data/hotel-check-in-and-check-out-times.html): 1,012
 - [Small hotels in Europe with free parking](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-free-parking.html): 128
 - [Small hotels in Europe with breakfast in the price](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-breakfast-included.html): 243
 - [Small hotels in Europe that take dogs, and what they charge](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-that-take-dogs.html): 608
