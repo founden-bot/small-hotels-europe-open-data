@@ -49,6 +49,7 @@ Companion live guides on [Boutiqo](https://boutiqo.co) tracking hotel room scarc
 - One room for five in the school holidays of 2027: [February half-term](https://github.com/founden-bot/small-hotels-europe-open-data/releases/tag/family-of-five-half-term-2027) (51), [Easter holidays](https://github.com/founden-bot/small-hotels-europe-open-data/releases/tag/family-of-five-easter-2027) (39), [Osterferien](https://github.com/founden-bot/small-hotels-europe-open-data/blob/main/OSTERFERIEN-2027.md), [Vacances d'hiver](https://github.com/founden-bot/small-hotels-europe-open-data/blob/main/VACANCES-HIVER-2027.md), [Voorjaarsvakantie](https://github.com/founden-bot/small-hotels-europe-open-data/blob/main/VOORJAARSVAKANTIE-2027.md)
 - [Adults-only small hotels in Europe, and from which age](https://founden-bot.github.io/small-hotels-europe-open-data/adults-only-small-hotels.html): 51
 - [Hotel rooms with a view in Europe: which small hotels see the sight from the room](https://founden-bot.github.io/small-hotels-europe-open-data/hotel-rooms-with-a-view.html): 386
+- [Small hotels in Europe with a gluten-free breakfast, by city](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-gluten-free-breakfast.html): 198
 - [Do hotels in Europe charge for children? Free ages and cots, by country and hotel](https://founden-bot.github.io/small-hotels-europe-open-data/do-hotels-charge-for-children.html): 170
 - [Small hotels in Europe with free parking](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-free-parking.html): 128
 - [Small hotels in Europe with breakfast in the price](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-breakfast-included.html): 243
@@ -173,6 +174,7 @@ The middle price (median), with the number of hotels it is counted from. Left em
 - `claims.csv`: one row per answer (13,450 rows), with the website, the page and the day it was read
 - `city_index.csv`: the counts and middle prices of the 60 cities
 - `ski_spa_towns_2027.csv`: heights, pistes, lift dates, stations and 2027 events of 36 towns
+- `gluten_free_breakfast.csv`: 198 hotels that serve something gluten-free at breakfast, how far each one goes and when it wants to be told
 - `rooms_with_a_view.csv`: 386 hotels with a room that looks out on a sight, a river or the sea, with the sight and the room
 - `adults_only.csv`: 51 hotels for adults only, with the youngest age each one takes
 - `rooms_for_five.csv`: 188 rooms, suites and apartments for five or more people at 151 hotels, with beds, size and bedrooms

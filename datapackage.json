@@ -667,6 +667,71 @@
           ""
         ]
       }
+    },
+    {
+      "name": "gluten_free_breakfast",
+      "path": "gluten_free_breakfast.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/gluten_free_breakfast.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "198 of the 2,178 small hotels whose websites we read in 60 European cities say that they serve something gluten-free at breakfast. 7 keep it apart or name proof, such as a certificate. 117 have it as part of the breakfast and 74 when you ask. Most are in Paris (17), Barcelona (14) and Vienna (14).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "how",
+            "type": "string"
+          },
+          {
+            "name": "answer",
+            "type": "string"
+          },
+          {
+            "name": "tell_the_hotel",
+            "type": "string"
+          },
+          {
+            "name": "warns_of_traces",
+            "type": "string"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     }
   ]
 }
