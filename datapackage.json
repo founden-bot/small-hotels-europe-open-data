@@ -988,6 +988,71 @@
           ""
         ]
       }
+    },
+    {
+      "name": "balcony_rooms",
+      "path": "balcony_rooms.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/balcony_rooms.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "659 of the 2,325 small hotels whose websites we read in 60 European cities say that a room has its own balcony or terrace: 585 name the room to book, 24 have one in every room, and at 50 only some rooms have one, so a guest has to ask. Most are in Paris (42), Athens (28) and Sorrento (28).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "room",
+            "type": "string"
+          },
+          {
+            "name": "has",
+            "type": "string"
+          },
+          {
+            "name": "which_rooms",
+            "type": "string"
+          },
+          {
+            "name": "looks_onto",
+            "type": "string"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     }
   ]
 }

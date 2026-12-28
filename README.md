@@ -54,6 +54,7 @@ Companion live guides on [Boutiqo](https://boutiqo.co) tracking hotel room scarc
 - [Small hotels in Europe with EV charging, by city](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-ev-charging.html): 199
 - [Small hotels in Europe with quiet rooms, and which to ask for](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-quiet-rooms.html): 315
 - [Small hotels in Europe with a baby cot, and where it is free](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-baby-cots.html): 687
+- [Small hotels in Europe with a balcony of your own, and which room to book](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-balcony.html): 659
 - [Do hotels in Europe charge for children? Free ages and cots, by country and hotel](https://founden-bot.github.io/small-hotels-europe-open-data/do-hotels-charge-for-children.html): 170
 - [Small hotels in Europe with free parking](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-free-parking.html): 128
 - [Small hotels in Europe with breakfast in the price](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-breakfast-included.html): 243
@@ -178,6 +179,7 @@ The middle price (median), with the number of hotels it is counted from. Left em
 - `claims.csv`: one row per answer (13,450 rows), with the website, the page and the day it was read
 - `city_index.csv`: the counts and middle prices of the 60 cities
 - `ski_spa_towns_2027.csv`: heights, pistes, lift dates, stations and 2027 events of 36 towns
+- `balcony_rooms.csv`: the rooms of 659 hotels that have their own balcony or terrace
 - `baby_cots.csv`: 687 hotels with a baby cot, and what it costs a guest
 - `quiet_rooms.csv`: the quiet rooms of 315 hotels, and what they face
 - `ev_charging.csv`: 199 hotels where a guest can charge an electric car, with the power and number of points where the hotel names them
