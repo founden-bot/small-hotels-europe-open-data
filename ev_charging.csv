@@ -1,0 +1,200 @@
+hotel_id,hotel,city,country,country_code,where,charging_points,kilowatts,charging_costs,reserve_first,source_site,read_on,page
+pulitzer-amsterdam-amsterdam,Pulitzer Amsterdam,Amsterdam,Netherlands,NL,at_the_hotel,,,,,pulitzeramsterdam.com,2026-12-24,https://boutiqo.co/stays/pulitzer-amsterdam-amsterdam
+the-july-boat-co-amsterdam,The July - Boat & Co,Amsterdam,Netherlands,NL,at_the_hotel,,,,yes,thejuly.com,2026-12-24,https://boutiqo.co/stays/the-july-boat-co-amsterdam
+hotel-jl-no76-amsterdam,Hotel JL No76,Amsterdam,Netherlands,NL,car_park_nearby,,,,,hoteljlno76.com,2026-12-24,https://boutiqo.co/stays/hotel-jl-no76-amsterdam
+hotel-sint-nicolaas-amsterdam,Hotel Sint Nicolaas,Amsterdam,Netherlands,NL,car_park_nearby,,,paid,,hotelnicolaas.nl,2026-12-24,https://boutiqo.co/stays/hotel-sint-nicolaas-amsterdam
+the-hendrick-s-hotel-amsterdam,The Hendrick's Hotel,Amsterdam,Netherlands,NL,car_park_nearby,,,,,thehendrickshotel.com,2026-12-24,https://boutiqo.co/stays/the-hendrick-s-hotel-amsterdam
+hotel-rubens-grote-markt-antwerp,Hotel Rubens-Grote Markt,Antwerp,Belgium,BE,car_park_nearby,,,,yes,hotelrubensantwerp.be,2026-12-24,https://boutiqo.co/stays/hotel-rubens-grote-markt-antwerp
+athens-avenue-hotel-athens,Athens Avenue Hotel,Athens,Greece,GR,at_the_hotel,3,22,,,athensavenuehotel.gr,2026-12-24,https://boutiqo.co/stays/athens-avenue-hotel-athens
+athens-zafolia-hotel-athens,Athens Zafolia Hotel,Athens,Greece,GR,at_the_hotel,,,paid,yes,athenszafoliahotel.gr,2026-12-24,https://boutiqo.co/stays/athens-zafolia-hotel-athens
+ilisia-hotel-athens-athens,Ilisia Hotel Athens,Athens,Greece,GR,at_the_hotel,,,paid,,ilisiahotel.gr,2026-12-24,https://boutiqo.co/stays/ilisia-hotel-athens-athens
+st-george-lycabettus-lifestyle-hotel-athens,St George Lycabettus Lifestyle Hotel,Athens,Greece,GR,at_the_hotel,,,,,sgl.gr,2026-12-24,https://boutiqo.co/stays/st-george-lycabettus-lifestyle-hotel-athens
+grums-hotel-spa-barcelona,Grums Hotel&Spa,Barcelona,Spain,ES,at_the_hotel,2,22,,,hotelgrumsbarcelona.com,2026-12-24,https://boutiqo.co/stays/grums-hotel-spa-barcelona
+hcc-st-moritz-barcelona,HCC St. Moritz,Barcelona,Spain,ES,at_the_hotel,,,,,hcchotels.com,2026-12-24,https://boutiqo.co/stays/hcc-st-moritz-barcelona
+hotel-madanis-barcelona,Hotel Madanis,Barcelona,Spain,ES,at_the_hotel,,,,,madanishotels.com,2026-12-24,https://boutiqo.co/stays/hotel-madanis-barcelona
+hotel-ronda-lesseps-barcelona,Hotel Ronda Lesseps,Barcelona,Spain,ES,at_the_hotel,2,,free,,hotellesseps.com,2026-12-24,https://boutiqo.co/stays/hotel-ronda-lesseps-barcelona
+olivia-balmes-hotel-barcelona,Olivia Balmes Hotel,Barcelona,Spain,ES,at_the_hotel,2,,,,oliviabalmeshotel.com,2026-12-24,https://boutiqo.co/stays/olivia-balmes-hotel-barcelona
+primero-primera-hotel-club-barcelona,Primero Primera – Hotel & Club,Barcelona,Spain,ES,at_the_hotel,,,free,yes,primeroprimera.com,2026-12-24,https://boutiqo.co/stays/primero-primera-hotel-club-barcelona
+zt-the-golden-barcelona-hotel-barcelona,ZT The Golden Barcelona Hotel,Barcelona,Spain,ES,at_the_hotel,,,,,goldenbarcelona.zthotels.com,2026-12-24,https://boutiqo.co/stays/zt-the-golden-barcelona-hotel-barcelona
+hotel-spalentor-ihr-sympathisches-stadthotel-basel,Hotel Spalentor - Ihr sympathisches Stadthotel,Basel,Switzerland,CH,at_the_hotel,,,,,hotelspalentor.ch,2026-12-24,https://boutiqo.co/stays/hotel-spalentor-ihr-sympathisches-stadthotel-basel
+nomad-design-lifestyle-hotel-member-of-design-hotels-basel,Nomad Design & Lifestyle Hotel - Member of Design Hotels,Basel,Switzerland,CH,at_the_hotel,,,paid,yes,nomad.ch,2026-12-24,https://boutiqo.co/stays/nomad-design-lifestyle-hotel-member-of-design-hotels-basel
+royal-hotel-urban-living-basel,Royal Hotel - Urban Living,Basel,Switzerland,CH,car_park_nearby,2,,,,royal-hotel.ch,2026-12-24,https://boutiqo.co/stays/royal-hotel-urban-living-basel
+harington-s-boutique-hotel-bath,Harington's Boutique Hotel,Bath,United Kingdom,GB,at_the_hotel,1,,paid,yes,haringtonshotel.co.uk,2026-12-24,https://boutiqo.co/stays/harington-s-boutique-hotel-bath
+abion-villa-suites-berlin,ABION Villa Suites,Berlin,Germany,DE,at_the_hotel,2,,,,abion-villa.de,2026-12-24,https://boutiqo.co/stays/abion-villa-suites-berlin
+hollywood-media-hotel-am-kurfurstendamm-berlin,Hollywood Media Hotel am Kurfürstendamm,Berlin,Germany,DE,at_the_hotel,2,,paid,,filmhotel.de,2026-12-24,https://boutiqo.co/stays/hollywood-media-hotel-am-kurfurstendamm-berlin
+hotel-moa-berlin-berlin,Hotel MOA Berlin,Berlin,Germany,DE,at_the_hotel,20,,paid,,moa.de,2026-12-24,https://boutiqo.co/stays/hotel-moa-berlin-berlin
+hotel-palace-berlin-berlin,Hotel Palace Berlin,Berlin,Germany,DE,at_the_hotel,1,,,,palace.de,2026-12-24,https://boutiqo.co/stays/hotel-palace-berlin-berlin
+hotel-transit-loft-berlin-berlin,Hotel Transit Loft Berlin,Berlin,Germany,DE,at_the_hotel,1,,,,transit-loft.de,2026-12-24,https://boutiqo.co/stays/hotel-transit-loft-berlin-berlin
+sly-berlin-berlin,sly Berlin,Berlin,Germany,DE,at_the_hotel,,11,,,sly-berlin.com,2026-12-24,https://boutiqo.co/stays/sly-berlin-berlin
+the-mandala-berlin-a-member-of-design-hotels-berlin,"The Mandala Berlin, a Member of Design Hotels",Berlin,Germany,DE,at_the_hotel,6,11,,,themandala.de,2026-12-24,https://boutiqo.co/stays/the-mandala-berlin-a-member-of-design-hotels-berlin
+hotel-carlton-bilbao,Hotel Carlton,Bilbao,Spain,ES,at_the_hotel,,,,,hotelcarlton.es,2026-12-24,https://boutiqo.co/stays/hotel-carlton-bilbao
+the-artist-grand-hotel-of-art-bilbao,The Artist Grand Hotel of Art,Bilbao,Spain,ES,at_the_hotel,,,,,hoteltheartist.com,2026-12-24,https://boutiqo.co/stays/the-artist-grand-hotel-of-art-bilbao
+art-hotel-commercianti-bologna,Art Hotel Commercianti,Bologna,Italy,IT,at_the_hotel,2,11,paid,,en.art-hotel-commercianti.com,2026-12-24,https://boutiqo.co/stays/art-hotel-commercianti-bologna
+bleis-hotel-bologna,Bleis Hotel,Bologna,Italy,IT,at_the_hotel,,,,,bleishotel.com,2026-12-24,https://boutiqo.co/stays/bleis-hotel-bologna
+hotel-cosmopolitan-bologna-bologna,Hotel Cosmopolitan Bologna,Bologna,Italy,IT,at_the_hotel,,,,,hotelcosmopolitanbologna.com,2026-12-24,https://boutiqo.co/stays/hotel-cosmopolitan-bologna-bologna
+hotel-touring-bologna,Hotel Touring,Bologna,Italy,IT,at_the_hotel,,22,paid,,hoteltouring.it,2026-12-24,https://boutiqo.co/stays/hotel-touring-bologna
+mitico-hotel-natural-spa-bologna,Mitico Hotel & Natural Spa,Bologna,Italy,IT,at_the_hotel,,,,,miticohotel.it,2026-12-24,https://boutiqo.co/stays/mitico-hotel-natural-spa-bologna
+de-tuilerieen-small-luxury-hotels-of-the-world-bruges,De Tuilerieën - Small Luxury Hotels of the World,Bruges,Belgium,BE,at_the_hotel,,,,,hoteltuilerieen.com,2026-12-24,https://boutiqo.co/stays/de-tuilerieen-small-luxury-hotels-of-the-world-bruges
+green-park-hotel-brugge-bruges,Green Park Hotel Brugge,Bruges,Belgium,BE,at_the_hotel,,,,,greenparkhotelbrugge.com,2026-12-24,https://boutiqo.co/stays/green-park-hotel-brugge-bruges
+hotel-montanus-bruges,Hotel Montanus,Bruges,Belgium,BE,at_the_hotel,4,,,,montanus.be,2026-12-24,https://boutiqo.co/stays/hotel-montanus-bruges
+relais-bourgondisch-cruyce-a-luxe-worldwide-hotel-bruges,"Relais Bourgondisch Cruyce, A Luxe Worldwide Hotel",Bruges,Belgium,BE,car_park_nearby,,,,yes,relaisbourgondischcruyce.be,2026-12-24,https://boutiqo.co/stays/relais-bourgondisch-cruyce-a-luxe-worldwide-hotel-bruges
+the-hotel-brussels-brussels,The Hotel Brussels,Brussels,Belgium,BE,at_the_hotel,6,,,,thehotel-brussels.be,2026-12-24,https://boutiqo.co/stays/the-hotel-brussels-brussels
+the-usual-brussels-brussels,The Usual Brussels,Brussels,Belgium,BE,car_park_nearby,,,,,theusual.com,2026-12-24,https://boutiqo.co/stays/the-usual-brussels-brussels
+al-habtoor-palace-budapest-preferred-hotels-resorts-budapest,"Al Habtoor Palace Budapest, Preferred Hotels & Resorts",Budapest,Hungary,HU,at_the_hotel,,,,,alhabtoorpalacebudapest.com,2026-12-24,https://boutiqo.co/stays/al-habtoor-palace-budapest-preferred-hotels-resorts-budapest
+bo33-hotel-family-suites-budapest,Bo33 Hotel Family & Suites,Budapest,Hungary,HU,at_the_hotel,,,paid,,bo33hotelbudapest.com,2026-12-24,https://boutiqo.co/stays/bo33-hotel-family-suites-budapest
+continental-hotel-budapest-budapest,Continental Hotel Budapest,Budapest,Hungary,HU,at_the_hotel,,,paid,,continentalhotelbudapest.com,2026-12-24,https://boutiqo.co/stays/continental-hotel-budapest-budapest
+escala-hotel-suites-budapest,Escala Hotel & Suites,Budapest,Hungary,HU,at_the_hotel,,,,,escalabudapest.com,2026-12-24,https://boutiqo.co/stays/escala-hotel-suites-budapest
+hotel-mediterran-budapest-budapest,Hotel Mediterran Budapest,Budapest,Hungary,HU,at_the_hotel,,,paid,,hotelmediterran.hu,2026-12-24,https://boutiqo.co/stays/hotel-mediterran-budapest-budapest
+up-hotel-budapest-budapest,Up Hotel Budapest,Budapest,Hungary,HU,at_the_hotel,2,11,paid,,uphotelbudapest.com,2026-12-24,https://boutiqo.co/stays/up-hotel-budapest-budapest
+nunohotel-koln-city-cologne,NunoHotel Köln City,Cologne,Germany,DE,at_the_hotel,,22,paid,yes,nunohotel.com,2026-12-24,https://boutiqo.co/stays/nunohotel-koln-city-cologne
+philero-hotel-koln-cologne,PhiLeRo Hotel Köln,Cologne,Germany,DE,at_the_hotel,,,,,philerohotel-koeln.de,2026-12-24,https://boutiqo.co/stays/philero-hotel-koln-cologne
+stadthotel-am-romerturm-cologne,Stadthotel am Römerturm,Cologne,Germany,DE,at_the_hotel,9,,paid,,stadthotel-roemerturm.de,2026-12-24,https://boutiqo.co/stays/stadthotel-am-romerturm-cologne
+urban-loft-cologne-cologne,URBAN LOFT Cologne,Cologne,Germany,DE,at_the_hotel,,,,,urbanlofthotels.com,2026-12-24,https://boutiqo.co/stays/urban-loft-cologne-cologne
+v8-hotel-koln-at-motorworld-cologne,V8 Hotel Köln at MOTORWORLD,Cologne,Germany,DE,at_the_hotel,,,free,,v8hotel.koeln,2026-12-24,https://boutiqo.co/stays/v8-hotel-koln-at-motorworld-cologne
+legend-hotel-cologne,Legend Hotel,Cologne,Germany,DE,car_park_nearby,36,,,,legendhotel.de,2026-12-24,https://boutiqo.co/stays/legend-hotel-cologne
+ascot-hotel-copenhagen,Ascot Hotel,Copenhagen,Denmark,DK,at_the_hotel,,,paid,,ascot-hotel.com,2026-12-24,https://boutiqo.co/stays/ascot-hotel-copenhagen
+boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,DK,at_the_hotel,,,,,brochner-hotels.com,2026-12-24,https://boutiqo.co/stays/boutique-hotel-danmark-copenhagen
+boutique-hotel-hans-copenhagen,Boutique Hotel Hans,Copenhagen,Denmark,DK,at_the_hotel,,,,,brochner-hotels.com,2026-12-24,https://boutiqo.co/stays/boutique-hotel-hans-copenhagen
+henriks-hotel-copenhagen,Henriks Hotel,Copenhagen,Denmark,DK,at_the_hotel,,,paid,,henriks-hotel.com,2026-12-24,https://boutiqo.co/stays/henriks-hotel-copenhagen
+hotel-kong-arthur-copenhagen,Hotel Kong Arthur,Copenhagen,Denmark,DK,at_the_hotel,,,paid,,arthurhotels.dk,2026-12-24,https://boutiqo.co/stays/hotel-kong-arthur-copenhagen
+wide-hotel-copenhagen,WIDE Hotel,Copenhagen,Denmark,DK,at_the_hotel,,,paid,,wide-hotel.com,2026-12-24,https://boutiqo.co/stays/wide-hotel-copenhagen
+cassidys-hotel-dublin,Cassidys Hotel,Dublin,Ireland,IE,at_the_hotel,5,22,,,cassidyshotel.com,2026-12-24,https://boutiqo.co/stays/cassidys-hotel-dublin
+dublin-skylon-hotel-dublin,Dublin Skylon Hotel,Dublin,Ireland,IE,at_the_hotel,6,,paid,,dublinskylonhotel.com,2026-12-24,https://boutiqo.co/stays/dublin-skylon-hotel-dublin
+herbert-park-hotel-dublin,Herbert Park Hotel,Dublin,Ireland,IE,at_the_hotel,6,,,,herbertparkhotel.ie,2026-12-24,https://boutiqo.co/stays/herbert-park-hotel-dublin
+mespil-hotel-dublin,Mespil Hotel,Dublin,Ireland,IE,at_the_hotel,2,,,,mespilhotel.com,2026-12-24,https://boutiqo.co/stays/mespil-hotel-dublin
+marlin-hotel-stephens-green-dublin,Marlin Hotel Stephens Green,Dublin,Ireland,IE,car_park_nearby,,,,,marlin.com,2026-12-24,https://boutiqo.co/stays/marlin-hotel-stephens-green-dublin
+the-davenport-dublin,The Davenport,Dublin,Ireland,IE,car_park_nearby,,,,,davenporthotel.ie,2026-12-24,https://boutiqo.co/stays/the-davenport-dublin
+the-green-dublin,The Green,Dublin,Ireland,IE,car_park_nearby,,,,,thegreenhotel.ie,2026-12-24,https://boutiqo.co/stays/the-green-dublin
+the-mont-dublin,The Mont,Dublin,Ireland,IE,car_park_nearby,,,,,themonthotel.ie,2026-12-24,https://boutiqo.co/stays/the-mont-dublin
+prestonfield-house-edinburgh,Prestonfield House,Edinburgh,United Kingdom,GB,at_the_hotel,,,,,prestonfield.com,2026-12-24,https://boutiqo.co/stays/prestonfield-house-edinburgh
+the-scholar-edinburgh,The Scholar,Edinburgh,United Kingdom,GB,at_the_hotel,18,,paid,,uoecollection.com,2026-12-24,https://boutiqo.co/stays/the-scholar-edinburgh
+the-scott-edinburgh,The Scott,Edinburgh,United Kingdom,GB,at_the_hotel,,,paid,,scotthotel.com,2026-12-24,https://boutiqo.co/stays/the-scott-edinburgh
+grand-hotel-adriatico-florence,Grand Hotel Adriatico,Florence,Italy,IT,at_the_hotel,,,,,hoteladriatico.it,2026-12-24,https://boutiqo.co/stays/grand-hotel-adriatico-florence
+horto-convento-florence,Horto Convento,Florence,Italy,IT,at_the_hotel,,,paid,yes,hortoconvento.com,2026-12-24,https://boutiqo.co/stays/horto-convento-florence
+hotel-adler-cavalieri-florence,Hotel Adler Cavalieri,Florence,Italy,IT,at_the_hotel,2,,paid,,hoteladlercavalieri.com,2026-12-24,https://boutiqo.co/stays/hotel-adler-cavalieri-florence
+the-place-firenze-florence,The Place Firenze,Florence,Italy,IT,at_the_hotel,,,paid,,theplacefirenze.com,2026-12-24,https://boutiqo.co/stays/the-place-firenze-florence
+villa-nardi-residenza-d-epoca-florence,Villa Nardi - Residenza D'Epoca,Florence,Italy,IT,at_the_hotel,1,10,paid,,villanardi.it,2026-12-24,https://boutiqo.co/stays/villa-nardi-residenza-d-epoca-florence
+park-palace-hotel-florence,Park Palace Hotel,Florence,Italy,IT,car_park_nearby,,,,,parkpalace.com,2026-12-24,https://boutiqo.co/stays/park-palace-hotel-florence
+rivoli-boutique-hotel-florence,Rivoli Boutique Hotel,Florence,Italy,IT,car_park_nearby,,,,yes,hotelrivoli.it,2026-12-24,https://boutiqo.co/stays/rivoli-boutique-hotel-florence
+auteuil-manotel-geneva,Auteuil Manotel,Geneva,Switzerland,CH,at_the_hotel,,,paid,yes,hotelauteuilgeneva.com,2026-12-24,https://boutiqo.co/stays/auteuil-manotel-geneva
+n-vy-manotel-geneva,N’vY Manotel,Geneva,Switzerland,CH,at_the_hotel,2,,,yes,hotelnvygeneva.com,2026-12-24,https://boutiqo.co/stays/n-vy-manotel-geneva
+royal-manotel-geneva,Royal Manotel,Geneva,Switzerland,CH,at_the_hotel,2,,,,hotelroyalgeneva.com,2026-12-24,https://boutiqo.co/stays/royal-manotel-geneva
+gran-hotel-luna-de-granada-granada,Gran Hotel Luna de Granada,Granada,Spain,ES,at_the_hotel,4,,,,delunahotels.com,2026-12-24,https://boutiqo.co/stays/gran-hotel-luna-de-granada-granada
+turia-granada-granada,Turia Granada,Granada,Spain,ES,at_the_hotel,,,,,turiahotels.es,2026-12-24,https://boutiqo.co/stays/turia-granada-granada
+boston-hotel-hh-hamburg,Boston Hotel HH,Hamburg,Germany,DE,at_the_hotel,2,22,paid,,boston-hamburg.de,2026-12-24,https://boutiqo.co/stays/boston-hotel-hh-hamburg
+east-hotel-hamburg-hamburg,east Hotel Hamburg,Hamburg,Germany,DE,at_the_hotel,,,,,east-hamburg.de,2026-12-24,https://boutiqo.co/stays/east-hotel-hamburg-hamburg
+gastwerk-hotel-hamburg-hamburg,Gastwerk Hotel Hamburg,Hamburg,Germany,DE,at_the_hotel,4,22,free,,gastwerk.com,2026-12-24,https://boutiqo.co/stays/gastwerk-hotel-hamburg-hamburg
+hotel-st-annen-hamburg,Hotel St. Annen,Hamburg,Germany,DE,at_the_hotel,4,11,,,hotelstannen.de,2026-12-24,https://boutiqo.co/stays/hotel-st-annen-hamburg
+park-hotel-hagenbeck-hamburg,Park-Hotel Hagenbeck,Hamburg,Germany,DE,at_the_hotel,2,,free,,parkhotel-hagenbeck.de,2026-12-24,https://boutiqo.co/stays/park-hotel-hagenbeck-hamburg
+the-george-hamburg-hamburg,The George Hamburg,Hamburg,Germany,DE,at_the_hotel,6,,paid,,thegeorge-hotel.de,2026-12-24,https://boutiqo.co/stays/the-george-hamburg-hamburg
+hood-house-hamburg,hood house,Hamburg,Germany,DE,car_park_nearby,,,,,hood-house.de,2026-12-24,https://boutiqo.co/stays/hood-house-hamburg
+hotel-fabian-helsinki,Hotel Fabian,Helsinki,Finland,FI,car_park_nearby,8,,,,hotelfabian.com,2026-12-24,https://boutiqo.co/stays/hotel-fabian-helsinki
+hotel-lilla-roberts-helsinki,Hotel Lilla Roberts,Helsinki,Finland,FI,car_park_nearby,4,,,,lillaroberts.com,2026-12-24,https://boutiqo.co/stays/hotel-lilla-roberts-helsinki
+can-jaume-by-ocean-drive-ibiza,Can Jaume by Ocean Drive,Ibiza,Spain,ES,at_the_hotel,2,,,,od-hotels.com,2026-12-24,https://boutiqo.co/stays/can-jaume-by-ocean-drive-ibiza
+avena-boutique-hotel-by-artery-hotels-krakow,Avena Boutique Hotel by Artery Hotels,Krakow,Poland,PL,at_the_hotel,,,,,artery.com.pl,2026-12-24,https://boutiqo.co/stays/avena-boutique-hotel-by-artery-hotels-krakow
+galaxy-hotel-krakow,Galaxy Hotel,Krakow,Poland,PL,at_the_hotel,,,,,galaxyhotel.pl,2026-12-24,https://boutiqo.co/stays/galaxy-hotel-krakow
+hotel-krowodrza-krakow-krakow,Hotel Krowodrza  Krakow,Krakow,Poland,PL,at_the_hotel,2,,,,krowodrzahotel.pl,2026-12-24,https://boutiqo.co/stays/hotel-krowodrza-krakow-krakow
+hotel-centrale-lake-como,Hotel Centrale,Lake Como,Italy,IT,at_the_hotel,2,,paid,yes,centralehotel.it,2026-12-24,https://boutiqo.co/stays/hotel-centrale-lake-como
+hotel-como-lake-como,Hotel Como,Lake Como,Italy,IT,at_the_hotel,2,,paid,yes,hcomo.it,2026-12-24,https://boutiqo.co/stays/hotel-como-lake-como
+hotel-miralago-lake-como,Hotel Miralago,Lake Como,Italy,IT,at_the_hotel,,,,,miralagoluxuryapartments.com,2026-12-24,https://boutiqo.co/stays/hotel-miralago-lake-como
+palace-hotel-lake-como-lake-como,Palace Hotel Lake Como,Lake Como,Italy,IT,at_the_hotel,2,,,,palacehotel.it,2026-12-24,https://boutiqo.co/stays/palace-hotel-lake-como-lake-como
+altis-belem-hotel-spa-a-member-of-design-hotels-lisbon,"Altis Belem Hotel & Spa, a Member of Design Hotels",Lisbon,Portugal,PT,at_the_hotel,,,,,altishotels.com,2026-12-24,https://boutiqo.co/stays/altis-belem-hotel-spa-a-member-of-design-hotels-lisbon
+hotel-marques-de-pombal-lisbon,Hotel Marques De Pombal,Lisbon,Portugal,PT,at_the_hotel,,,,,hotel-marquesdepombal.pt,2026-12-24,https://boutiqo.co/stays/hotel-marques-de-pombal-lisbon
+inspira-liberdade-boutique-hotel-lisbon,Inspira Liberdade Boutique Hotel,Lisbon,Portugal,PT,at_the_hotel,3,,,,inspirahotels.com,2026-12-24,https://boutiqo.co/stays/inspira-liberdade-boutique-hotel-lisbon
+the-lumiares-lisbon,The Lumiares,Lisbon,Portugal,PT,at_the_hotel,,,,,thelumiares.com,2026-12-24,https://boutiqo.co/stays/the-lumiares-lisbon
+santiago-de-alfama-boutique-hotel-lisbon,Santiago de Alfama - Boutique Hotel,Lisbon,Portugal,PT,car_park_nearby,,,,,santiagodealfama.com,2026-12-24,https://boutiqo.co/stays/santiago-de-alfama-boutique-hotel-lisbon
+city-hotel-ljubljana-ljubljana,City Hotel Ljubljana,Ljubljana,Slovenia,SI,at_the_hotel,,22,paid,yes,cityhotel.si,2026-12-24,https://boutiqo.co/stays/city-hotel-ljubljana-ljubljana
+hotel-cubo-ljubljana,Hotel Cubo,Ljubljana,Slovenia,SI,at_the_hotel,,,,,hotelcubo.com,2026-12-24,https://boutiqo.co/stays/hotel-cubo-ljubljana
+hotel-nox-ljubljana,Hotel Nox,Ljubljana,Slovenia,SI,at_the_hotel,,,,,hotelnox.com,2026-12-24,https://boutiqo.co/stays/hotel-nox-ljubljana
+one66-hotel-ljubljana,ONE66 Hotel,Ljubljana,Slovenia,SI,at_the_hotel,2,,,,one66hotel.com,2026-12-24,https://boutiqo.co/stays/one66-hotel-ljubljana
+sea-containers-london-london,Sea Containers London,London,United Kingdom,GB,at_the_hotel,3,,,yes,seacontainerslondon.com,2026-12-24,https://boutiqo.co/stays/sea-containers-london-london
+the-leonard-hotel-london,The Leonard Hotel,London,United Kingdom,GB,at_the_hotel,,,,,theleonard.com,2026-12-24,https://boutiqo.co/stays/the-leonard-hotel-london
+one-hundred-shoreditch-london,One Hundred Shoreditch,London,United Kingdom,GB,car_park_nearby,,,,,onehundredshoreditch.com,2026-12-24,https://boutiqo.co/stays/one-hundred-shoreditch-london
+bikube-lyon-lyon,Bikube Lyon,Lyon,France,FR,at_the_hotel,,,,,bikube.co,2026-12-24,https://boutiqo.co/stays/bikube-lyon-lyon
+boscolo-lyon-hotel-spa-lyon,Boscolo Lyon Hôtel & Spa,Lyon,France,FR,at_the_hotel,,,,yes,boscolocollection.com,2026-12-24,https://boutiqo.co/stays/boscolo-lyon-hotel-spa-lyon
+hotel-alexandra-lyon,Hôtel Alexandra,Lyon,France,FR,at_the_hotel,,,paid,yes,hotel-alexandra-lyon.fr,2026-12-24,https://boutiqo.co/stays/hotel-alexandra-lyon
+hotel-le-roosevelt-lyon-lyon,Hôtel Le Roosevelt Lyon,Lyon,France,FR,at_the_hotel,,,,,hotel-roosevelt.com,2026-12-24,https://boutiqo.co/stays/hotel-le-roosevelt-lyon-lyon
+hotel-lyon-metropole-spa-lyon,Hôtel Lyon Métropole & Spa,Lyon,France,FR,at_the_hotel,,,,,lyonmetropole.com,2026-12-24,https://boutiqo.co/stays/hotel-lyon-metropole-spa-lyon
+mhl-maison-hotel-lyon-lyon,MHL - Maison Hotel Lyon,Lyon,France,FR,at_the_hotel,,,,,maisonhotellyon.com,2026-12-24,https://boutiqo.co/stays/mhl-maison-hotel-lyon-lyon
+villa-florentine-a-beauvallon-hotel-spa-lyon,"Villa Florentine, A Beauvallon Hotel & Spa",Lyon,France,FR,at_the_hotel,,,,,beauvallon.com,2026-12-24,https://boutiqo.co/stays/villa-florentine-a-beauvallon-hotel-spa-lyon
+artiem-madrid-madrid,ARTIEM Madrid,Madrid,Spain,ES,at_the_hotel,,,,,artiemhotels.com,2026-12-24,https://boutiqo.co/stays/artiem-madrid-madrid
+claridge-madrid-madrid,Claridge Madrid,Madrid,Spain,ES,at_the_hotel,,,paid,,hotelclaridge.com,2026-12-24,https://boutiqo.co/stays/claridge-madrid-madrid
+hospes-puerta-de-alcala-madrid,Hospes Puerta de Alcala,Madrid,Spain,ES,at_the_hotel,,,,,hospes.com,2026-12-24,https://boutiqo.co/stays/hospes-puerta-de-alcala-madrid
+hotel-liabeny-madrid,Hotel Liabeny,Madrid,Spain,ES,at_the_hotel,1,,paid,,liabeny.es,2026-12-24,https://boutiqo.co/stays/hotel-liabeny-madrid
+dear-hotel-madrid-madrid,Dear Hotel Madrid,Madrid,Spain,ES,car_park_nearby,,,,,dearhotelmadrid.com,2026-12-24,https://boutiqo.co/stays/dear-hotel-madrid-madrid
+hotel-villa-m-marseille-marseille,Hôtel Villa M Marseille,Marseille,France,FR,at_the_hotel,,,,,hotelvillam-marseille.com,2026-12-24,https://boutiqo.co/stays/hotel-villa-m-marseille-marseille
+grand-visconti-palace-milan,Grand Visconti Palace,Milan,Italy,IT,at_the_hotel,1,,paid,,grandviscontipalace.com,2026-12-24,https://boutiqo.co/stays/grand-visconti-palace-milan
+hotel-ariston-milan,Hotel Ariston,Milan,Italy,IT,at_the_hotel,1,,,,aristonhotel.com,2026-12-24,https://boutiqo.co/stays/hotel-ariston-milan
+boutique-hotel-germania-munich,Boutique Hotel Germania,Munich,Germany,DE,at_the_hotel,,,,,hotel-germania.net,2026-12-24,https://boutiqo.co/stays/boutique-hotel-germania-munich
+cortiina-hotel-munich,CORTIINA Hotel,Munich,Germany,DE,at_the_hotel,1,,,,cortiina.com,2026-12-24,https://boutiqo.co/stays/cortiina-hotel-munich
+hotel-europa-munich,Hotel Europa,Munich,Germany,DE,at_the_hotel,4,,,,hotel-europa.de,2026-12-24,https://boutiqo.co/stays/hotel-europa-munich
+marc-munchen-munich,Marc München,Munich,Germany,DE,at_the_hotel,1,11,paid,,hotel-marc.de,2026-12-24,https://boutiqo.co/stays/marc-munchen-munich
+schwabinger-wahrheit-by-geisel-munich,Schwabinger Wahrheit by Geisel,Munich,Germany,DE,at_the_hotel,2,,paid,,geisel-privathotels.de,2026-12-24,https://boutiqo.co/stays/schwabinger-wahrheit-by-geisel-munich
+platzl-hotel-superior-munich,Platzl Hotel - Superior,Munich,Germany,DE,car_park_nearby,,,,,platzl.de,2026-12-24,https://boutiqo.co/stays/platzl-hotel-superior-munich
+gounod-hotel-nice,Gounod Hotel,Nice,France,FR,at_the_hotel,,,,,gounod-nice.fr,2026-12-24,https://boutiqo.co/stays/gounod-hotel-nice
+hotel-christiania-teater-oslo,Hotel Christiania Teater,Oslo,Norway,NO,car_park_nearby,,,,,christianiateater.com,2026-12-24,https://boutiqo.co/stays/hotel-christiania-teater-oslo
+ars-magna-bleisure-hotel-palma-de-mallorca,Ars Magna Bleisure Hotel,Palma de Mallorca,Spain,ES,at_the_hotel,,,paid,,arsmagnahotel.com,2026-12-24,https://boutiqo.co/stays/ars-magna-bleisure-hotel-palma-de-mallorca
+hotel-opera-richepanse-paris,Hotel Opéra Richepanse,Paris,France,FR,car_park_nearby,,,,,richepanse.com,2026-12-24,https://boutiqo.co/stays/hotel-opera-richepanse-paris
+axis-porto-business-spa-hotel-porto,Axis Porto Business & Spa Hotel,Porto,Portugal,PT,at_the_hotel,,,,,axishoteis.com,2026-12-24,https://boutiqo.co/stays/axis-porto-business-spa-hotel-porto
+bfresh-hotel-padel-pool-fitness-adults-only-porto,"BFRESH Hotel - Padel, Pool & Fitness - Adults Only",Porto,Portugal,PT,at_the_hotel,,,,,bfreshhotel.pt,2026-12-24,https://boutiqo.co/stays/bfresh-hotel-padel-pool-fitness-adults-only-porto
+hotel-cristal-porto-porto,Hotel Cristal Porto,Porto,Portugal,PT,at_the_hotel,,,,,hoteiscristal.pt,2026-12-24,https://boutiqo.co/stays/hotel-cristal-porto-porto
+hotel-da-musica-porto,Hotel da Música,Porto,Portugal,PT,at_the_hotel,,,paid,,hoteldamusica.com,2026-12-24,https://boutiqo.co/stays/hotel-da-musica-porto
+neya-porto-hotel-porto,NEYA Porto Hotel,Porto,Portugal,PT,at_the_hotel,,,paid,,porto.neyahotels.com,2026-12-24,https://boutiqo.co/stays/neya-porto-hotel-porto
+987-design-prague-hotel-prague,987 Design Prague Hotel,Prague,Czechia,CZ,at_the_hotel,,,paid,,987praguehotel.com,2026-12-24,https://boutiqo.co/stays/987-design-prague-hotel-prague
+botanique-hotel-prague-prague,Botanique Hotel Prague,Prague,Czechia,CZ,at_the_hotel,,,free,,hotelbotanique.com,2026-12-24,https://boutiqo.co/stays/botanique-hotel-prague-prague
+hotel-julian-prague,Hotel Julian,Prague,Czechia,CZ,at_the_hotel,,,paid,,hoteljulian.com,2026-12-24,https://boutiqo.co/stays/hotel-julian-prague
+le-palais-art-hotel-prague-prague,Le Palais Art Hotel Prague,Prague,Czechia,CZ,at_the_hotel,,,paid,,lepalaishotel.eu,2026-12-24,https://boutiqo.co/stays/le-palais-art-hotel-prague-prague
+the-julius-prague-prague,The Julius Prague,Prague,Czechia,CZ,at_the_hotel,,,,,thejulius.eu,2026-12-24,https://boutiqo.co/stays/the-julius-prague-prague
+hotel-holt-the-art-hotel-reykjavik,Hotel Holt - The Art Hotel,Reykjavik,Iceland,IS,at_the_hotel,,,,,holt.is,2026-12-24,https://boutiqo.co/stays/hotel-holt-the-art-hotel-reykjavik
+hotel-lotus-reykjavik,Hotel Lotus,Reykjavik,Iceland,IS,at_the_hotel,,,,,hotellotus.is,2026-12-24,https://boutiqo.co/stays/hotel-lotus-reykjavik
+hotel-dei-borgognoni-rome,Hotel dei Borgognoni,Rome,Italy,IT,at_the_hotel,,,,,hotelborgognoni.com,2026-12-24,https://boutiqo.co/stays/hotel-dei-borgognoni-rome
+hotel-dei-mellini-rome,Hotel dei Mellini,Rome,Italy,IT,at_the_hotel,,,,,hotelmellini.com,2026-12-24,https://boutiqo.co/stays/hotel-dei-mellini-rome
+arte-hotel-salzburg-salzburg,arte Hotel Salzburg,Salzburg,Austria,AT,at_the_hotel,,,,,arte-hotels.at,2026-12-24,https://boutiqo.co/stays/arte-hotel-salzburg-salzburg
+cool-mama-hotel-salzburg-salzburg,COOL MAMA Hotel Salzburg,Salzburg,Austria,AT,at_the_hotel,23,22,,,coolmama.com,2026-12-24,https://boutiqo.co/stays/cool-mama-hotel-salzburg-salzburg
+design-hotel-zum-hirschen-salzburg-salzburg,Design Hotel zum Hirschen Salzburg,Salzburg,Austria,AT,at_the_hotel,3,,,,zumhirschen.at,2026-12-24,https://boutiqo.co/stays/design-hotel-zum-hirschen-salzburg-salzburg
+hotel-gasthof-brandstatter-salzburg,Hotel Gasthof Brandstätter,Salzburg,Austria,AT,at_the_hotel,2,,paid,,hotel-brandstaetter.com,2026-12-24,https://boutiqo.co/stays/hotel-gasthof-brandstatter-salzburg
+hotel-rosenvilla-salzburg,Hotel Rosenvilla,Salzburg,Austria,AT,at_the_hotel,,,paid,,rosenvilla.com,2026-12-24,https://boutiqo.co/stays/hotel-rosenvilla-salzburg
+hotel-salzburg-salzburg,Hotel Salzburg,Salzburg,Austria,AT,at_the_hotel,,,,,hotelsalzburg.at,2026-12-24,https://boutiqo.co/stays/hotel-salzburg-salzburg
+romantik-hotel-die-gersberg-alm-mit-panoramablick-auf-salzburg-und-outdoor-pool-ab-mai-salzburg,Romantik Hotel Die Gersberg Alm mit Panoramablick auf Salzburg und Outdoor Pool ab Mai,Salzburg,Austria,AT,at_the_hotel,,,paid,,gersbergalm.at,2026-12-24,https://boutiqo.co/stays/romantik-hotel-die-gersberg-alm-mit-panoramablick-auf-salzburg-und-outdoor-pool-ab-mai-salzburg
+hotel-tres-reyes-san-sebastian-san-sebastian,Hotel Tres Reyes San Sebastián,San Sebastian,Spain,ES,at_the_hotel,,,,,tresreyeshoteles.com,2026-12-24,https://boutiqo.co/stays/hotel-tres-reyes-san-sebastian-san-sebastian
+lasala-plaza-hotel-adults-only-san-sebastian,Lasala Plaza Hotel - Adults Only,San Sebastian,Spain,ES,car_park_nearby,,,,,lasalaplazahotel.com,2026-12-24,https://boutiqo.co/stays/lasala-plaza-hotel-adults-only-san-sebastian
+canaves-oia-suites-small-luxury-hotels-of-the-world-santorini,Canaves Oia Suites - Small Luxury Hotels of the World,Santorini,Greece,GR,at_the_hotel,,,,,canaves.com,2026-12-24,https://boutiqo.co/stays/canaves-oia-suites-small-luxury-hotels-of-the-world-santorini
+coolrooms-palacio-villapanes-5-gl-seville,CoolRooms Palacio Villapanés 5 GL,Seville,Spain,ES,at_the_hotel,,,,,coolrooms.com,2026-12-24,https://boutiqo.co/stays/coolrooms-palacio-villapanes-5-gl-seville
+hospes-las-casas-del-rey-de-baeza-a-member-of-design-hotels-seville,"Hospes Las Casas del Rey de Baeza, a Member of Design Hotels",Seville,Spain,ES,at_the_hotel,,,,,hospes.com,2026-12-24,https://boutiqo.co/stays/hospes-las-casas-del-rey-de-baeza-a-member-of-design-hotels-seville
+placido-y-grata-seville,Plácido y Grata,Seville,Spain,ES,car_park_nearby,,,,,placidoygratahotel.com,2026-12-24,https://boutiqo.co/stays/placido-y-grata-seville
+grand-hotel-ambasciatori-sorrento,Grand Hotel Ambasciatori,Sorrento,Italy,IT,at_the_hotel,,,,,ambasciatorisorrento.com,2026-12-24,https://boutiqo.co/stays/grand-hotel-ambasciatori-sorrento
+grand-hotel-aminta-sorrento,Grand Hotel Aminta,Sorrento,Italy,IT,at_the_hotel,3,,,,aminta.com,2026-12-24,https://boutiqo.co/stays/grand-hotel-aminta-sorrento
+hotel-continental-sorrento,Hotel Continental,Sorrento,Italy,IT,at_the_hotel,,,,,continentalsorrento.com,2026-12-24,https://boutiqo.co/stays/hotel-continental-sorrento
+hotel-la-vue-d-or-sorrento,Hotel La Vue d'Or,Sorrento,Italy,IT,at_the_hotel,,,paid,,lavuedor.it,2026-12-24,https://boutiqo.co/stays/hotel-la-vue-d-or-sorrento
+cora-hotel-split,Cora Hotel,Split,Croatia,HR,at_the_hotel,,,,,cora-hotel.com,2026-12-24,https://boutiqo.co/stays/cora-hotel-split
+cornaro-hotel-split,Cornaro Hotel,Split,Croatia,HR,at_the_hotel,,,free,,cornarohotel.com,2026-12-24,https://boutiqo.co/stays/cornaro-hotel-split
+hotel-corner-split,Hotel Corner,Split,Croatia,HR,at_the_hotel,,,,,hotelcorner.eu,2026-12-24,https://boutiqo.co/stays/hotel-corner-split
+marvie-hotel-health-split,Marvie Hotel & Health,Split,Croatia,HR,at_the_hotel,,,,,marviehotel.com,2026-12-24,https://boutiqo.co/stays/marvie-hotel-health-split
+bank-hotel-a-member-of-small-luxury-hotels-stockholm,"Bank Hotel, a Member of Small Luxury Hotels",Stockholm,Sweden,SE,at_the_hotel,,,,yes,bankhotel.se,2026-12-24,https://boutiqo.co/stays/bank-hotel-a-member-of-small-luxury-hotels-stockholm
+berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm,Berns Hotel – Boutique Hotel in the heart of Stockholm,Stockholm,Sweden,SE,at_the_hotel,,,,,berns.se,2026-12-24,https://boutiqo.co/stays/berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm
+mornington-hotel-bromma-stockholm,Mornington Hotel Bromma,Stockholm,Sweden,SE,at_the_hotel,,,,,mornington.se,2026-12-24,https://boutiqo.co/stays/mornington-hotel-bromma-stockholm
+hotel-kungstradgarden-stockholm,Hotel Kungsträdgården,Stockholm,Sweden,SE,car_park_nearby,,,,,hotelkungstradgarden.se,2026-12-24,https://boutiqo.co/stays/hotel-kungstradgarden-stockholm
+fonnental-design-hotel-tallinn-tallinn,Fonnental Design Hotel Tallinn,Tallinn,Estonia,EE,at_the_hotel,,,paid,,fonnentalhotel.com,2026-12-24,https://boutiqo.co/stays/fonnental-design-hotel-tallinn-tallinn
+the-von-stackelberg-hotel-tallinn-tallinn,The von Stackelberg Hotel Tallinn,Tallinn,Estonia,EE,at_the_hotel,,,,,vonstackelberghotel.com,2026-12-24,https://boutiqo.co/stays/the-von-stackelberg-hotel-tallinn-tallinn
+hotel-neptuno-playa-spa-valencia,Hotel Neptuno Playa & Spa,Valencia,Spain,ES,at_the_hotel,,,,,hotelneptunovalencia.com,2026-12-24,https://boutiqo.co/stays/hotel-neptuno-playa-spa-valencia
+puerta-serranos-by-myr-hotels-valencia,Puerta Serranos by MYR Hotels,Valencia,Spain,ES,at_the_hotel,,,paid,,myrhotels.com,2026-12-24,https://boutiqo.co/stays/puerta-serranos-by-myr-hotels-valencia
+sh-valencia-palace-valencia,SH Valencia Palace,Valencia,Spain,ES,at_the_hotel,,,,,sh-hoteles.com,2026-12-24,https://boutiqo.co/stays/sh-valencia-palace-valencia
+hotel-palace-verona-verona,Hotel Palace Verona,Verona,Italy,IT,at_the_hotel,,,,,hotelpalaceverona.com,2026-12-24,https://boutiqo.co/stays/hotel-palace-verona-verona
+artist-boutique-hotel-vienna,ARTIST Boutique Hotel,Vienna,Austria,AT,at_the_hotel,2,,,yes,artist-hotel.at,2026-12-24,https://boutiqo.co/stays/artist-boutique-hotel-vienna
+der-wilhelmshof-vienna,Der Wilhelmshof,Vienna,Austria,AT,at_the_hotel,,,paid,,derwilhelmshof.com,2026-12-24,https://boutiqo.co/stays/der-wilhelmshof-vienna
+henriette-stadthotel-vienna-vienna,Henriette Stadthotel Vienna,Vienna,Austria,AT,at_the_hotel,,,paid,,hotelhenriette.at,2026-12-24,https://boutiqo.co/stays/henriette-stadthotel-vienna-vienna
+hotel-secession-an-der-oper-vienna,Hotel Secession an der Oper,Vienna,Austria,AT,at_the_hotel,,,paid,,hotelsecession.com,2026-12-24,https://boutiqo.co/stays/hotel-secession-an-der-oper-vienna
+hotel-zeitgeist-vienna-hauptbahnhof-vienna,Hotel Zeitgeist Vienna Hauptbahnhof,Vienna,Austria,AT,at_the_hotel,,,free,,zeitgeist-vienna.com,2026-12-24,https://boutiqo.co/stays/hotel-zeitgeist-vienna-hauptbahnhof-vienna
+imlauer-hotel-nestroy-wien-vienna,IMLAUER Hotel Nestroy Wien,Vienna,Austria,AT,at_the_hotel,2,,,,imlauer.com,2026-12-24,https://boutiqo.co/stays/imlauer-hotel-nestroy-wien-vienna
+parks-73-the-townhouse-hotel-vienna,Parks 73 The Townhouse Hotel,Vienna,Austria,AT,at_the_hotel,2,,,,parks73.com,2026-12-24,https://boutiqo.co/stays/parks-73-the-townhouse-hotel-vienna
+boutique-hotel-spiess-spiess-vienna,Boutique Hotel Spiess & Spiess,Vienna,Austria,AT,car_park_nearby,,,,,spiess-vienna.at,2026-12-24,https://boutiqo.co/stays/boutique-hotel-spiess-spiess-vienna
+grand-ferdinand-vienna-your-hotel-in-the-city-center-vienna,Grand Ferdinand Vienna – Your Hotel In The City Center,Vienna,Austria,AT,car_park_nearby,4,,,,grandferdinand.com,2026-12-24,https://boutiqo.co/stays/grand-ferdinand-vienna-your-hotel-in-the-city-center-vienna
+hotel-johann-strauss-vienna,Hotel Johann Strauss,Vienna,Austria,AT,car_park_nearby,,,,yes,hoteljohannstrauss.at,2026-12-24,https://boutiqo.co/stays/hotel-johann-strauss-vienna
+hotel-josefshof-am-rathaus-vienna,Hotel Josefshof am Rathaus,Vienna,Austria,AT,car_park_nearby,,11,paid,,josefshof.com,2026-12-24,https://boutiqo.co/stays/hotel-josefshof-am-rathaus-vienna
+o11-boutique-hotel-vienna-vienna,O11 Boutique Hotel Vienna,Vienna,Austria,AT,car_park_nearby,,,paid,,o11-hotel.com,2026-12-24,https://boutiqo.co/stays/o11-boutique-hotel-vienna-vienna
+central-plaza-zurich,Central Plaza,Zurich,Switzerland,CH,at_the_hotel,,,paid,yes,central.ch,2026-12-24,https://boutiqo.co/stays/central-plaza-zurich
+opera-hotel-zurich-zurich,Opera Hotel Zürich,Zurich,Switzerland,CH,at_the_hotel,,,,yes,operahotel.ch,2026-12-24,https://boutiqo.co/stays/opera-hotel-zurich-zurich
+placid-hotel-design-lifestyle-zurich-zurich,Placid Hotel Design & Lifestyle Zurich,Zurich,Switzerland,CH,at_the_hotel,,,,,placid.ch,2026-12-24,https://boutiqo.co/stays/placid-hotel-design-lifestyle-zurich-zurich
+storchen-zurich-lifestyle-boutique-hotel-zurich,Storchen Zürich - Lifestyle Boutique Hotel,Zurich,Switzerland,CH,at_the_hotel,,,free,,storchen.ch,2026-12-24,https://boutiqo.co/stays/storchen-zurich-lifestyle-boutique-hotel-zurich
+the-home-hotel-zurich-a-member-of-design-hotels-zurich,The Home Hotel Zürich - a member of DESIGN HOTELS,Zurich,Switzerland,CH,at_the_hotel,,,,,thehomehotel.ch,2026-12-24,https://boutiqo.co/stays/the-home-hotel-zurich-a-member-of-design-hotels-zurich
+b2-hotel-zurich-zurich,B2 Hotel Zürich,Zurich,Switzerland,CH,car_park_nearby,,,paid,,b2hotel.ch,2026-12-24,https://boutiqo.co/stays/b2-hotel-zurich-zurich

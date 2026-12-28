@@ -50,6 +50,10 @@ Companion live guides on [Boutiqo](https://boutiqo.co) tracking hotel room scarc
 - [Adults-only small hotels in Europe, and from which age](https://founden-bot.github.io/small-hotels-europe-open-data/adults-only-small-hotels.html): 51
 - [Hotel rooms with a view in Europe: which small hotels see the sight from the room](https://founden-bot.github.io/small-hotels-europe-open-data/hotel-rooms-with-a-view.html): 386
 - [Small hotels in Europe with a gluten-free breakfast, by city](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-gluten-free-breakfast.html): 198
+- [Small hotels in Europe with a bathtub, and which room to book](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-bathtub.html): 288
+- [Small hotels in Europe with EV charging, by city](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-ev-charging.html): 199
+- [Small hotels in Europe with quiet rooms, and which to ask for](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-quiet-rooms.html): 315
+- [Small hotels in Europe with a baby cot, and where it is free](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-baby-cots.html): 687
 - [Do hotels in Europe charge for children? Free ages and cots, by country and hotel](https://founden-bot.github.io/small-hotels-europe-open-data/do-hotels-charge-for-children.html): 170
 - [Small hotels in Europe with free parking](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-free-parking.html): 128
 - [Small hotels in Europe with breakfast in the price](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-breakfast-included.html): 243
@@ -174,6 +178,10 @@ The middle price (median), with the number of hotels it is counted from. Left em
 - `claims.csv`: one row per answer (13,450 rows), with the website, the page and the day it was read
 - `city_index.csv`: the counts and middle prices of the 60 cities
 - `ski_spa_towns_2027.csv`: heights, pistes, lift dates, stations and 2027 events of 36 towns
+- `baby_cots.csv`: 687 hotels with a baby cot, and what it costs a guest
+- `quiet_rooms.csv`: the quiet rooms of 315 hotels, and what they face
+- `ev_charging.csv`: 199 hotels where a guest can charge an electric car, with the power and number of points where the hotel names them
+- `bathtub_rooms.csv`: the rooms with a bathtub at 288 hotels, and whether there is a separate shower
 - `gluten_free_breakfast.csv`: 198 hotels that serve something gluten-free at breakfast, how far each one goes and when it wants to be told
 - `rooms_with_a_view.csv`: 386 hotels with a room that looks out on a sight, a river or the sea, with the sight and the room
 - `adults_only.csv`: 51 hotels for adults only, with the youngest age each one takes

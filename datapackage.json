@@ -732,6 +732,262 @@
           ""
         ]
       }
+    },
+    {
+      "name": "bathtub_rooms",
+      "path": "bathtub_rooms.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/bathtub_rooms.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "288 of the 2,330 small hotels whose websites we read in 60 European cities say in which room a guest has a bathtub: 7 have one in every room, 281 name the rooms. 203 more write only \"bathtub or shower\" or that some rooms have one. Most are in Paris (40), Vienna (13) and Rome (12).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "room",
+            "type": "string"
+          },
+          {
+            "name": "separate_shower",
+            "type": "string"
+          },
+          {
+            "name": "freestanding",
+            "type": "string"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "ev_charging",
+      "path": "ev_charging.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/ev_charging.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "199 of the 2,330 small hotels whose websites we read in 60 European cities say where a guest can charge an electric car: 167 at the hotel itself and 32 in a car park nearby. 9 say that charging is free. Most are in Vienna (12), Dublin (8) and Barcelona (7).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "where",
+            "type": "string"
+          },
+          {
+            "name": "charging_points",
+            "type": "integer"
+          },
+          {
+            "name": "kilowatts",
+            "type": "number"
+          },
+          {
+            "name": "charging_costs",
+            "type": "string"
+          },
+          {
+            "name": "reserve_first",
+            "type": "string"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "quiet_rooms",
+      "path": "quiet_rooms.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/quiet_rooms.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "315 of the 2,329 small hotels whose websites we read in 60 European cities say which of their rooms are quiet: 233 name rooms on a courtyard, a garden or at the back, and 82 more say that every room is soundproofed or double-glazed. Most are in Paris (37), Vienna (20) and Munich (16).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "room",
+            "type": "string"
+          },
+          {
+            "name": "faces",
+            "type": "string"
+          },
+          {
+            "name": "hotel_calls_it_quiet",
+            "type": "string"
+          },
+          {
+            "name": "soundproofed",
+            "type": "string"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "baby_cots",
+      "path": "baby_cots.csv",
+      "url": "https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/baby_cots.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "687 of the 2,330 small hotels whose websites we read in 60 European cities say that they have a cot (crib) for a baby: 249 give it free, 64 at an extra cost, and 374 do not say what it costs. Most are in Paris (59), Vienna (31) and London (30).",
+      "schema": {
+        "fields": [
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "hotel",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "cot",
+            "type": "string"
+          },
+          {
+            "name": "fits_in",
+            "type": "string"
+          },
+          {
+            "name": "child_free_to_age",
+            "type": "integer"
+          },
+          {
+            "name": "source_site",
+            "type": "string"
+          },
+          {
+            "name": "read_on",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     }
   ]
 }
