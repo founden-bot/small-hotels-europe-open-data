@@ -34,7 +34,7 @@ Zimmer und Preise von heute auf der Karte, und die Hotels mit eigener Sauna oder
 - [Myer's Hotel Berlin](https://boutiqo.co/de/hotels/myer-s-hotel-berlin-berlin). Premium Plus Whirlpool: ein Whirlpool
 - [The Mandala Berlin, a Member of Design Hotels](https://boutiqo.co/de/hotels/the-mandala-berlin-a-member-of-design-hotels-berlin). Top of the Town: eine Whirlpool-Badewanne
 
-Berlin mit Fotos und Lage: https://boutiqo.co/de/staedte/berlin/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Berlin, mit Karte und Fotos: https://boutiqo.co/de/staedte/berlin/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Wien
 
@@ -42,7 +42,7 @@ Berlin mit Fotos und Lage: https://boutiqo.co/de/staedte/berlin/wo-uebernachten/
 - [Hotel Corvinus Vienna](https://boutiqo.co/de/hotels/hotel-corvinus-vienna-vienna). Executive Room: eine Whirlpool-Badewanne
 - [Hotel Kaiserhof Wien](https://boutiqo.co/de/hotels/hotel-kaiserhof-wien-vienna). Kaiserhof Suites: eine Whirlpool-Badewanne
 
-Wien mit Fotos und Lage: https://boutiqo.co/de/staedte/wien/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Wien, mit Karte und Fotos: https://boutiqo.co/de/staedte/wien/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Rom
 
@@ -62,7 +62,7 @@ Wien mit Fotos und Lage: https://boutiqo.co/de/staedte/wien/wo-uebernachten/whir
 - [Marcella Royal Hotel - Rooftop Garden](https://boutiqo.co/de/hotels/marcella-royal-hotel-rooftop-garden-rome). Suite with a jacuzzi bathtub: eine Whirlpool-Badewanne
 - [Rome Life Hotel](https://boutiqo.co/de/hotels/rome-life-hotel-rome). Grand Suite with Jacuzzi: eine Whirlpool-Badewanne
 
-Rom mit Fotos und Lage: https://boutiqo.co/de/staedte/rom/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Rom, mit Karte und Fotos: https://boutiqo.co/de/staedte/rom/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Venedig
 
@@ -77,7 +77,7 @@ Rom mit Fotos und Lage: https://boutiqo.co/de/staedte/rom/wo-uebernachten/whirlp
 - [Canaletto Luxury Suites - San Marco Luxury](https://boutiqo.co/de/hotels/canaletto-luxury-suites-san-marco-luxury-venice). Einige Zimmer: ein Whirlpool
 - [Hotel Santa Marina](https://boutiqo.co/de/hotels/hotel-santa-marina-venice). Einige Zimmer: eine Whirlpool-Badewanne
 
-Venedig mit Fotos und Lage: https://boutiqo.co/de/staedte/venedig/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Venedig, mit Karte und Fotos: https://boutiqo.co/de/staedte/venedig/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Barcelona
 
@@ -88,7 +88,7 @@ Venedig mit Fotos und Lage: https://boutiqo.co/de/staedte/venedig/wo-uebernachte
 - [Hotel Àmbit Barcelona](https://boutiqo.co/de/hotels/hotel-ambit-barcelona-barcelona). Deluxe Double Room with Spa Bath: eine Whirlpool-Badewanne
 - [Hotel Arconte, Adults Only](https://boutiqo.co/de/hotels/hotel-arconte-adults-only-barcelona). Einige Zimmer: eine Whirlpool-Badewanne
 
-Barcelona mit Fotos und Lage: https://boutiqo.co/de/staedte/barcelona/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Barcelona, mit Karte und Fotos: https://boutiqo.co/de/staedte/barcelona/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Paris
 
@@ -100,7 +100,7 @@ Barcelona mit Fotos und Lage: https://boutiqo.co/de/staedte/barcelona/wo-ueberna
 - [Hôtel Elysia by Inwood Hotels](https://boutiqo.co/de/hotels/hotel-elysia-by-inwood-hotels-paris). Einige Zimmer: eine Whirlpool-Badewanne
 - [Terrass" Hotel](https://boutiqo.co/de/hotels/terrass-hotel-paris). Einige Zimmer: ein Whirlpool
 
-Paris mit Fotos und Lage: https://boutiqo.co/de/staedte/paris/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Paris, mit Karte und Fotos: https://boutiqo.co/de/staedte/paris/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Palma de Mallorca
 
@@ -111,7 +111,7 @@ Paris mit Fotos und Lage: https://boutiqo.co/de/staedte/paris/wo-uebernachten/wh
 - [Nakar Hotel](https://boutiqo.co/de/hotels/nakar-hotel-palma-de-mallorca). Double with patio & hot tub: ein Whirlpool im Freien
 - [Palacio Ca Sa Galesa](https://boutiqo.co/de/hotels/palacio-ca-sa-galesa-palma-de-mallorca). Einige Zimmer: eine Whirlpool-Badewanne
 
-Palma de Mallorca mit Fotos und Lage: https://boutiqo.co/de/staedte/palma-de-mallorca/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Palma de Mallorca, mit Karte und Fotos: https://boutiqo.co/de/staedte/palma-de-mallorca/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Amsterdam
 
@@ -122,14 +122,14 @@ Palma de Mallorca mit Fotos und Lage: https://boutiqo.co/de/staedte/palma-de-mal
 - [Hotel De Hallen](https://boutiqo.co/de/hotels/hotel-de-hallen-amsterdam). Einige Zimmer: ein Whirlpool
 - [Hotel Estheréa](https://boutiqo.co/de/hotels/hotel-estherea-amsterdam). Einige Zimmer: ein Whirlpool
 
-Amsterdam mit Fotos und Lage: https://boutiqo.co/de/staedte/amsterdam/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Amsterdam, mit Karte und Fotos: https://boutiqo.co/de/staedte/amsterdam/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Prag
 
 - [Iron Gate Hotel & Suites Prague by BHG](https://boutiqo.co/de/hotels/iron-gate-hotel-suites-prague-by-bhg-prague). Goliath Suite: eine Whirlpool-Badewanne; Tower Suite: ein Whirlpool
 - [Hotel Metamorphis](https://boutiqo.co/de/hotels/hotel-metamorphis-prague). Einige Zimmer: ein Whirlpool
 
-Prag mit Fotos und Lage: https://boutiqo.co/de/staedte/prag/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Prag, mit Karte und Fotos: https://boutiqo.co/de/staedte/prag/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Florenz
 
@@ -147,32 +147,32 @@ Prag mit Fotos und Lage: https://boutiqo.co/de/staedte/prag/wo-uebernachten/whir
 - [The Frame Hotel](https://boutiqo.co/de/hotels/the-frame-hotel-florence). Suite Terrace: ein Whirlpool im Freien
 - [The Place Firenze](https://boutiqo.co/de/hotels/the-place-firenze-florence). Einige Zimmer: eine Whirlpool-Badewanne
 
-Florenz mit Fotos und Lage: https://boutiqo.co/de/staedte/florenz/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Florenz, mit Karte und Fotos: https://boutiqo.co/de/staedte/florenz/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### München
 
 - [CORTIINA Hotel](https://boutiqo.co/de/hotels/cortiina-hotel-munich). Suite: eine Whirlpool-Badewanne
 
-München mit Fotos und Lage: https://boutiqo.co/de/staedte/muenchen/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in München, mit Karte und Fotos: https://boutiqo.co/de/staedte/muenchen/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Köln
 
 - [Savoy Hotel](https://boutiqo.co/de/hotels/savoy-hotel-cologne). Suite with Whirlpool: ein Whirlpool; Junior suites: eine Whirlpool-Badewanne; THE Suite: eine Whirlpool-Badewanne
 - [Villahotel Rheinblick](https://boutiqo.co/de/hotels/villahotel-rheinblick-cologne). Deluxe rooms: ein Whirlpool
 
-Köln mit Fotos und Lage: https://boutiqo.co/de/staedte/koeln/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Köln, mit Karte und Fotos: https://boutiqo.co/de/staedte/koeln/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Salzburg
 
 - [Hotel Rosenvilla](https://boutiqo.co/de/hotels/hotel-rosenvilla-salzburg). Exclusive Suite: ein Whirlpool
 
-Salzburg mit Fotos und Lage: https://boutiqo.co/de/staedte/salzburg/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Salzburg, mit Karte und Fotos: https://boutiqo.co/de/staedte/salzburg/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Zürich
 
 - [Hotel St.Gotthard](https://boutiqo.co/de/hotels/hotel-st-gotthard-zurich?checkin=2027-02-12&checkout=2027-02-14). Junior Suites: eine Whirlpool-Badewanne; Senior Suites: eine Whirlpool-Badewanne; St. Gotthard Hotel Suite: eine Whirlpool-Badewanne (vom 12. bis 14. Februar 2027 noch frei, als wir am 25. Dezember nachsahen)
 
-Zürich mit Fotos und Lage: https://boutiqo.co/de/staedte/zuerich/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Zürich, mit Karte und Fotos: https://boutiqo.co/de/staedte/zuerich/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Verona
 
@@ -181,13 +181,13 @@ Zürich mit Fotos und Lage: https://boutiqo.co/de/staedte/zuerich/wo-uebernachte
 - [Hotel San Pietro](https://boutiqo.co/de/hotels/hotel-san-pietro-verona). Suite: eine Whirlpool-Badewanne
 - [Corte Ongaro Hotel](https://boutiqo.co/de/hotels/corte-ongaro-hotel-verona). Jedes Zimmer: ein Whirlpool
 
-Verona mit Fotos und Lage: https://boutiqo.co/de/staedte/verona/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Verona, mit Karte und Fotos: https://boutiqo.co/de/staedte/verona/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Comer See
 
 - [Grand Hotel Villa Serbelloni](https://boutiqo.co/de/hotels/grand-hotel-villa-serbelloni-lake-como). La Suite Imperiale: eine Whirlpool-Badewanne
 
-Comer See mit Fotos und Lage: https://boutiqo.co/de/staedte/comer-see/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Comer See, mit Karte und Fotos: https://boutiqo.co/de/staedte/comer-see/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Santorin
 
@@ -214,7 +214,7 @@ Comer See mit Fotos und Lage: https://boutiqo.co/de/staedte/comer-see/wo-ueberna
 - [Andronis Luxury Suites](https://boutiqo.co/de/hotels/andronis-luxury-suites-santorini). Jedes Zimmer: ein Whirlpool
 - [Modernity Suites](https://boutiqo.co/de/hotels/modernity-suites-santorini). Einige Zimmer: ein Whirlpool
 
-Santorin mit Fotos und Lage: https://boutiqo.co/de/staedte/santorin/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Santorin, mit Karte und Fotos: https://boutiqo.co/de/staedte/santorin/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Sorrent
 
@@ -233,7 +233,7 @@ Santorin mit Fotos und Lage: https://boutiqo.co/de/staedte/santorin/wo-uebernach
 - [Boutique Hotel Regina](https://boutiqo.co/de/hotels/boutique-hotel-regina-sorrento). Einige Zimmer: ein Whirlpool
 - [Hotel La Vue d'Or](https://boutiqo.co/de/hotels/hotel-la-vue-d-or-sorrento). Einige Zimmer: eine Whirlpool-Badewanne
 
-Sorrent mit Fotos und Lage: https://boutiqo.co/de/staedte/sorrent/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Sorrent, mit Karte und Fotos: https://boutiqo.co/de/staedte/sorrent/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Athen
 
@@ -250,7 +250,7 @@ Sorrent mit Fotos und Lage: https://boutiqo.co/de/staedte/sorrent/wo-uebernachte
 - [Pure Hotel by Athens Prime Hotels](https://boutiqo.co/de/hotels/pure-hotel-by-athens-prime-hotels-athens). Deluxe Room with Outdoor Hot tub: ein Whirlpool im Freien
 - [Gatsby Athens](https://boutiqo.co/de/hotels/gatsby-athens-athens). Einige Zimmer: ein Whirlpool im Freien
 
-Athen mit Fotos und Lage: https://boutiqo.co/de/staedte/athen/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Athen, mit Karte und Fotos: https://boutiqo.co/de/staedte/athen/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Neapel
 
@@ -265,7 +265,7 @@ Athen mit Fotos und Lage: https://boutiqo.co/de/staedte/athen/wo-uebernachten/wh
 - [Napoli Svelata](https://boutiqo.co/de/hotels/napoli-svelata-naples). Einige Zimmer: eine Whirlpool-Badewanne
 - [Relais Della Porta](https://boutiqo.co/de/hotels/relais-della-porta-naples). Einige Zimmer: ein Whirlpool
 
-Neapel mit Fotos und Lage: https://boutiqo.co/de/staedte/neapel/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Neapel, mit Karte und Fotos: https://boutiqo.co/de/staedte/neapel/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Sevilla
 
@@ -279,7 +279,7 @@ Neapel mit Fotos und Lage: https://boutiqo.co/de/staedte/neapel/wo-uebernachten/
 - [Las Casas de El Arenal](https://boutiqo.co/de/hotels/las-casas-de-el-arenal-seville). Einige Zimmer: eine Whirlpool-Badewanne
 - [Legado Magdalena Hotel](https://boutiqo.co/de/hotels/legado-magdalena-hotel-seville). Einige Zimmer: eine Whirlpool-Badewanne
 
-Sevilla mit Fotos und Lage: https://boutiqo.co/de/staedte/sevilla/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Sevilla, mit Karte und Fotos: https://boutiqo.co/de/staedte/sevilla/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Palermo
 
@@ -292,7 +292,7 @@ Sevilla mit Fotos und Lage: https://boutiqo.co/de/staedte/sevilla/wo-uebernachte
 - [Palazzo Brunaccini Boutique Hotel](https://boutiqo.co/de/hotels/palazzo-brunaccini-boutique-hotel-palermo). Deluxe: eine Whirlpool-Badewanne
 - [Villa del Gattopardo](https://boutiqo.co/de/hotels/villa-del-gattopardo-palermo). Suite Salina: eine Whirlpool-Badewanne
 
-Palermo mit Fotos und Lage: https://boutiqo.co/de/staedte/palermo/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Palermo, mit Karte und Fotos: https://boutiqo.co/de/staedte/palermo/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Mailand
 
@@ -304,7 +304,7 @@ Palermo mit Fotos und Lage: https://boutiqo.co/de/staedte/palermo/wo-uebernachte
 - [The Corner Duomo Hotel](https://boutiqo.co/de/hotels/the-corner-duomo-hotel-milan). The Suite with private SPA: ein Whirlpool
 - [The Street Milano Duomo | a Design Boutique Hotel](https://boutiqo.co/de/hotels/the-street-milano-duomo-a-design-boutique-hotel-milan). King Suite with Jacuzzi Bath: eine Whirlpool-Badewanne
 
-Mailand mit Fotos und Lage: https://boutiqo.co/de/staedte/mailand/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Mailand, mit Karte und Fotos: https://boutiqo.co/de/staedte/mailand/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Bologna
 
@@ -315,7 +315,7 @@ Mailand mit Fotos und Lage: https://boutiqo.co/de/staedte/mailand/wo-uebernachte
 - [Albergo Rossini 1936](https://boutiqo.co/de/hotels/albergo-rossini-1936-bologna). Suite Executive: eine Whirlpool-Badewanne; Junior Suite con Vasca Idromassaggio: eine Whirlpool-Badewanne
 - [Boutique Hotel Re Enzo](https://boutiqo.co/de/hotels/boutique-hotel-re-enzo-bologna). Junior Suite with Whirlpool: eine Whirlpool-Badewanne
 
-Bologna mit Fotos und Lage: https://boutiqo.co/de/staedte/bologna/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Bologna, mit Karte und Fotos: https://boutiqo.co/de/staedte/bologna/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Madrid
 
@@ -326,7 +326,7 @@ Bologna mit Fotos und Lage: https://boutiqo.co/de/staedte/bologna/wo-uebernachte
 - [Hotel Regina](https://boutiqo.co/de/hotels/hotel-regina-madrid). Penthouse with terrace and jacuzzi: ein Whirlpool
 - [Relais & Châteaux Heritage Madrid](https://boutiqo.co/de/hotels/relais-chateaux-heritage-madrid-madrid). Einige Zimmer: eine Whirlpool-Badewanne
 
-Madrid mit Fotos und Lage: https://boutiqo.co/de/staedte/madrid/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Madrid, mit Karte und Fotos: https://boutiqo.co/de/staedte/madrid/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Bordeaux
 
@@ -336,7 +336,7 @@ Madrid mit Fotos und Lage: https://boutiqo.co/de/staedte/madrid/wo-uebernachten/
 - [Hôtel Vatel](https://boutiqo.co/de/hotels/hotel-vatel-bordeaux). Luxury room: eine Whirlpool-Badewanne
 - [OMIRA - Nuits d'exception & Spa](https://boutiqo.co/de/hotels/omira-nuits-d-exception-spa-bordeaux). Einige Zimmer: ein Whirlpool
 
-Bordeaux mit Fotos und Lage: https://boutiqo.co/de/staedte/bordeaux/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Bordeaux, mit Karte und Fotos: https://boutiqo.co/de/staedte/bordeaux/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Marbella
 
@@ -346,7 +346,7 @@ Bordeaux mit Fotos und Lage: https://boutiqo.co/de/staedte/bordeaux/wo-uebernach
 - [Rio Real Golf & Hotel](https://boutiqo.co/de/hotels/rio-real-golf-hotel-marbella). Suite Albatros: eine Whirlpool-Badewanne
 - [The Marbella Heights Boutique Hotel](https://boutiqo.co/de/hotels/the-marbella-heights-boutique-hotel-marbella). Suite Mandara: eine Whirlpool-Badewanne
 
-Marbella mit Fotos und Lage: https://boutiqo.co/de/staedte/marbella/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Marbella, mit Karte und Fotos: https://boutiqo.co/de/staedte/marbella/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Ibiza
 
@@ -355,7 +355,7 @@ Marbella mit Fotos und Lage: https://boutiqo.co/de/staedte/marbella/wo-uebernach
 - [Mirador de Dalt Vila-Relais & Chateaux](https://boutiqo.co/de/hotels/mirador-de-dalt-vila-relais-chateaux-ibiza). Junior Suite: eine Whirlpool-Badewanne; Double Room: eine Whirlpool-Badewanne
 - [Can Jaume by Ocean Drive](https://boutiqo.co/de/hotels/can-jaume-by-ocean-drive-ibiza). Villa: ein Whirlpool im Freien
 
-Ibiza mit Fotos und Lage: https://boutiqo.co/de/staedte/ibiza/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Ibiza, mit Karte und Fotos: https://boutiqo.co/de/staedte/ibiza/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Nizza
 
@@ -364,7 +364,7 @@ Ibiza mit Fotos und Lage: https://boutiqo.co/de/staedte/ibiza/wo-uebernachten/wh
 - [Hotel Suisse](https://boutiqo.co/de/hotels/hotel-suisse-nice). Einige Zimmer: eine Whirlpool-Badewanne
 - [Hôtel Le Soleia by Inwood Hotels](https://boutiqo.co/de/hotels/hotel-le-soleia-by-inwood-hotels-nice). Einige Zimmer: eine Whirlpool-Badewanne
 
-Nizza mit Fotos und Lage: https://boutiqo.co/de/staedte/nizza/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Nizza, mit Karte und Fotos: https://boutiqo.co/de/staedte/nizza/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Split
 
@@ -373,7 +373,7 @@ Nizza mit Fotos und Lage: https://boutiqo.co/de/staedte/nizza/wo-uebernachten/wh
 - [Hotel Park Split](https://boutiqo.co/de/hotels/hotel-park-split-split). Executive Suite: ein Whirlpool im Freien
 - [briig boutique hotel](https://boutiqo.co/de/hotels/briig-boutique-hotel-split). Executive Suite: ein Whirlpool im Freien
 
-Split mit Fotos und Lage: https://boutiqo.co/de/staedte/split/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Split, mit Karte und Fotos: https://boutiqo.co/de/staedte/split/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Brüssel
 
@@ -381,7 +381,7 @@ Split mit Fotos und Lage: https://boutiqo.co/de/staedte/split/wo-uebernachten/wh
 - [Hotel Le Dixseptième](https://boutiqo.co/de/hotels/hotel-le-dixseptieme-brussels). Garden Superior Suite: ein Whirlpool
 - [Hotel Le Plaza Brussels](https://boutiqo.co/de/hotels/hotel-le-plaza-brussels-brussels). Presidential Suite: ein Whirlpool
 
-Brüssel mit Fotos und Lage: https://boutiqo.co/de/staedte/bruessel/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Brüssel, mit Karte und Fotos: https://boutiqo.co/de/staedte/bruessel/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Budapest
 
@@ -389,7 +389,7 @@ Brüssel mit Fotos und Lage: https://boutiqo.co/de/staedte/bruessel/wo-uebernach
 - [Up Hotel Budapest](https://boutiqo.co/de/hotels/up-hotel-budapest-budapest). Corner Suite terasszal és jacuzzi-val: ein Whirlpool
 - [Cotton House Budapest](https://boutiqo.co/de/hotels/cotton-house-budapest-budapest). Einige Zimmer: eine Whirlpool-Badewanne
 
-Budapest mit Fotos und Lage: https://boutiqo.co/de/staedte/budapest/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Budapest, mit Karte und Fotos: https://boutiqo.co/de/staedte/budapest/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Dubrovnik
 
@@ -397,7 +397,7 @@ Budapest mit Fotos und Lage: https://boutiqo.co/de/staedte/budapest/wo-uebernach
 - [Boutique & Beach Hotel Villa Wolff](https://boutiqo.co/de/hotels/boutique-beach-hotel-villa-wolff-dubrovnik). Suites with Balcony: eine Whirlpool-Badewanne
 - [The Pucic Palace](https://boutiqo.co/de/hotels/the-pucic-palace-dubrovnik). Deluxe Suite: eine Whirlpool-Badewanne
 
-Dubrovnik mit Fotos und Lage: https://boutiqo.co/de/staedte/dubrovnik/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Dubrovnik, mit Karte und Fotos: https://boutiqo.co/de/staedte/dubrovnik/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Porto
 
@@ -405,7 +405,7 @@ Dubrovnik mit Fotos und Lage: https://boutiqo.co/de/staedte/dubrovnik/wo-ueberna
 - [BessaHotel Baixa](https://boutiqo.co/de/hotels/bessahotel-baixa-porto). Superior Deluxe With Jacuzzi: ein Whirlpool im Freien
 - [Porto Palácio Hotel by The Editory](https://boutiqo.co/de/hotels/porto-palacio-hotel-by-the-editory-porto). Suite Deluxe Superior: eine Whirlpool-Badewanne
 
-Porto mit Fotos und Lage: https://boutiqo.co/de/staedte/porto/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Porto, mit Karte und Fotos: https://boutiqo.co/de/staedte/porto/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Tallinn
 
@@ -413,103 +413,103 @@ Porto mit Fotos und Lage: https://boutiqo.co/de/staedte/porto/wo-uebernachten/wh
 - [Kreutzwald Hotel Tallinn](https://boutiqo.co/de/hotels/kreutzwald-hotel-tallinn-tallinn?checkin=2027-02-12&checkout=2027-02-14). ZEN Room: eine Whirlpool-Badewanne (vom 12. bis 14. Februar 2027 noch frei, als wir am 25. Dezember nachsahen)
 - [The von Stackelberg Hotel Tallinn](https://boutiqo.co/de/hotels/the-von-stackelberg-hotel-tallinn-tallinn?checkin=2027-02-12&checkout=2027-02-14). ZEN Deluxe Room: ein Whirlpool (vom 12. bis 14. Februar 2027 noch frei, als wir am 25. Dezember nachsahen)
 
-Tallinn mit Fotos und Lage: https://boutiqo.co/de/staedte/tallinn/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Tallinn, mit Karte und Fotos: https://boutiqo.co/de/staedte/tallinn/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Brügge
 
 - [Hotel Van Cleef](https://boutiqo.co/de/hotels/hotel-van-cleef-bruges). Luxury Double Room: ein Whirlpool
 - [Hotel Jan Brito](https://boutiqo.co/de/hotels/hotel-jan-brito-bruges). Einige Zimmer: eine Whirlpool-Badewanne
 
-Brügge mit Fotos und Lage: https://boutiqo.co/de/staedte/bruegge/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Brügge, mit Karte und Fotos: https://boutiqo.co/de/staedte/bruegge/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Krakau
 
 - [Art Suites Luxury Hotel](https://boutiqo.co/de/hotels/art-suites-luxury-hotel-krakow). Penthouse Art Suite: eine Whirlpool-Badewanne; Royal Art Suite: eine Whirlpool-Badewanne; Grand Suite Deluxe: eine Whirlpool-Badewanne
 - [Hotel Apis](https://boutiqo.co/de/hotels/hotel-apis-krakow). Einige Zimmer: ein Whirlpool
 
-Krakau mit Fotos und Lage: https://boutiqo.co/de/staedte/krakau/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Krakau, mit Karte und Fotos: https://boutiqo.co/de/staedte/krakau/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Lissabon
 
 - [Altis Belem Hotel & Spa, a Member of Design Hotels](https://boutiqo.co/de/hotels/altis-belem-hotel-spa-a-member-of-design-hotels-lisbon). Quarto Club Premier: ein Whirlpool im Freien; Suite Diplomática Premier: ein Whirlpool im Freien
 - [Hotel Avenida Palace](https://boutiqo.co/de/hotels/hotel-avenida-palace-lisbon). Einige Zimmer: eine Whirlpool-Badewanne
 
-Lissabon mit Fotos und Lage: https://boutiqo.co/de/staedte/lissabon/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Lissabon, mit Karte und Fotos: https://boutiqo.co/de/staedte/lissabon/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Málaga
 
 - [Anahita Boutique Hotel](https://boutiqo.co/de/hotels/anahita-boutique-hotel-malaga). Pompeya Suite: ein Whirlpool
 - [Hotel MS Maestranza Málaga Centro](https://boutiqo.co/de/hotels/hotel-ms-maestranza-malaga-centro-malaga). Superior Rooms: eine Whirlpool-Badewanne
 
-Málaga mit Fotos und Lage: https://boutiqo.co/de/staedte/malaga/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Málaga, mit Karte und Fotos: https://boutiqo.co/de/staedte/malaga/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Stockholm
 
 - [Berns Hotel – Boutique Hotel in the heart of Stockholm](https://boutiqo.co/de/hotels/berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm?checkin=2027-02-12&checkout=2027-02-14). Balcony Suites: ein Whirlpool im Freien (vom 12. bis 14. Februar 2027 noch frei, als wir am 25. Dezember nachsahen)
 - [Villa Källhagen](https://boutiqo.co/de/hotels/villa-kallhagen-stockholm). Einige Zimmer: eine Whirlpool-Badewanne
 
-Stockholm mit Fotos und Lage: https://boutiqo.co/de/staedte/stockholm/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Stockholm, mit Karte und Fotos: https://boutiqo.co/de/staedte/stockholm/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Valencia
 
 - [Saman Hotel Boutique](https://boutiqo.co/de/hotels/saman-hotel-boutique-valencia). Deluxe Suite with Whirlpool Bathtub: eine Whirlpool-Badewanne
 - [Hotel Neptuno Playa & Spa](https://boutiqo.co/de/hotels/hotel-neptuno-playa-spa-valencia). Einige Zimmer: eine Whirlpool-Badewanne
 
-Valencia mit Fotos und Lage: https://boutiqo.co/de/staedte/valencia/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Valencia, mit Karte und Fotos: https://boutiqo.co/de/staedte/valencia/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Bath
 
 - [The Bird, Bath](https://boutiqo.co/de/hotels/the-bird-bath-bath). Deluxe King: eine Whirlpool-Badewanne
 
-Bath mit Fotos und Lage: https://boutiqo.co/de/staedte/bath/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Bath, mit Karte und Fotos: https://boutiqo.co/de/staedte/bath/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Bilbao
 
 - [Hotel Carlton](https://boutiqo.co/de/hotels/hotel-carlton-bilbao). Imperial Suite: eine Whirlpool-Badewanne
 
-Bilbao mit Fotos und Lage: https://boutiqo.co/de/staedte/bilbao/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Bilbao, mit Karte und Fotos: https://boutiqo.co/de/staedte/bilbao/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Dublin
 
 - [The Chancery Hotel](https://boutiqo.co/de/hotels/the-chancery-hotel-dublin). Einige Zimmer: ein Whirlpool
 
-Dublin mit Fotos und Lage: https://boutiqo.co/de/staedte/dublin/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Dublin, mit Karte und Fotos: https://boutiqo.co/de/staedte/dublin/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Edinburgh
 
 - [Nira Caledonia](https://boutiqo.co/de/hotels/nira-caledonia-edinburgh). Jacuzzi Suite: ein Whirlpool
 
-Edinburgh mit Fotos und Lage: https://boutiqo.co/de/staedte/edinburgh/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Edinburgh, mit Karte und Fotos: https://boutiqo.co/de/staedte/edinburgh/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Genf
 
 - [Beau Rivage Geneva](https://boutiqo.co/de/hotels/beau-rivage-geneva-geneva). Presidential Suite: eine Whirlpool-Badewanne; Empress Sissi Suite: eine Whirlpool-Badewanne
 
-Genf mit Fotos und Lage: https://boutiqo.co/de/staedte/genf/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Genf, mit Karte und Fotos: https://boutiqo.co/de/staedte/genf/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### London
 
 - [The Exhibitionist Hotel](https://boutiqo.co/de/hotels/the-exhibitionist-hotel-london). Squint Splash Suite Room: ein Whirlpool
 
-London mit Fotos und Lage: https://boutiqo.co/de/staedte/london/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in London, mit Karte und Fotos: https://boutiqo.co/de/staedte/london/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Lyon
 
 - [MiHotel](https://boutiqo.co/de/hotels/mihotel-lyon). Suite Velours: ein Whirlpool
 
-Lyon mit Fotos und Lage: https://boutiqo.co/de/staedte/lyon/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Lyon, mit Karte und Fotos: https://boutiqo.co/de/staedte/lyon/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### Reykjavik
 
 - [Reykjavik Domes](https://boutiqo.co/de/hotels/reykjavik-domes-reykjavik). Standard Dome: ein Whirlpool im Freien; Deluxe Dome: ein Whirlpool im Freien; King Suite: ein Whirlpool im Freien
 
-Reykjavik mit Fotos und Lage: https://boutiqo.co/de/staedte/reykjavik/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in Reykjavik, mit Karte und Fotos: https://boutiqo.co/de/staedte/reykjavik/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ### San Sebastián
 
 - [Hotel de Londres y de Inglaterra](https://boutiqo.co/de/hotels/hotel-de-londres-y-de-inglaterra-san-sebastian). Penthouse with Terrace and Jacuzzi: ein Whirlpool
 
-San Sebastián mit Fotos und Lage: https://boutiqo.co/de/staedte/san-sebastian/wo-uebernachten/whirlpool-im-zimmer
+Zimmer und Preise von heute in San Sebastián, mit Karte und Fotos: https://boutiqo.co/de/staedte/san-sebastian/wo-uebernachten/whirlpool-im-zimmer#prices
 
 ## So ist die Liste entstanden
 
