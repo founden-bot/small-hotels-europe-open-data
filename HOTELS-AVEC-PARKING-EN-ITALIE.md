@@ -1,6 +1,6 @@
-# Hôtels avec parking en Italie : 85 petits hôtels avec le prix du parking (Florence, Sorrente, Milan, Bologne et 4 autres villes)
+# Hôtels avec parking en Italie : 83 petits hôtels avec le prix du parking (Florence, Sorrente, Milan, Bologne et 4 autres villes)
 
-**85 petits hôtels en Italie disent sur leur propre site ce que coûte le parking. Il est gratuit dans 20 d'entre eux. 65 donnent un prix : de 5 € à 80 € pour un jour ou une nuit, 30 € au plus pour la moitié d'entre eux.**
+**83 petits hôtels en Italie disent sur leur propre site ce que coûte le parking. Il est gratuit dans 20 d'entre eux. 63 donnent un prix : de 5 € à 80 € pour un jour ou une nuit, 30 € au plus pour la moitié d'entre eux.**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
 
@@ -96,7 +96,6 @@ Sorrente, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr
 - [TownHouse 33 Boutique Hotel](https://boutiqo.co/fr/hotels/townhouse-33-boutique-hotel-milan) : parking à proximité, à 250 m, 20 € par jour
 - [Smart Hotel Central](https://boutiqo.co/fr/hotels/smart-hotel-central-milan) : parking à proximité, 26 € par jour
 - [Hotel Regina](https://boutiqo.co/fr/hotels/hotel-regina-milan) : parking à proximité, 30 € par nuit, à réserver
-- [Palazzo Vittoria Hotel Milano](https://boutiqo.co/fr/hotels/palazzo-vittoria-hotel-milano-milan) : parking à proximité, 35 € par nuit
 - [Windsor Hotel Milano](https://boutiqo.co/fr/hotels/windsor-hotel-milano-milan) : parking à proximité, 40 € par jour, à réserver
 - [Hotel Manin](https://boutiqo.co/fr/hotels/hotel-manin-milan) : parking à proximité, de 42 € à 60 € par nuit
 - [The Corner Duomo Hotel](https://boutiqo.co/fr/hotels/the-corner-duomo-hotel-milan) : parking à proximité, de 80 € à 100 € par jour
@@ -122,7 +121,6 @@ Bologne, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/
 - [Palazzo Goyze](https://boutiqo.co/fr/hotels/palazzo-goyze-naples) : parking à l'hôtel, 25 € par nuit, à réserver
 - [Costantinopoli 104](https://boutiqo.co/fr/hotels/costantinopoli-104-naples) : parking pour les clients, 35 € par jour
 - [Le Cheminée Business Hotel Napoli](https://boutiqo.co/fr/hotels/le-cheminee-business-hotel-napoli-naples) : parking à proximité, 10 € par jour
-- [Casa D Hotel Napoli](https://boutiqo.co/fr/hotels/casa-d-hotel-napoli-naples) : parking à proximité, 18 € par jour
 - [Relais sul Mare Boutique Hotel](https://boutiqo.co/fr/hotels/relais-sul-mare-boutique-hotel-naples) : parking à proximité, 20 € par jour
 - [Culture Hotel Centro Storico](https://boutiqo.co/fr/hotels/culture-hotel-centro-storico-naples) : parking à proximité, 25 € par jour
 - [Prestige Rooms Chiaia](https://boutiqo.co/fr/hotels/prestige-rooms-chiaia-naples) : parking à proximité, de 35 € à 40 € par nuit
@@ -159,6 +157,6 @@ Lac de Côme, chambres et prix du jour, avec carte et photos : https://boutiqo.c
 
 ## Comment la liste est faite
 
-Le 24 décembre 2026, nous avons lu les sites de petits hôtels. Un hôtel n'est ici que si son propre site dit que le parking est gratuit ou en donne le prix. 173 autres petits hôtels en Italie proposent un parking sans dire le prix. Les prix changent, demandez avant de réserver.
+Le 24 décembre 2026, nous avons lu les sites de petits hôtels. Un hôtel n'est ici que si son propre site dit que le parking est gratuit ou en donne le prix. 166 autres petits hôtels en Italie proposent un parking sans dire le prix. Les prix changent, demandez avant de réserver.
 
 Libre d'utilisation en citant Boutiqo (https://boutiqo.co) comme source ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)).
