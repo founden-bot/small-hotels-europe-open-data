@@ -1,6 +1,6 @@
-# Hotels met parkeerplaats in Italië: 85 kleine hotels met de prijs van het parkeren (Florence, Sorrento, Milaan, Bologna en 4 andere steden)
+# Hotels met parkeerplaats in Italië: 83 kleine hotels met de prijs van het parkeren (Florence, Sorrento, Milaan, Bologna en 4 andere steden)
 
-**85 kleine hotels in Italië zeggen op hun eigen website wat parkeren kost. Bij 20 is het gratis. 65 noemen een prijs: van € 5 tot € 80 voor een dag of een nacht, en de helft daarvan vraagt hooguit € 30.**
+**83 kleine hotels in Italië zeggen op hun eigen website wat parkeren kost. Bij 20 is het gratis. 63 noemen een prijs: van € 5 tot € 80 voor een dag of een nacht, en de helft daarvan vraagt hooguit € 30.**
 
 Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
 
@@ -96,7 +96,6 @@ Kamers en prijzen van vandaag in Sorrento, met kaart en foto's: https://boutiqo.
 - [TownHouse 33 Boutique Hotel](https://boutiqo.co/nl/hotels/townhouse-33-boutique-hotel-milan): parkeren in de buurt, op 250 m, € 20 per dag
 - [Smart Hotel Central](https://boutiqo.co/nl/hotels/smart-hotel-central-milan): parkeren in de buurt, € 26 per dag
 - [Hotel Regina](https://boutiqo.co/nl/hotels/hotel-regina-milan): parkeren in de buurt, € 30 per nacht, vooraf reserveren
-- [Palazzo Vittoria Hotel Milano](https://boutiqo.co/nl/hotels/palazzo-vittoria-hotel-milano-milan): parkeren in de buurt, € 35 per nacht
 - [Windsor Hotel Milano](https://boutiqo.co/nl/hotels/windsor-hotel-milano-milan): parkeren in de buurt, € 40 per dag, vooraf reserveren
 - [Hotel Manin](https://boutiqo.co/nl/hotels/hotel-manin-milan): parkeren in de buurt, € 42 tot € 60 per nacht
 - [The Corner Duomo Hotel](https://boutiqo.co/nl/hotels/the-corner-duomo-hotel-milan): parkeren in de buurt, € 80 tot € 100 per dag
@@ -122,7 +121,6 @@ Kamers en prijzen van vandaag in Bologna, met kaart en foto's: https://boutiqo.c
 - [Palazzo Goyze](https://boutiqo.co/nl/hotels/palazzo-goyze-naples): parkeren bij het hotel, € 25 per nacht, vooraf reserveren
 - [Costantinopoli 104](https://boutiqo.co/nl/hotels/costantinopoli-104-naples): parkeren voor gasten, € 35 per dag
 - [Le Cheminée Business Hotel Napoli](https://boutiqo.co/nl/hotels/le-cheminee-business-hotel-napoli-naples): parkeren in de buurt, € 10 per dag
-- [Casa D Hotel Napoli](https://boutiqo.co/nl/hotels/casa-d-hotel-napoli-naples): parkeren in de buurt, € 18 per dag
 - [Relais sul Mare Boutique Hotel](https://boutiqo.co/nl/hotels/relais-sul-mare-boutique-hotel-naples): parkeren in de buurt, € 20 per dag
 - [Culture Hotel Centro Storico](https://boutiqo.co/nl/hotels/culture-hotel-centro-storico-naples): parkeren in de buurt, € 25 per dag
 - [Prestige Rooms Chiaia](https://boutiqo.co/nl/hotels/prestige-rooms-chiaia-naples): parkeren in de buurt, € 35 tot € 40 per nacht
@@ -159,6 +157,6 @@ Kamers en prijzen van vandaag in Comomeer, met kaart en foto's: https://boutiqo.
 
 ## Zo is de lijst gemaakt
 
-Op 24 december 2026 lazen we de websites van kleine hotels. Een hotel staat hier alleen als de eigen website zegt dat parkeren gratis is of de prijs noemt. Nog 173 kleine hotels in Italië bieden parkeren aan zonder de prijs te noemen. Prijzen veranderen, dus vraag het voordat u boekt.
+Op 24 december 2026 lazen we de websites van kleine hotels. Een hotel staat hier alleen als de eigen website zegt dat parkeren gratis is of de prijs noemt. Nog 166 kleine hotels in Italië bieden parkeren aan zonder de prijs te noemen. Prijzen veranderen, dus vraag het voordat u boekt.
 
 Vrij te gebruiken met Boutiqo (https://boutiqo.co) als bron ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl)).
