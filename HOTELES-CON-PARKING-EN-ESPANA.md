@@ -1,6 +1,6 @@
-# Hoteles con parking en España: 61 hoteles pequeños con el precio del aparcamiento (Barcelona, Palma de Mallorca, Sevilla, Madrid y 6 ciudades más)
+# Hoteles con parking en España: 60 hoteles pequeños con el precio del aparcamiento (Barcelona, Palma de Mallorca, Sevilla, Madrid y 6 ciudades más)
 
-**61 hoteles pequeños en España dicen en su propia web lo que cuesta aparcar. En 12 es gratis. 49 dan un precio: de 15 € a 60 € por un día o una noche, y la mitad de ellos pide 27 € como máximo.**
+**60 hoteles pequeños en España dicen en su propia web lo que cuesta aparcar. En 11 es gratis. 49 dan un precio: de 15 € a 60 € por un día o una noche, y la mitad de ellos pide 27 € como máximo.**
 
 Lista elaborada por Boutiqo (https://boutiqo.co), un comparador de hoteles pequeños en Europa, a partir de sus propias comprobaciones. Al final explicamos cómo lo miramos.
 
@@ -57,7 +57,6 @@ Barcelona, habitaciones y precios de hoy, con mapa y fotos: https://boutiqo.co/c
 - [Hotel El Llorenç Parc de la Mar - Adults Only](https://boutiqo.co/stays/hotel-el-llorenc-parc-de-la-mar-adults-only-palma-de-mallorca): el hotel aparca su coche, 37 € por noche, con reserva
 - [Hotel Gloria de Sant Jaume](https://boutiqo.co/stays/hotel-gloria-de-sant-jaume-palma-de-mallorca): parking en el hotel, 40 € por día
 - [Sant Jaume Design Hotel](https://boutiqo.co/stays/sant-jaume-design-hotel-palma-de-mallorca): parking en el hotel, 40 € por día
-- [Casa Molinar](https://boutiqo.co/stays/casa-molinar-palma-de-mallorca): parking cerca, gratis
 - [Puro Grand Hotel](https://boutiqo.co/stays/puro-grand-hotel-palma-de-mallorca): parking cerca, a 150 m, 30 € por día
 - [Santa Clara Urban Hotel & Spa](https://boutiqo.co/stays/santa-clara-urban-hotel-spa-palma-de-mallorca): parking cerca, 30 € por día, con reserva
 
