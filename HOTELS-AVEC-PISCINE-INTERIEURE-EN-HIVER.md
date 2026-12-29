@@ -1,6 +1,6 @@
-# Week-end d'hiver en ville avec piscine : 55 petits hôtels en Europe avec piscine intérieure ou ouverte toute l'année (Paris, Marseille, Lyon, Bordeaux, Lisbonne)
+# Week-end d'hiver en ville avec piscine : 54 petits hôtels en Europe avec piscine intérieure ou ouverte toute l'année (Paris, Marseille, Lyon, Bordeaux, Lisbonne)
 
-**55 petits hôtels dans 33 villes d'Europe ont, selon leur propre site, une piscine pour l'hiver : 46 une piscine intérieure, 9 une piscine ouverte toute l'année. Les villes qui en ont le plus : Séville (4), Palma de Majorque (4), Lisbonne (3), Porto (3), Dubrovnik (3) et Salzbourg (3).**
+**54 petits hôtels dans 33 villes d'Europe ont, selon leur propre site, une piscine pour l'hiver : 46 une piscine intérieure, 8 une piscine ouverte toute l'année. Les villes qui en ont le plus : Palma de Majorque (4), Lisbonne (3), Porto (3), Séville (3), Dubrovnik (3) et Salzbourg (3).**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
 
@@ -59,7 +59,6 @@ Chambres et prix du jour sur la carte, et tous les petits hôtels avec piscine :
 ### Séville
 
 - [Hotel Amadeus Sevilla](https://boutiqo.co/fr/hotels/hotel-amadeus-sevilla-seville) : piscine extérieure, ouverte toute l'année, chauffée
-- [Alcázar de María](https://boutiqo.co/fr/hotels/alcazar-de-maria-seville) : piscine ouverte toute l'année
 - [Monte Triana](https://boutiqo.co/fr/hotels/monte-triana-seville) : piscine sur le toit, ouverte toute l'année, non chauffée
 - [Sweet Sevilla Suites - Smart Hotel](https://boutiqo.co/fr/hotels/sweet-sevilla-suites-smart-hotel-seville) : piscine sur le toit, ouverte toute l'année
 
@@ -172,6 +171,6 @@ Chambres et prix du jour sur la carte, et tous les petits hôtels avec piscine :
 
 ## Comment la liste est faite
 
-Le 24 décembre 2026, nous avons lu les sites de 2 335 petits hôtels dans 60 villes. 235 disent que leurs clients peuvent utiliser une piscine. Sont ici ceux dont la piscine est à l'intérieur ou ouverte toute l'année.
+Le 24 décembre 2026, nous avons lu les sites de 2 289 petits hôtels dans 60 villes. 234 disent que leurs clients peuvent utiliser une piscine. Sont ici ceux dont la piscine est à l'intérieur ou ouverte toute l'année.
 
 Libre d'utilisation en citant Boutiqo (https://boutiqo.co) comme source ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)).
