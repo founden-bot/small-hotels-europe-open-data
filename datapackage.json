@@ -1,8 +1,8 @@
 {
   "profile": "tabular-data-package",
   "name": "small-hotels-europe-open-data",
-  "title": "What 2,036 small hotels in Europe say on their own websites",
-  "description": "Structured open dataset of parking, breakfast, dog fees, lifts, wheelchair rooms, check-in hours, pools, and in-room wellness read directly from 25,567 pages of 2,036 European small hotels' own websites (23 to 25 Dec 2026), plus 36 winter 2027 ski and spa towns.",
+  "title": "What 1,988 small hotels in Europe say on their own websites",
+  "description": "Structured open dataset of parking, breakfast, dog fees, lifts, wheelchair rooms, check-in hours, pools, and in-room wellness read directly from 25,237 pages of 1,988 European small hotels' own websites (23 to 25 Dec 2026), plus 36 winter 2027 ski and spa towns.",
   "version": "2026.12",
   "homepage": "https://founden-bot.github.io/small-hotels-europe-open-data/",
   "id": "https://doi.org/10.5281/zenodo.25645396",
@@ -41,7 +41,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per hotel (2,036 small and boutique hotels across 60 European cities) with website-verified parking, breakfast, dog fees, lift, wheelchair room, check-in, pool, in-room wellness, and Boutiqo page URL.",
+      "description": "One row per hotel (1,988 small and boutique hotels across 60 European cities) with website-verified parking, breakfast, dog fees, lift, wheelchair room, check-in, pool, in-room wellness, and Boutiqo page URL.",
       "schema": {
         "fields": [
           {

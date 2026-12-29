@@ -1,10 +1,10 @@
-# What 2,036 small hotels in Europe say on their own websites
+# What 1,988 small hotels in Europe say on their own websites
 
-What small hotels charge for parking, breakfast and dogs, and whether they have a lift, a room for a wheelchair, a pool or a hot tub in the room. For 2,036 small and boutique hotels in 60 European cities, read on 25,567 pages of the hotels' own websites on 23 to 25 December 2026. Also: 106 ski villages and thermal spa towns in the Alps and around them for winter 2027.
+What small hotels charge for parking, breakfast and dogs, and whether they have a lift, a room for a wheelchair, a pool or a hot tub in the room. For 1,988 small and boutique hotels in 60 European cities, read on 25,237 pages of the hotels' own websites on 23 to 25 December 2026. Also: 106 ski villages and thermal spa towns in the Alps and around them for winter 2027.
 
 ## 2027 European Hotel City Tax Rates (30 Cities, Effective 1 January 2027)
 
-Official 2027 municipal hotel tourist tax rules verified on 26 December 2026 across 30 major European city-break destinations, paired with median boutique hotel parking and breakfast costs from our 2,036-hotel audit (`city_taxes_2027.csv`):
+Official 2027 municipal hotel tourist tax rules verified on 26 December 2026 across 30 major European city-break destinations, paired with median boutique hotel parking and breakfast costs from our 1,988-hotel audit (`city_taxes_2027.csv`):
 
 - **Biggest 2027 tax rises:** Amsterdam rises from 12.5% to **16%** of the net room rate on 1 January 2027 (EUR 105.60 tax on a 3-night EUR 220/night stay); Vienna rises from 5% to **8%** on 1 July 2027; Salzburg rises to **EUR 4.05** in January and **EUR 4.65** in May 2027; Edinburgh applies its **5%** Visitor Levy (capped at 5 nights); Krakow introduces **PLN 5** (~EUR 1.15)/night on 1 January 2027.
 - **Highest flat per-person rates (4-star):** Paris **EUR 8.45**/adult/night, Barcelona **EUR 8.40**/adult/night, Rome **EUR 7.50**, Florence **EUR 7.00**, Bologna up to **EUR 7.00**.
@@ -75,65 +75,65 @@ The middle price (median), with the number of hotels it is counted from. Left em
 
 | City | Hotels read | Parking a night | Breakfast | Dog a night |
 | --- | --- | --- | --- | --- |
-| [Amsterdam](https://founden-bot.github.io/small-hotels-europe-open-data/amsterdam.html) | 64 | €35 (22) | €23 (14) | €30 (7) |
+| [Amsterdam](https://founden-bot.github.io/small-hotels-europe-open-data/amsterdam.html) | 62 | €35 (22) | €23 (14) | €30 (7) |
 | [Antwerp](https://founden-bot.github.io/small-hotels-europe-open-data/antwerp.html) | 15 | €27 (7) | €25 (5) |  |
-| [Athens](https://founden-bot.github.io/small-hotels-europe-open-data/athens.html) | 60 |  |  |  |
-| [Barcelona](https://founden-bot.github.io/small-hotels-europe-open-data/barcelona.html) | 66 | €28 (9) | €16 (8) |  |
+| [Athens](https://founden-bot.github.io/small-hotels-europe-open-data/athens.html) | 58 |  |  |  |
+| [Barcelona](https://founden-bot.github.io/small-hotels-europe-open-data/barcelona.html) | 65 | €28 (9) | €16 (8) |  |
 | [Basel](https://founden-bot.github.io/small-hotels-europe-open-data/basel.html) | 14 | CHF 25 (5) | CHF 25 (5) |  |
 | [Bath](https://founden-bot.github.io/small-hotels-europe-open-data/bath.html) | 13 | £21 (6) |  |  |
 | [Berlin](https://founden-bot.github.io/small-hotels-europe-open-data/berlin.html) | 38 | €20 (17) | €21.50 (12) | €22.50 (8) |
-| [Bilbao](https://founden-bot.github.io/small-hotels-europe-open-data/bilbao.html) | 4 |  |  |  |
+| [Bilbao](https://founden-bot.github.io/small-hotels-europe-open-data/bilbao.html) | 3 |  |  |  |
 | [Bologna](https://founden-bot.github.io/small-hotels-europe-open-data/bologna.html) | 24 |  |  |  |
-| [Bordeaux](https://founden-bot.github.io/small-hotels-europe-open-data/bordeaux.html) | 21 | €25 (8) | €19 (7) | €20 (5) |
-| [Bruges](https://founden-bot.github.io/small-hotels-europe-open-data/bruges.html) | 26 | €30 (16) | €20 (9) |  |
+| [Bordeaux](https://founden-bot.github.io/small-hotels-europe-open-data/bordeaux.html) | 20 | €25 (8) | €19 (7) | €20 (5) |
+| [Bruges](https://founden-bot.github.io/small-hotels-europe-open-data/bruges.html) | 25 | €30 (16) | €20 (9) |  |
 | [Brussels](https://founden-bot.github.io/small-hotels-europe-open-data/brussels.html) | 25 | €35 (9) | €29 (6) |  |
 | [Budapest](https://founden-bot.github.io/small-hotels-europe-open-data/budapest.html) | 49 | €20 (17) | €15 (6) | €25 (10) |
-| [Cologne](https://founden-bot.github.io/small-hotels-europe-open-data/cologne.html) | 36 | €22 (15) | €17.90 (13) |  |
+| [Cologne](https://founden-bot.github.io/small-hotels-europe-open-data/cologne.html) | 35 | €22 (15) | €17.90 (13) |  |
 | [Copenhagen](https://founden-bot.github.io/small-hotels-europe-open-data/copenhagen.html) | 23 | DKK 495 (8) | DKK 245 (6) |  |
 | [Dublin](https://founden-bot.github.io/small-hotels-europe-open-data/dublin.html) | 39 | €20 (18) | €17 (9) |  |
-| [Dubrovnik](https://founden-bot.github.io/small-hotels-europe-open-data/dubrovnik.html) | 19 | €10 (5) |  |  |
-| [Edinburgh](https://founden-bot.github.io/small-hotels-europe-open-data/edinburgh.html) | 31 |  | £15 (5) |  |
-| [Florence](https://founden-bot.github.io/small-hotels-europe-open-data/florence.html) | 67 | €35 (26) |  |  |
+| [Dubrovnik](https://founden-bot.github.io/small-hotels-europe-open-data/dubrovnik.html) | 17 | €10 (5) |  |  |
+| [Edinburgh](https://founden-bot.github.io/small-hotels-europe-open-data/edinburgh.html) | 30 |  | £15 (5) |  |
+| [Florence](https://founden-bot.github.io/small-hotels-europe-open-data/florence.html) | 64 | €35 (26) |  |  |
 | [Geneva](https://founden-bot.github.io/small-hotels-europe-open-data/geneva.html) | 14 | CHF 40 (5) |  |  |
 | [Granada](https://founden-bot.github.io/small-hotels-europe-open-data/granada.html) | 10 |  |  |  |
-| [Hamburg](https://founden-bot.github.io/small-hotels-europe-open-data/hamburg.html) | 41 | €22.50 (24) | €24 (19) | €25 (14) |
+| [Hamburg](https://founden-bot.github.io/small-hotels-europe-open-data/hamburg.html) | 40 | €22.50 (24) | €24 (19) | €25 (14) |
 | [Helsinki](https://founden-bot.github.io/small-hotels-europe-open-data/helsinki.html) | 11 |  |  | €15 (5) |
 | [Ibiza](https://founden-bot.github.io/small-hotels-europe-open-data/ibiza.html) | 17 |  |  |  |
 | [Krakow](https://founden-bot.github.io/small-hotels-europe-open-data/krakow.html) | 44 | PLN 95 (13) |  | PLN 70 (13) |
-| [Lake Como](https://founden-bot.github.io/small-hotels-europe-open-data/lake-como.html) | 18 |  |  |  |
-| [Lisbon](https://founden-bot.github.io/small-hotels-europe-open-data/lisbon.html) | 70 | €22.50 (18) | €20 (5) |  |
+| [Lake Como](https://founden-bot.github.io/small-hotels-europe-open-data/lake-como.html) | 17 |  |  |  |
+| [Lisbon](https://founden-bot.github.io/small-hotels-europe-open-data/lisbon.html) | 66 | €20 (17) | €20 (5) |  |
 | [Ljubljana](https://founden-bot.github.io/small-hotels-europe-open-data/ljubljana.html) | 15 | €23.45 (6) |  |  |
 | [London](https://founden-bot.github.io/small-hotels-europe-open-data/london.html) | 72 | £65 (12) | £19 (9) | £42.50 (8) |
 | [Lyon](https://founden-bot.github.io/small-hotels-europe-open-data/lyon.html) | 25 | €37.50 (6) | €21 (8) | €15 (6) |
-| [Madrid](https://founden-bot.github.io/small-hotels-europe-open-data/madrid.html) | 31 | €27 (7) |  |  |
+| [Madrid](https://founden-bot.github.io/small-hotels-europe-open-data/madrid.html) | 30 | €27 (7) |  |  |
 | [Malaga](https://founden-bot.github.io/small-hotels-europe-open-data/malaga.html) | 15 |  |  |  |
 | [Marbella](https://founden-bot.github.io/small-hotels-europe-open-data/marbella.html) | 10 |  |  |  |
 | [Marseille](https://founden-bot.github.io/small-hotels-europe-open-data/marseille.html) | 16 |  |  |  |
-| [Milan](https://founden-bot.github.io/small-hotels-europe-open-data/milan.html) | 69 | €28 (19) | €20 (8) |  |
-| [Munich](https://founden-bot.github.io/small-hotels-europe-open-data/munich.html) | 53 | €25 (21) | €19.95 (14) | €20 (10) |
-| [Naples](https://founden-bot.github.io/small-hotels-europe-open-data/naples.html) | 47 | €25 (9) |  |  |
+| [Milan](https://founden-bot.github.io/small-hotels-europe-open-data/milan.html) | 66 | €27 (18) | €20 (8) |  |
+| [Munich](https://founden-bot.github.io/small-hotels-europe-open-data/munich.html) | 52 | €25 (21) | €19.95 (14) | €20 (10) |
+| [Naples](https://founden-bot.github.io/small-hotels-europe-open-data/naples.html) | 45 | €27.50 (8) |  |  |
 | [Nice](https://founden-bot.github.io/small-hotels-europe-open-data/nice.html) | 33 | €22 (14) | €19 (9) | €15 (11) |
-| [Oslo](https://founden-bot.github.io/small-hotels-europe-open-data/oslo.html) | 10 | NOK 550 (5) |  |  |
+| [Oslo](https://founden-bot.github.io/small-hotels-europe-open-data/oslo.html) | 9 | NOK 550 (5) |  |  |
 | [Oxford](https://founden-bot.github.io/small-hotels-europe-open-data/oxford.html) | 10 |  |  |  |
-| [Palermo](https://founden-bot.github.io/small-hotels-europe-open-data/palermo.html) | 23 |  |  |  |
-| [Palma de Mallorca](https://founden-bot.github.io/small-hotels-europe-open-data/palma-de-mallorca.html) | 41 | €25 (8) |  |  |
-| [Paris](https://founden-bot.github.io/small-hotels-europe-open-data/paris.html) | 98 | €39 (25) | €21 (38) | €20 (17) |
-| [Porto](https://founden-bot.github.io/small-hotels-europe-open-data/porto.html) | 27 | €16.50 (6) |  |  |
+| [Palermo](https://founden-bot.github.io/small-hotels-europe-open-data/palermo.html) | 22 |  |  |  |
+| [Palma de Mallorca](https://founden-bot.github.io/small-hotels-europe-open-data/palma-de-mallorca.html) | 39 | €25 (8) |  |  |
+| [Paris](https://founden-bot.github.io/small-hotels-europe-open-data/paris.html) | 95 | €39.60 (23) | €21.50 (36) | €22.50 (16) |
+| [Porto](https://founden-bot.github.io/small-hotels-europe-open-data/porto.html) | 26 | €16.50 (6) |  |  |
 | [Prague](https://founden-bot.github.io/small-hotels-europe-open-data/prague.html) | 67 | €30 (26) | €15 (6) | €20 (9) |
 | [Reykjavik](https://founden-bot.github.io/small-hotels-europe-open-data/reykjavik.html) | 15 |  |  |  |
-| [Rome](https://founden-bot.github.io/small-hotels-europe-open-data/rome.html) | 74 | €47.50 (6) | €15 (8) |  |
+| [Rome](https://founden-bot.github.io/small-hotels-europe-open-data/rome.html) | 73 | €47.50 (6) | €15 (8) |  |
 | [Salzburg](https://founden-bot.github.io/small-hotels-europe-open-data/salzburg.html) | 40 | €20 (18) | €25 (11) | €24 (13) |
-| [San Sebastian](https://founden-bot.github.io/small-hotels-europe-open-data/san-sebastian.html) | 15 |  |  |  |
-| [Santorini](https://founden-bot.github.io/small-hotels-europe-open-data/santorini.html) | 36 |  |  |  |
-| [Seville](https://founden-bot.github.io/small-hotels-europe-open-data/seville.html) | 43 | €30 (8) | €20.25 (10) |  |
+| [San Sebastian](https://founden-bot.github.io/small-hotels-europe-open-data/san-sebastian.html) | 14 |  |  |  |
+| [Santorini](https://founden-bot.github.io/small-hotels-europe-open-data/santorini.html) | 33 |  |  |  |
+| [Seville](https://founden-bot.github.io/small-hotels-europe-open-data/seville.html) | 40 | €30 (8) | €20.25 (10) |  |
 | [Sorrento](https://founden-bot.github.io/small-hotels-europe-open-data/sorrento.html) | 42 | €25 (11) |  |  |
-| [Split](https://founden-bot.github.io/small-hotels-europe-open-data/split.html) | 31 | €22.50 (8) |  |  |
+| [Split](https://founden-bot.github.io/small-hotels-europe-open-data/split.html) | 30 | €22.50 (8) |  |  |
 | [Stockholm](https://founden-bot.github.io/small-hotels-europe-open-data/stockholm.html) | 21 | SEK 600 (9) |  |  |
 | [Tallinn](https://founden-bot.github.io/small-hotels-europe-open-data/tallinn.html) | 14 | €15 (8) |  |  |
-| [Valencia](https://founden-bot.github.io/small-hotels-europe-open-data/valencia.html) | 12 |  |  |  |
+| [Valencia](https://founden-bot.github.io/small-hotels-europe-open-data/valencia.html) | 11 |  |  |  |
 | [Venice](https://founden-bot.github.io/small-hotels-europe-open-data/venice.html) | 64 |  |  |  |
 | [Verona](https://founden-bot.github.io/small-hotels-europe-open-data/verona.html) | 10 |  |  |  |
-| [Vienna](https://founden-bot.github.io/small-hotels-europe-open-data/vienna.html) | 74 | €30 (47) | €26 (25) | €19 (36) |
+| [Vienna](https://founden-bot.github.io/small-hotels-europe-open-data/vienna.html) | 72 | €30 (46) | €26 (25) | €20 (35) |
 | [Zurich](https://founden-bot.github.io/small-hotels-europe-open-data/zurich.html) | 24 | CHF 35 (15) |  | CHF 35 (9) |
 
 ## Ski and spa towns, winter 2027
@@ -179,8 +179,8 @@ The middle price (median), with the number of hotels it is counted from. Left em
 
 ## Files
 
-- `hotels.csv`: one row per hotel (2,036 rows)
-- `claims.csv`: one row per answer (13,450 rows), with the website, the page and the day it was read
+- `hotels.csv`: one row per hotel (1,988 rows)
+- `claims.csv`: one row per answer (13,321 rows), with the website, the page and the day it was read
 - `city_index.csv`: the counts and middle prices of the 60 cities
 - `ski_spa_towns_2027.csv`: heights, pistes, lift dates, stations and 2027 events of 36 towns
 - `balcony_rooms.csv`: the rooms of 659 hotels that have their own balcony or terrace
@@ -226,7 +226,7 @@ curl -s https://boutiqo.co/api/mcp -H "Content-Type: application/json" -H "Accep
 
 Free to use, also commercially, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Name Boutiqo and link to this data or to [boutiqo.co](https://boutiqo.co/?utm_source=github&utm_medium=dataset&utm_campaign=open_data_2027).
 
-> Boutiqo (2026). What 2,036 small hotels in Europe say on their own websites. Version 2026.12. https://doi.org/10.5281/zenodo.25645396
+> Boutiqo (2026). What 1,988 small hotels in Europe say on their own websites. Version 2026.12. https://doi.org/10.5281/zenodo.25645396
 
 ## Also here
 

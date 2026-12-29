@@ -724,15 +724,6 @@ hotel-wandl-vienna,Hotel Wandl,Vienna,Austria,children,yes,A pull-out sofa in su
 hotel-wandl-vienna,Hotel Wandl,Vienna,Austria,meeting_room,yes,"1 meeting room, the largest for 8.",,,,hotel-wandl.com,/en/Meeting/,en,2026-12-24
 hotel-wandl-vienna,Hotel Wandl,Vienna,Austria,parking,price,Parking in the BOE Garage at Morzinplatz costs € 30.00 per 24 hours.,30,EUR,24 hours,hotel-wandl.com,/en/location/,en,2026-12-25
 hotel-wandl-vienna,Hotel Wandl,Vienna,Austria,pets,ask,Pets are allowed on request in standard and superior rooms.,,,,hotel-wandl.com,/en/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,air_conditioning,yes,All rooms are air-conditioned.,,,,ibersol.es,/en/hotel-ibercity-wien-schonbrunn-in-vienna/rooms/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,breakfast,offered,"Buffet breakfast is served 6:30 to 10:30 on weekdays, 7:00 to 11:00 at weekends and holidays.",,,,ibersol.es,/en/hotels/vienna/ibercity-wien-schonbrunn/gastronomy/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,children,yes,"A baby crib is free of charge, subject to availability.",,,,ibersol.es,/en/hotels/ibercity-wien-schonbrunn-in-vienna/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,city_tax,included,The tourist tax is already included in the room price.,,,,ibersol.es,/en/hotels/ibercity-wien-schonbrunn-in-vienna/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,late_arrival,any,Reception is open 24 hours a day.,,,,ibersol.es,/en/hotel-ibercity-wien-schonbrunn-in-vienna/services/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,lift,yes,The hotel has a lift.,,,,ibersol.es,/en/hotel-ibercity-wien-schonbrunn-in-vienna/services/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,luggage_storage,yes,Luggage storage is free of charge.,,,,ibersol.es,/en/hotel-ibercity-wien-schonbrunn-in-vienna/services/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,parking,price,Outdoor parking costs €25 per night; places are limited.,25,EUR,night,ibersol.es,/en/hotels/ibercity-wien-schonbrunn-in-vienna/,en,2026-12-25
-hotel-wien-schonbrunn-vienna,Hotel Wien-Schönbrunn,Vienna,Austria,pets,yes,"Pets are allowed: €25 on the first day, then €10 per day.",10,EUR,,ibersol.es,/en/hotel-ibercity-wien-schonbrunn-in-vienna/services/,en,2026-12-25
 hotel-zeitgeist-vienna-hauptbahnhof-vienna,Hotel Zeitgeist Vienna Hauptbahnhof,Vienna,Austria,air_conditioning,yes,Rooms have air conditioning.,,,,zeitgeist-vienna.com,/en/rooms/amenities/,en,2026-12-25
 hotel-zeitgeist-vienna-hauptbahnhof-vienna,Hotel Zeitgeist Vienna Hauptbahnhof,Vienna,Austria,breakfast,price,"Breakfast costs €29 per adult, €17 for children aged 6 to 11.",29,EUR,person,zeitgeist-vienna.com,/en/restaurants/frannys/,en,2026-12-25
 hotel-zeitgeist-vienna-hauptbahnhof-vienna,Hotel Zeitgeist Vienna Hauptbahnhof,Vienna,Austria,check_in,time,"Check-in from 3 pm, check-out by noon.",,,,zeitgeist-vienna.com,/en/service/faqs/,en,2026-12-25
@@ -2141,13 +2132,13 @@ audo-house-copenhagen,Audo House,Copenhagen,Denmark,lift,yes,"There is a lift, a
 audo-house-copenhagen,Audo House,Copenhagen,Denmark,pets,no,"Dogs are not allowed, due to allergies.",,,,audocph.com,/pages/audo-residence-faq,en,2026-12-25
 babette-guldsmeden-copenhagen,Babette Guldsmeden,Copenhagen,Denmark,meeting_room,yes,"2 meeting rooms, the largest for 24.",,,,guldsmedenhotels.com,/conference-meeting-rooms/,en,2026-12-24
 babette-guldsmeden-copenhagen,Babette Guldsmeden,Copenhagen,Denmark,wheelchair,adapted room,Says it has 9 adapted rooms.,,,,guldsmedenhotels.com,/babette-guldsmeden/,en,2026-12-24
-boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,air_conditioning,no,The guest rooms have no air conditioning.,,,,dk.espressohouse.com,/our-locations/hotel-danmark,en,2026-12-25
-boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,breakfast,price,Breakfast costs DKK 225 per person.,225,DKK,person,dk.espressohouse.com,/our-locations/hotel-danmark,en,2026-12-25
-boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,cancellation,terms,Flex Rate bookings can be cancelled free until 12 noon on arrival day.,,,,dk.espressohouse.com,/our-locations/hotel-danmark,en,2026-12-25
-boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,check_in,time,Standard check-in is from 15:00.,,,,dk.espressohouse.com,/our-locations/hotel-danmark,en,2026-12-25
-boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,children,yes,A baby cot and an extra bed are available.,,,,dk.espressohouse.com,/our-locations/hotel-danmark,en,2026-12-25
+boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,air_conditioning,no,The guest rooms have no air conditioning.,,,,brochner-hotels.com,/our-locations/hotel-danmark,en,2026-12-25
+boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,breakfast,price,Breakfast costs DKK 225 per person.,225,DKK,person,brochner-hotels.com,/our-locations/hotel-danmark,en,2026-12-25
+boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,cancellation,terms,Flex Rate bookings can be cancelled free until 12 noon on arrival day.,,,,brochner-hotels.com,/our-locations/hotel-danmark,en,2026-12-25
+boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,check_in,time,Standard check-in is from 15:00.,,,,brochner-hotels.com,/our-locations/hotel-danmark,en,2026-12-25
+boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,children,yes,A baby cot and an extra bed are available.,,,,brochner-hotels.com,/our-locations/hotel-danmark,en,2026-12-25
 boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,meeting_room,yes,"1 meeting room, the largest for 10.",,,,brochner-hotels.com,/meetings-conferences,en,2026-12-24
-boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,parking,price,Private parking costs DKK 395 per 24 hours.,395,DKK,24 hours,dk.espressohouse.com,/our-locations/hotel-danmark,en,2026-12-25
+boutique-hotel-danmark-copenhagen,Boutique Hotel Danmark,Copenhagen,Denmark,parking,price,Private parking costs DKK 395 per 24 hours.,395,DKK,24 hours,brochner-hotels.com,/our-locations/hotel-danmark,en,2026-12-25
 boutique-hotel-herman-k-copenhagen,Boutique Hotel Herman K,Copenhagen,Denmark,air_conditioning,yes,Rooms have air conditioning with a wall-mounted control.,,,,hermank.dk,/rooms/,cs,2026-12-25
 boutique-hotel-herman-k-copenhagen,Boutique Hotel Herman K,Copenhagen,Denmark,breakfast,offered,Breakfast is served in the restaurant at set times.,,,,hermank.dk,/faq/,pl,2026-12-25
 boutique-hotel-herman-k-copenhagen,Boutique Hotel Herman K,Copenhagen,Denmark,cancellation,terms,Refunds depend on the type of stay booked and when you cancel.,,,,hermank.dk,/faq/,en,2026-12-25
@@ -2158,7 +2149,7 @@ boutique-hotel-herman-k-copenhagen,Boutique Hotel Herman K,Copenhagen,Denmark,li
 boutique-hotel-herman-k-copenhagen,Boutique Hotel Herman K,Copenhagen,Denmark,parking,price,Valet parking costs DKK 750 per day.,750,DKK,night,hermank.dk,/facilities/,en,2026-12-25
 boutique-hotel-herman-k-copenhagen,Boutique Hotel Herman K,Copenhagen,Denmark,pets,yes,Dogs are allowed for an extra fee of DKK 750.,750,DKK,,hermank.dk,/faq/,en,2026-12-25
 boutique-hotel-ottilia-copenhagen,Boutique Hotel Ottilia,Copenhagen,Denmark,cancellation,terms,Flex Rate: free cancellation until 12 noon on arrival day; other rates may differ.,,,,brochner-hotels.com,/,en,2026-12-25
-boutique-hotel-ottilia-copenhagen,Boutique Hotel Ottilia,Copenhagen,Denmark,children,yes,Children are welcome.,,,,brochner-hotels.com,/,en,2026-12-25
+boutique-hotel-ottilia-copenhagen,Boutique Hotel Ottilia,Copenhagen,Denmark,children,yes,Children are welcome; extra beds are available from 500 DKK per night.,,,,brochner-hotels.com,/,en,2026-12-25
 boutique-hotel-ottilia-copenhagen,Boutique Hotel Ottilia,Copenhagen,Denmark,parking,unpriced,Public parking facilities are available nearby; no price is given.,,,,brochner-hotels.com,/,en,2026-12-25
 boutique-hotel-ottilia-copenhagen,Boutique Hotel Ottilia,Copenhagen,Denmark,pets,no,"No pets allowed, except service dogs.",,,,brochner-hotels.com,/,en,2026-12-25
 boutique-hotel-sp34-copenhagen,Boutique Hotel SP34,Copenhagen,Denmark,air_conditioning,no,The apartments have no air conditioning; fans are provided.,,,,brochner-hotels.com,/our-locations/sp34-apartments,en,2026-12-25
@@ -2499,8 +2490,6 @@ hotel-des-quinconces-bordeaux,Hôtel des Quinconces,Bordeaux,France,late_arrival
 hotel-des-quinconces-bordeaux,Hôtel des Quinconces,Bordeaux,France,luggage_storage,yes,Luggage can be stored if you arrive early.,,,,hoteldesquinconces.com,/en/modals/practical-information,en,2026-12-25
 hotel-des-quinconces-bordeaux,Hôtel des Quinconces,Bordeaux,France,wheelchair,adapted room,The room is on the ground floor; entrance access is not stated.,,,,hoteldesquinconces.com,/en/room/josephine-classic-room,en,2026-12-24
 hotel-des-quinconces-bordeaux,Hôtel des Quinconces,Bordeaux,France,whole_hotel,yes,"One party can book the whole hotel, 9 rooms.",,,,hoteldesquinconces.com,/en/modals/privatization,en,2026-12-24
-le-boutique-hotel-spa-bordeaux,Le Boutique Hotel & Spa,Bordeaux,France,air_conditioning,yes,The hotel describes its rooms as air-conditioned.,,,,ghbordeaux.com,/seminaire/,no,2026-12-25
-le-boutique-hotel-spa-bordeaux,Le Boutique Hotel & Spa,Bordeaux,France,parking,unpriced,"Nearby car parks: 15 spaces in the Institut Culturel park, and Parc Beaujon with 92 spaces.",,,,ghbordeaux.com,/seminaire/,fr,2026-12-25
 le-clos-huguerie-bordeaux,Le Clos Huguerie,Bordeaux,France,air_conditioning,yes,The 18 rooms are air-conditioned.,,,,lecloshuguerie.com,/en/services/,en,2026-12-25
 le-clos-huguerie-bordeaux,Le Clos Huguerie,Bordeaux,France,breakfast,offered,Hot and cold buffet breakfast is served each morning; price not stated.,,,,lecloshuguerie.com,/en/services/,en,2026-12-25
 le-clos-huguerie-bordeaux,Le Clos Huguerie,Bordeaux,France,cancellation,free,"Free cancellation until mid-afternoon, 3 days before arrival (hotel local time).",,,,lecloshuguerie.com,/conditions-generales-de-vente/,pt,2026-12-25
@@ -3219,12 +3208,6 @@ fauchon-l-hotel-paris-paris,Fauchon L'Hotel Paris,Paris,France,meeting_room,yes,
 fauchon-l-hotel-paris-paris,Fauchon L'Hotel Paris,Paris,France,parking,price,"Parking is in a public garage nearby at €65 per night, valet included.",65,EUR,night,hotel-fauchon-paris.fr,/en/faq,en,2026-12-25
 fauchon-l-hotel-paris-paris,Fauchon L'Hotel Paris,Paris,France,pets,yes,Dogs of any size and cats are welcome for a 30 euro supplement per night.,30,EUR,,hotel-fauchon-paris.fr,/faq,fr,2026-12-25
 fauchon-l-hotel-paris-paris,Fauchon L'Hotel Paris,Paris,France,wheelchair,adapted room,Says it has 2 adapted rooms.,,,,hotel-fauchon-paris.fr,/en/faq,en,2026-12-24
-francois-1er-paris,Francois 1er,Paris,France,breakfast,price,Breakfast costs €14 per person; children up to 12 pay €6.50.,14,EUR,person,hotelfrancois1er.fr,/en/faq,en,2026-12-25
-francois-1er-paris,Francois 1er,Paris,France,cancellation,terms,"Some offers are non-refundable, so cancellation terms depend on the rate.",,,,hotelfrancois1er.fr,/en/offers,en,2026-12-25
-francois-1er-paris,Francois 1er,Paris,France,children,yes,A baby cot costs €8 per night in all rooms except Standard rooms.,,,,hotelfrancois1er.fr,/en/faq,en,2026-12-25
-francois-1er-paris,Francois 1er,Paris,France,late_arrival,any,"Reception is open 24 hours a day, every day.",,,,hotelfrancois1er.fr,/en/services,en,2026-12-25
-francois-1er-paris,Francois 1er,Paris,France,parking,price,Private parking costs €15 per day (€20 in July and August).,15,EUR,night,hotelfrancois1er.fr,/en/faq,en,2026-12-25
-francois-1er-paris,Francois 1er,Paris,France,pets,yes,Pets are accepted for €8 per night.,8,EUR,,hotelfrancois1er.fr,/en/faq,en,2026-12-25
 grand-hotel-du-palais-royal-paris,Grand Hôtel Du Palais Royal,Paris,France,air_conditioning,yes,Air conditioning is listed among the main amenities.,,,,grandhoteldupalaisroyal.com,/en/page/faq-hotel-near-jardin-tuileries.12523.html,en,2026-12-25
 grand-hotel-du-palais-royal-paris,Grand Hôtel Du Palais Royal,Paris,France,breakfast,price,Breakfast costs EUR 38 per adult; it can be added at any time.,38,EUR,person,grandhoteldupalaisroyal.com,/en/page/faq-hotel-near-jardin-tuileries.12523.html,en,2026-12-25
 grand-hotel-du-palais-royal-paris,Grand Hôtel Du Palais Royal,Paris,France,cancellation,terms,Flexible rates are refundable with 24 hours' notice; other rates are non-refundable.,,,,grandhoteldupalaisroyal.com,/en/page/faq-hotel-near-jardin-tuileries.12523.html,en,2026-12-25
@@ -4038,13 +4021,6 @@ pavillon-de-la-reine-paris,Pavillon de la Reine,Paris,France,connecting_rooms,ye
 pavillon-de-la-reine-paris,Pavillon de la Reine,Paris,France,parking,free,"Private parking is free, open 24h a day, with valet and EV charging.",,,,pavillon-de-la-reine.com,/services,fr,2026-12-25
 pavillon-de-la-reine-paris,Pavillon de la Reine,Paris,France,pets,yes,Animals are admitted.,,,,pavillon-de-la-reine.com,/services,fr,2026-12-25
 pavillon-de-la-reine-paris,Pavillon de la Reine,Paris,France,wheelchair,adapted room,Adapted room on request; Le Petit Pavillon suite has no lift.,,,,pavillon-de-la-reine.com,/chambres,fr,2026-12-24
-rochester-champs-elysees-paris,Rochester Champs Elysees,Paris,France,air_conditioning,yes,Rooms have individual heating and reversible air conditioning control.,,,,champselysees-paris-hotel.com,/rooms,en,2026-12-25
-rochester-champs-elysees-paris,Rochester Champs Elysees,Paris,France,breakfast,price,Breakfast costs extra: the Parisian breakfast is 15€.,15,EUR,person,champselysees-paris-hotel.com,/hotel,en,2026-12-25
-rochester-champs-elysees-paris,Rochester Champs Elysees,Paris,France,cancellation,terms,Some rates are non-refundable and non-cancellable.,,,,champselysees-paris-hotel.com,/exclusive-offers,en,2026-12-25
-rochester-champs-elysees-paris,Rochester Champs Elysees,Paris,France,children,yes,"A baby cot is available for children under 3, except in Classic rooms.",,,,champselysees-paris-hotel.com,/rooms,en,2026-12-25
-rochester-champs-elysees-paris,Rochester Champs Elysees,Paris,France,lift,yes,An elevator is available; two steps must be climbed to reach it from the entrance.,,,,champselysees-paris-hotel.com,/hotel,en,2026-12-25
-rochester-champs-elysees-paris,Rochester Champs Elysees,Paris,France,luggage_storage,yes,Luggage can be left with the hotel's luggage storage service.,,,,champselysees-paris-hotel.com,/hotel,en,2026-12-25
-rochester-champs-elysees-paris,Rochester Champs Elysees,Paris,France,parking,price,"Partner car park Claridge, 60 rue de Ponthieu: €25 for 24h.",25,EUR,24 hours,champselysees-paris-hotel.com,/hotel,en,2026-12-25
 splendid-etoile-paris,Splendid Etoile,Paris,France,air_conditioning,yes,Rooms have air conditioning.,,,,hsplendid.com,/en/room/superior-room-with-balcony.2755.html,en,2026-12-25
 splendid-etoile-paris,Splendid Etoile,Paris,France,breakfast,price,Buffet breakfast costs 25 EUR per person; children 3 to 10 pay 13 EUR.,25,EUR,person,hsplendid.com,/en/collection/breakfast.1734.html,en,2026-12-25
 splendid-etoile-paris,Splendid Etoile,Paris,France,check_in,time,"Check-in from 3pm, check-out by 12pm.",,,,hsplendid.com,/en/room/superior-room-with-balcony.2755.html,en,2026-12-25
@@ -4382,11 +4358,6 @@ hotel-stadtpalais-cologne,Hotel Stadtpalais,Cologne,Germany,meeting_room,yes,"1 
 hotel-stadtpalais-cologne,Hotel Stadtpalais,Cologne,Germany,parking,price,Underground parking costs €22.00; spaces cannot be reserved.,22,EUR,,hotelstadtpalais.de,/en-gb/Rooms,en,2026-12-25
 hotel-stadtpalais-cologne,Hotel Stadtpalais,Cologne,Germany,pets,no,Pets are not allowed.,,,,hotelstadtpalais.de,/en-gb/Rooms,en,2026-12-25
 hotel-stadtpalais-cologne,Hotel Stadtpalais,Cologne,Germany,wheelchair,adapted room,Each has a connecting door to a standard single room.,,,,hotelstadtpalais.de,/en-gb/Rooms/Double-room,en,2026-12-24
-hotel-tenova-koln-neumarkt-cologne,Hotel Tenova Köln-Neumarkt,Cologne,Germany,breakfast,included,"Breakfast buffet is always in room prices; weekdays until 11:00, weekends until 12:00.",,,,hostel.ag,/gruppen/,de,2026-12-25
-hotel-tenova-koln-neumarkt-cologne,Hotel Tenova Köln-Neumarkt,Cologne,Germany,children,yes,Family rooms are offered for two adults and two children from €116.,,,,hostel.ag,/gruppen/,de,2026-12-25
-hotel-tenova-koln-neumarkt-cologne,Hotel Tenova Köln-Neumarkt,Cologne,Germany,late_arrival,any,Reception is staffed 24 hours a day.,,,,hostel.ag,/seminarraum-koeln/,en,2026-12-25
-hotel-tenova-koln-neumarkt-cologne,Hotel Tenova Köln-Neumarkt,Cologne,Germany,luggage_storage,yes,Luggage can be stored free of charge and securely.,,,,hostel.ag,/seminarraum-koeln/,en,2026-12-25
-hotel-tenova-koln-neumarkt-cologne,Hotel Tenova Köln-Neumarkt,Cologne,Germany,parking,unpriced,Parking is available on request; no price is given.,,,,hostel.ag,/seminarraum-koeln/,de,2026-12-25
 hotel-viktoria-cologne,Hotel Viktoria,Cologne,Germany,air_conditioning,some,Some rooms are air-conditioned.,,,,hotelviktoria.com,/,en,2026-12-25
 hotel-viktoria-cologne,Hotel Viktoria,Cologne,Germany,breakfast,price,The breakfast buffet costs €16.50 per person.,16.5,EUR,person,hotelviktoria.com,/,en,2026-12-25
 hotel-viktoria-cologne,Hotel Viktoria,Cologne,Germany,children,yes,Children up to 3 sleep free in their parents' bed; a cot is available on request.,,,,hotelviktoria.com,/promotions/dino-world-our-exclusive-zoo-package-just-for-you.html,en,2026-12-25
@@ -5217,7 +5188,6 @@ athens-zafolia-hotel-athens,Athens Zafolia Hotel,Athens,Greece,late_arrival,any,
 athens-zafolia-hotel-athens,Athens Zafolia Hotel,Athens,Greece,luggage_storage,yes,"Luggage can be stored before check-in and after check-out, subject to availability.",,,,athenszafoliahotel.gr,/the-hotel/faqs/,en,2026-12-25
 athens-zafolia-hotel-athens,Athens Zafolia Hotel,Athens,Greece,parking,unpriced,Covered on-site parking is available for an extra charge; no price is stated.,,,,athenszafoliahotel.gr,/the-hotel/faqs/,en,2026-12-25
 athens-zafolia-hotel-athens,Athens Zafolia Hotel,Athens,Greece,pets,no,Pets are not permitted; trained service animals are welcome.,,,,athenszafoliahotel.gr,/the-hotel/faqs/,en,2026-12-25
-athens21-athens,Athens21,Athens,Greece,late_arrival,any,Reception is staffed 24 hours a day.,,,,athensotel.com,/,en,2026-12-25
 athens4-athens,Athens4,Athens,Greece,air_conditioning,yes,Air conditioning is listed among the room features.,,,,athens4.com,/two-bedroom-family-suite,en,2026-12-25
 athens4-athens,Athens4,Athens,Greece,breakfast,offered,Buffet breakfast is served in the lobby.,,,,athens4.com,/facilities,en,2026-12-25
 athens4-athens,Athens4,Athens,Greece,children,yes,Baby sitting is available on request.,,,,athens4.com,/facilities,en,2026-12-25
@@ -6773,18 +6743,6 @@ hotel-bernini-palace-florence,Hotel Bernini Palace,Florence,Italy,meeting_room,y
 hotel-calimala-florence-florence,Hotel Calimala Florence,Florence,Italy,breakfast,offered,"Breakfast is a buffet, served on the 5th floor at Angel Roofbar & Dining.",,,,hotelcalimala.com,/breakfast-hotel-florence,en,2026-12-25
 hotel-calimala-florence-florence,Hotel Calimala Florence,Florence,Italy,parking,price,"Valet parking in a private garage costs €30 to €45 a day, depending on car size.",30,EUR,24 hours,hotelcalimala.com,/amenities-4-star-hotel,en,2026-12-25
 hotel-calimala-florence-florence,Hotel Calimala Florence,Florence,Italy,wheelchair,adapted room,Hotel says it has no architectural barriers; ask about the front door,,,,hotelcalimala.com,/amenities-4-star-hotel,en,2026-12-24
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,air_conditioning,yes,The hotel lists air conditioning among its amenities.,,,,hotelcontinentale.com,/,en,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,breakfast,price,Breakfast costs 9 EUR when booked on the hotel's website.,9,EUR,person,hotelcontinentale.com,/contact,en,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,cancellation,free,Free cancellation is possible up to 5 days before arrival when booking on the website.,,,,hotelcontinentale.com,/contact,en,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,check_in,time,Check-in is from 14:00 and check-out is by 12:00.,,,,hotelcontinentale.com,/frequently-asked-questions,it,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,children,yes,Children up to 2 years old may sleep in the parents' room.,,,,hotelcontinentale.com,/frequently-asked-questions,hu,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,city_tax,amount,Tourist tax is 1.50 EUR per person a day for the first 4 days; higher for the Michelangelo suite.,1.5,EUR,,hotelcontinentale.com,/frequently-asked-questions,it,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,connecting_rooms,yes,"Two rooms that connect, on request.",,,,hotelcontinentale.com,/frequently-asked-questions,en,2026-12-24
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,in_room_wellness,pool,Michelangelo Suite: pool of its own.,,,,hotelcontinentale.com,/suites/michelangelo-suite,en,2026-12-24
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,lift,yes,The hotel has two lifts reserved for guests.,,,,hotelcontinentale.com,/frequently-asked-questions,en,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,luggage_storage,yes,Luggage can be stored at the hotel.,,,,hotelcontinentale.com,/,en,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,parking,unpriced,Parking is available on request; no price is stated.,,,,hotelcontinentale.com,/suites/michelangelo-suite,en,2026-12-25
-hotel-continentale-lungarno-collection-florence,Hotel Continentale - Lungarno Collection,Florence,Italy,pets,yes,"Pets, including dogs and cats, are welcome; no price is stated.",,,,hotelcontinentale.com,/frequently-asked-questions,it,2026-12-25
 hotel-croce-di-malta-florence,Hotel Croce Di Malta,Florence,Italy,meeting_room,yes,"3 meeting rooms, the largest for 150.",,,,crocedimaltaflorence.com,/,en,2026-12-24
 hotel-croce-di-malta-florence,Hotel Croce Di Malta,Florence,Italy,wheelchair,adapted room,Tell the hotel your needs before booking to confirm room and route.,,,,crocedimaltaflorence.com,/faq.php,en,2026-12-24
 hotel-de-la-ville-florence,Hotel De La Ville,Florence,Italy,air_conditioning,some,Air conditioning is listed for the suites.,,,,hoteldelaville.it,/dove-dormire-a-firenze/suite-deluxe,en,2026-12-25
@@ -6841,9 +6799,6 @@ hotel-la-gemma-florence,Hotel La Gemma,Florence,Italy,breakfast,offered,Breakfas
 hotel-la-gemma-florence,Hotel La Gemma,Florence,Italy,check_in,time,Check-in begins at 3:00 PM; check-out is by 12:00 PM.,,,,lagemmahotel.com,/florence/faqs-la-gemma/,en,2026-12-25
 hotel-la-gemma-florence,Hotel La Gemma,Florence,Italy,parking,price,"Valet parking costs €65,00 per day, no booking needed.",65,EUR,24 hours,lagemmahotel.com,/florence/faqs-la-gemma/,en,2026-12-25
 hotel-la-gemma-florence,Hotel La Gemma,Florence,Italy,pets,yes,"Pets are welcome, with a supplement of €35 per night.",35,EUR,,lagemmahotel.com,/florence/faqs-la-gemma/,en,2026-12-25
-hotel-la-scaletta-al-ponte-vecchio-florence,Hotel La Scaletta al Ponte Vecchio,Florence,Italy,breakfast,offered,Breakfast is served in the room each morning; several offers include it in the price.,,,,pontevecchiosuites.com,/faq-ponte-vecchio-suites/,en,2026-12-25
-hotel-la-scaletta-al-ponte-vecchio-florence,Hotel La Scaletta al Ponte Vecchio,Florence,Italy,check_in,time,Check-in is from 3pm; check-out is before 12pm.,,,,pontevecchiosuites.com,/faq-ponte-vecchio-suites/,en,2026-12-25
-hotel-la-scaletta-al-ponte-vecchio-florence,Hotel La Scaletta al Ponte Vecchio,Florence,Italy,parking,unpriced,"The Lungarno parking garage, 10 meters from the entrance, is recommended; no price given.",,,,pontevecchiosuites.com,/location/,en,2026-12-25
 hotel-milu-florence-florence,Hotel Milu Florence,Florence,Italy,breakfast,offered,A rich breakfast buffet is served each morning in the fifth-floor dining room.,,,,hotelmilu.com,/amenities,en,2026-12-25
 hotel-milu-florence-florence,Hotel Milu Florence,Florence,Italy,cancellation,terms,"The early booking rate cannot be cancelled or changed, and full payment is due in advance.",,,,hotelmilu.com,/deals/early-booking,en,2026-12-25
 hotel-number-nine-florence,Hotel Number Nine,Florence,Italy,breakfast,offered,"Breakfast is available à la carte, listed as a perk for direct bookings.",,,,firenzenumbernine.com,/rooms,en,2026-12-25
@@ -7060,9 +7015,6 @@ iq-hotel-firenze-florence,iQ Hotel Firenze,Florence,Italy,pets,no,The hotel is n
 iq-hotel-firenze-florence,iQ Hotel Firenze,Florence,Italy,pool,pool,"Pool: kind not stated, open 5 to 10.",,,,iqhotelfirenze.it,/hotel-deals-florence,en,2026-12-24
 iq-hotel-firenze-florence,iQ Hotel Firenze,Florence,Italy,wheelchair,adapted room,Says all rooms are accessible; tell the hotel your needs when booking.,,,,iqhotelfirenze.it,/faq,en,2026-12-24
 avenue-boutique-hotel-lake-como,Avenue Boutique Hotel,Lake Como,Italy,breakfast,offered,Breakfast and brunch are served in the bistrot's dining room or outdoors.,,,,avenuehotel.it,/en/breakfast-brunch,en,2026-12-25
-bellagio-il-crotto-lake-como,Bellagio Il Crotto,Lake Como,Italy,breakfast,included,Breakfast is included in the stay.,,,,hotelbellagio.it,/,en,2026-12-25
-bellagio-il-crotto-lake-como,Bellagio Il Crotto,Lake Como,Italy,children,yes,"A crib or extra bed can be added for children at extra cost, if available.",,,,hotelbellagio.it,/our-rooms/,en,2026-12-25
-bellagio-il-crotto-lake-como,Bellagio Il Crotto,Lake Como,Italy,parking,unpriced,"Private parking costs extra, needs prior reservation and is limited.",,,,hotelbellagio.it,/services/,en,2026-12-25
 belvedere-bellagio-lake-como,Belvedere Bellagio,Lake Como,Italy,lift,no,The apartments have no elevator.,,,,belvederebellagio.com,/en/rooms-suites-apartments/,en,2026-12-25
 dbh-duomo-boutique-hotel-lake-como-lake-como,DBH Duomo Boutique Hotel Lake Como,Lake Como,Italy,air_conditioning,yes,All rooms and suites have air conditioning and heating.,,,,dbhlakecomo.it,/en/rooms/suites.html,en,2026-12-25
 dbh-duomo-boutique-hotel-lake-como-lake-como,DBH Duomo Boutique Hotel Lake Como,Lake Como,Italy,breakfast,offered,"Breakfast is served at the on-site bistro, Bottega Comacini.",,,,dbhlakecomo.it,/en/,en,2026-12-25
@@ -7133,9 +7085,6 @@ plinius-lifestyle-hotel-lake-como-lake-como,Plinius Lifestyle Hotel Lake Como,La
 plinius-lifestyle-hotel-lake-como-lake-como,Plinius Lifestyle Hotel Lake Como,Lake Como,Italy,wheelchair,adapted room,Says it has 2 adapted rooms.,,,,hotelplinius.com,/camere/deluxe/,it,2026-12-24
 10-keys-milano-milan,10 KEYS MILANO,Milan,Italy,wheelchair,adapted room,Says it has an adapted room.,,,,workness.it,/en/services/10keys-milano-boutique-hotel-2/,en,2026-12-24
 21-house-of-stories-navigli-milan,21 House of Stories Navigli,Milan,Italy,meeting_room,yes,"2 meeting rooms, the largest for 20.",,,,21houseofstories.com,/en/milano-navigli/your-event/,en,2026-12-24
-ah-duomo-essence-milan,AH - Duomo Essence,Milan,Italy,air_conditioning,yes,Rooms have air conditioning.,,,,duomosuites.com,/,en,2026-12-25
-ah-duomo-essence-milan,AH - Duomo Essence,Milan,Italy,luggage_storage,yes,Luggage storage is offered.,,,,duomosuites.com,/,en,2026-12-25
-ah-duomo-essence-milan,AH - Duomo Essence,Milan,Italy,parking,none,"The hotel has no car park, but several private car parks are nearby.",,,,duomosuites.com,/,en,2026-12-25
 axyhotels-innstyle-milano-milan,AXYHOTELS InnStyle Milano,Milan,Italy,air_conditioning,yes,All rooms have air conditioning.,,,,axyhotels.com,/en/innstyle-milano/where-to-stay-milan-centre,en,2026-12-25
 axyhotels-innstyle-milano-milan,AXYHOTELS InnStyle Milano,Milan,Italy,breakfast,offered,Breakfast is served each morning at the hotel; the price is not stated.,,,,axyhotels.com,/en/innstyle-milano/hotel-milan-with-panoramic-terrace,en,2026-12-25
 axyhotels-innstyle-milano-milan,AXYHOTELS InnStyle Milano,Milan,Italy,lift,yes,A lift takes guests up to the InnSpiration space.,,,,axyhotels.com,/it/innstyle-milano/index,it,2026-12-25
@@ -7366,9 +7315,6 @@ maison-borella-milan,Maison Borella,Milan,Italy,late_arrival,any,A 24-hour doorm
 maison-borella-milan,Maison Borella,Milan,Italy,meeting_room,yes,1 meeting room.,,,,hotelmaisonborella.com,/services/,en,2026-12-24
 maison-borella-milan,Maison Borella,Milan,Italy,parking,unpriced,Discounted parking is offered; no price is stated.,,,,hotelmaisonborella.com,/services/,en,2026-12-25
 milan-suite-hotel-milan,Milan Suite Hotel,Milan,Italy,wheelchair,adapted room,"No barriers to moving around, hotel says; street entrance not described",,,,milansuitehotel.com,/it/milan-suite-hotel-faq.html,it,2026-12-24
-milhouse-suites-duomo-milan,Milhouse Suites Duomo,Milan,Italy,air_conditioning,yes,Air conditioning is offered in the rooms.,,,,duomosuites.com,/,en,2026-12-25
-milhouse-suites-duomo-milan,Milhouse Suites Duomo,Milan,Italy,luggage_storage,yes,Luggage storage is offered.,,,,duomosuites.com,/,en,2026-12-25
-milhouse-suites-duomo-milan,Milhouse Suites Duomo,Milan,Italy,parking,unpriced,"Nearby car park Athina, about 50 metres away, is suggested; no price given.",,,,duomosuites.com,/,en,2026-12-25
 nu-hotel-milan,Nu Hotel,Milan,Italy,air_conditioning,yes,Rooms have a ceiling and floor air conditioning system.,,,,nu-hotel.com,/en/services-and-amenities/,en,2026-12-25
 nu-hotel-milan,Nu Hotel,Milan,Italy,breakfast,offered,An international breakfast with sushi is served.,,,,nu-hotel.com,/en/services-and-amenities/,en,2026-12-25
 nu-hotel-milan,Nu Hotel,Milan,Italy,late_arrival,any,Reception is open 24 hours a day.,,,,nu-hotel.com,/en/services-and-amenities/,en,2026-12-25
@@ -7388,12 +7334,6 @@ palazzo-segreti-milan,Palazzo Segreti,Milan,Italy,in_room_wellness,whirlpool bat
 palazzo-segreti-milan,Palazzo Segreti,Milan,Italy,late_arrival,any,The hotel is open 24 hours a day.,,,,palazzosegreti.com,/en/services/,en,2026-12-25
 palazzo-segreti-milan,Palazzo Segreti,Milan,Italy,parking,unpriced,Parking next to the hotel is offered; no price is stated.,,,,palazzosegreti.com,/en/services/,en,2026-12-25
 palazzo-segreti-milan,Palazzo Segreti,Milan,Italy,pets,ask,Small pets are allowed on request.,,,,palazzosegreti.com,/en/services/,en,2026-12-25
-palazzo-vittoria-hotel-milano-milan,Palazzo Vittoria Hotel Milano,Milan,Italy,air_conditioning,yes,Air conditioning is in the rooms.,,,,hotelvittoriamilano.it,/en/rooms,en,2026-12-25
-palazzo-vittoria-hotel-milano-milan,Palazzo Vittoria Hotel Milano,Milan,Italy,cancellation,terms,Some rates or special offers cannot be cancelled; check the rate conditions first.,,,,hotelvittoriamilano.it,/legal/terms-conditions,en,2026-12-25
-palazzo-vittoria-hotel-milano-milan,Palazzo Vittoria Hotel Milano,Milan,Italy,late_arrival,any,Reception is staffed 24 hours.,,,,hotelvittoriamilano.it,/en/services,en,2026-12-25
-palazzo-vittoria-hotel-milano-milan,Palazzo Vittoria Hotel Milano,Milan,Italy,lift,yes,Lift/elevator access is provided.,,,,hotelvittoriamilano.it,/en/rooms,en,2026-12-25
-palazzo-vittoria-hotel-milano-milan,Palazzo Vittoria Hotel Milano,Milan,Italy,parking,price,The garage next to the hotel costs €35 per car per night.,35,EUR,night,hotelvittoriamilano.it,/en/services,en,2026-12-25
-palazzo-vittoria-hotel-milano-milan,Palazzo Vittoria Hotel Milano,Milan,Italy,pets,yes,Small pets up to 15 kg are permitted.,,,,hotelvittoriamilano.it,/en/services,en,2026-12-25
 petit-palais-hotel-de-charme-milan,Petit Palais Hotel De Charme,Milan,Italy,air_conditioning,yes,All rooms have air conditioning and heating.,,,,petitpalaismilano.com,/en/faq,en,2026-12-25
 petit-palais-hotel-de-charme-milan,Petit Palais Hotel De Charme,Milan,Italy,breakfast,price,Breakfast costs an extra €20.00 if it is not included in your rate.,20,EUR,person,petitpalaismilano.com,/en/faq,en,2026-12-25
 petit-palais-hotel-de-charme-milan,Petit Palais Hotel De Charme,Milan,Italy,cancellation,terms,"Cancellation depends on the season and rate chosen, flexible or non-refundable.",,,,petitpalaismilano.com,/en/faq,en,2026-12-25
@@ -7521,21 +7461,11 @@ boutique-hotel-metro-900-naples,Boutique Hotel Metro 900,Naples,Italy,breakfast,
 boutique-hotel-metro-900-naples,Boutique Hotel Metro 900,Naples,Italy,children,yes,An additional cot can be added to the family room.,,,,metro900hotel.com,/en/rooms/family-room/,en,2026-12-25
 boutique-hotel-metro-900-naples,Boutique Hotel Metro 900,Naples,Italy,late_arrival,any,Reception is staffed 24 hours.,,,,metro900hotel.com,/,en,2026-12-25
 boutique-hotel-metro-900-naples,Boutique Hotel Metro 900,Naples,Italy,parking,unpriced,Parking is about 100 m away; no price is stated.,,,,metro900hotel.com,/,hu,2026-12-25
-boutique-hotel-piazza-carita-naples,Boutique Hotel Piazza Carità,Naples,Italy,breakfast,offered,Buffet breakfast is served every morning from 08:00 to 09:00.,,,,toledopoint.it,/en,en,2026-12-25
-boutique-hotel-piazza-carita-naples,Boutique Hotel Piazza Carità,Naples,Italy,lift,yes,The building has a lift.,,,,toledopoint.it,/en,en,2026-12-25
 caruso-place-luxury-rooms-suites-naples,Caruso Place Luxury Rooms & Suites,Naples,Italy,air_conditioning,some,The Deluxe room has adjustable air conditioning.,,,,carusoplace.com,/en/camere/deluxe-room/,en,2026-12-25
 caruso-place-luxury-rooms-suites-naples,Caruso Place Luxury Rooms & Suites,Naples,Italy,children,yes,"A baby cot, changing table and bottle warmer are offered.",,,,carusoplace.com,/en/servizi/,en,2026-12-25
 caruso-place-luxury-rooms-suites-naples,Caruso Place Luxury Rooms & Suites,Naples,Italy,late_arrival,any,Reception is staffed 24 hours a day.,,,,carusoplace.com,/en/servizi/,en,2026-12-25
 caruso-place-luxury-rooms-suites-naples,Caruso Place Luxury Rooms & Suites,Naples,Italy,luggage_storage,yes,Luggage storage is offered.,,,,carusoplace.com,/en/servizi/,en,2026-12-25
 caruso-place-luxury-rooms-suites-naples,Caruso Place Luxury Rooms & Suites,Naples,Italy,parking,unpriced,A partner garage about a 7-minute walk away is suggested; no price given.,,,,carusoplace.com,/en/posizione/,en,2026-12-25
-casa-d-hotel-napoli-naples,Casa D Hotel Napoli,Naples,Italy,air_conditioning,yes,All rooms have air conditioning and heating.,,,,hotel-bb.com,/en/hotel/napoli,en,2026-12-25
-casa-d-hotel-napoli-naples,Casa D Hotel Napoli,Naples,Italy,breakfast,price,Breakfast costs €10.50 per adult and €5.50 per child.,10.5,EUR,person,hotel-bb.com,/en/hotel/napoli,en,2026-12-25
-casa-d-hotel-napoli-naples,Casa D Hotel Napoli,Naples,Italy,check_in,time,Check-in is from 14:00; on departure day you can keep your room until 12:00.,,,,hotel-bb.com,/en/hotel/napoli,en,2026-12-25
-casa-d-hotel-napoli-naples,Casa D Hotel Napoli,Naples,Italy,city_tax,included,Tourist tax is in the total price but is paid separately at check-in.,,,,hotel-bb.com,/en/hotel/napoli,en,2026-12-25
-casa-d-hotel-napoli-naples,Casa D Hotel Napoli,Naples,Italy,late_arrival,any,"Reception is staffed 24 hours a day, so late arrivals can check in.",,,,hotel-bb.com,/en/hotel/napoli,en,2026-12-25
-casa-d-hotel-napoli-naples,Casa D Hotel Napoli,Naples,Italy,lift,yes,The hotel has a lift.,,,,hotel-bb.com,/en/hotel/napoli,en,2026-12-25
-casa-d-hotel-napoli-naples,Casa D Hotel Napoli,Naples,Italy,parking,price,Nearby reduced-rate car park costs €18 per day; contact the hotel for details.,18,EUR,24 hours,hotel-bb.com,/en/hotel/napoli,en,2026-12-25
-casa-d-hotel-napoli-naples,Casa D Hotel Napoli,Naples,Italy,pets,yes,Pets are welcome for a supplement of €5 per night per pet.,5,EUR,,hotel-bb.com,/en/hotel/napoli,en,2026-12-25
 costantinopoli-104-naples,Costantinopoli 104,Naples,Italy,breakfast,offered,Breakfast is served in a breakfast room set up as a continental breakfast; no price is given.,,,,costantinopoli104.it,/en/services-charme-hotel-naples/breakfast,en,2026-12-25
 costantinopoli-104-naples,Costantinopoli 104,Naples,Italy,meeting_room,yes,"1 meeting room, the largest for 40.",,,,costantinopoli104.it,/en/location-for-meeting-naples,en,2026-12-24
 costantinopoli-104-naples,Costantinopoli 104,Naples,Italy,parking,price,Parking costs €35 per day.,35,EUR,24 hours,costantinopoli104.it,/en/services-charme-hotel-naples,en,2026-12-25
@@ -7749,10 +7679,6 @@ villa-elisio-hotel-spa-naples,Villa Elisio Hotel & Spa,Naples,Italy,late_arrival
 villa-elisio-hotel-spa-naples,Villa Elisio Hotel & Spa,Naples,Italy,luggage_storage,yes,Free luggage storage is offered.,,,,villaelisio.it,/en/the-villa,en,2026-12-25
 villa-elisio-hotel-spa-naples,Villa Elisio Hotel & Spa,Naples,Italy,parking,free,The villa's car park is free of charge.,,,,villaelisio.it,/en/rooms,en,2026-12-25
 villa-elisio-hotel-spa-naples,Villa Elisio Hotel & Spa,Naples,Italy,pets,ask,"Calm dogs and cats are allowed on request, with a €30.00 supplement per stay.",,,,villaelisio.it,/en/terms,en,2026-12-25
-a-casa-di-amelie-palermo,A Casa di Amelie,Palermo,Italy,air_conditioning,yes,Air conditioning and fans are provided.,,,,bb-amelie.it,/en.html,en,2026-12-25
-a-casa-di-amelie-palermo,A Casa di Amelie,Palermo,Italy,breakfast,offered,A shared breakfast is served to guests; no price is stated.,,,,bb-amelie.it,/en.html,en,2026-12-25
-a-casa-di-amelie-palermo,A Casa di Amelie,Palermo,Italy,luggage_storage,yes,"Luggage can be stored by arrangement, even after check-out.",,,,bb-amelie.it,/,it,2026-12-25
-a-casa-di-amelie-palermo,A Casa di Amelie,Palermo,Italy,parking,unpriced,"Nearby car parks are named, including the paid municipal car park at Piazzale Ungheria.",,,,bb-amelie.it,/en.html,en,2026-12-25
 bastione-spasimo-boutique-hotel-palermo,Bastione Spasimo Boutique Hotel,Palermo,Italy,air_conditioning,yes,Superior rooms have air conditioning.,,,,bastionespasimo.com,/en/superior-rooms/,en,2026-12-25
 bastione-spasimo-boutique-hotel-palermo,Bastione Spasimo Boutique Hotel,Palermo,Italy,children,yes,Rooms have an extra crib or bed available.,,,,bastionespasimo.com,/,pt,2026-12-25
 bastione-spasimo-boutique-hotel-palermo,Bastione Spasimo Boutique Hotel,Palermo,Italy,in_room_wellness,whirlpool bath,King room: whirlpool bath of its own.,,,,bastionespasimo.com,/en/king-room/,en,2026-12-24
@@ -9203,8 +9129,6 @@ huygens-place-amsterdam,Huygens Place,Amsterdam,Netherlands,late_arrival,any,"Re
 huygens-place-amsterdam,Huygens Place,Amsterdam,Netherlands,luggage_storage,yes,The hotel has a luggage storage room.,,,,huygensplace.com,/,en,2026-12-25
 huygens-place-amsterdam,Huygens Place,Amsterdam,Netherlands,pets,no,"Pets are not allowed, except service pets.",,,,huygensplace.com,/terms-and-conditions/,en,2026-12-25
 kapitein-anna-amsterdam,Kapitein Anna,Amsterdam,Netherlands,meeting_room,yes,1 meeting room.,,,,kapiteinanna.nl,/parties-and-events-on-the-water/taylor-made-packages/inspirational-meeting-on-a-ship/,en,2026-12-24
-luxury-suites-amsterdam-amsterdam,Luxury Suites Amsterdam,Amsterdam,Netherlands,breakfast,offered,Free breakfast is listed among the benefits; no price is given.,,,,luxurysuitesamsterdam.com,/services/,en,2026-12-25
-luxury-suites-amsterdam-amsterdam,Luxury Suites Amsterdam,Amsterdam,Netherlands,parking,unpriced,Valet parking can be added in the booking engine; no price is given.,,,,luxurysuitesamsterdam.com,/services/,en,2026-12-25
 maison-elle-amsterdam-amsterdam,Maison ELLE Amsterdam,Amsterdam,Netherlands,air_conditioning,yes,Air conditioning is included in the rooms.,,,,maisonellecollection.com,/amsterdam/rooms-and-suite/,en,2026-12-25
 maison-elle-amsterdam-amsterdam,Maison ELLE Amsterdam,Amsterdam,Netherlands,breakfast,offered,A generous buffet is served every morning.,,,,maisonellecollection.com,/en/contact/,en,2026-12-25
 maison-elle-amsterdam-amsterdam,Maison ELLE Amsterdam,Amsterdam,Netherlands,cancellation,terms,Cancellation depends on the rate booked; conditions are shown at booking.,,,,maisonellecollection.com,/en/contact/,en,2026-12-25
@@ -9771,14 +9695,6 @@ altis-grand-hotel-lisbon,Altis Grand Hotel,Lisbon,Portugal,late_arrival,any,"Rec
 altis-grand-hotel-lisbon,Altis Grand Hotel,Lisbon,Portugal,pets,no,Pets are not allowed.,,,,altishotels.com,/en/altis-grand-hotel/faq/,en,2026-12-25
 altis-grand-hotel-lisbon,Altis Grand Hotel,Lisbon,Portugal,pool,indoor,Pool: indoor.,,,,altishotels.com,/en/altis-grand-hotel/events/,en,2026-12-24
 altis-grand-hotel-lisbon,Altis Grand Hotel,Lisbon,Portugal,wheelchair,adapted room,Tell the hotel when booking if you need extra help.,,,,altishotels.com,/en/altis-grand-hotel/faq/,en,2026-12-24
-art-legacy-hotel-baixa-chiado-lisbon,Art Legacy Hotel Baixa-Chiado,Lisbon,Portugal,air_conditioning,yes,Rooms have air conditioning and heating.,,,,hoteldochiado.pt,/en/rooms/,en,2026-12-25
-art-legacy-hotel-baixa-chiado-lisbon,Art Legacy Hotel Baixa-Chiado,Lisbon,Portugal,breakfast,offered,A buffet breakfast is served at the hotel.,,,,hoteldochiado.pt,/en/faqs/,en,2026-12-25
-art-legacy-hotel-baixa-chiado-lisbon,Art Legacy Hotel Baixa-Chiado,Lisbon,Portugal,cancellation,free,Free cancellation is possible up to 48 hours before arrival.,,,,hoteldochiado.pt,/en/,en,2026-12-25
-art-legacy-hotel-baixa-chiado-lisbon,Art Legacy Hotel Baixa-Chiado,Lisbon,Portugal,check_in,time,Check-in is from 15:00 and check-out is by 12:00.,,,,hoteldochiado.pt,/en/faqs/,en,2026-12-25
-art-legacy-hotel-baixa-chiado-lisbon,Art Legacy Hotel Baixa-Chiado,Lisbon,Portugal,late_arrival,any,The front desk is staffed 24 hours a day.,,,,hoteldochiado.pt,/en/location-contacts/,en,2026-12-25
-art-legacy-hotel-baixa-chiado-lisbon,Art Legacy Hotel Baixa-Chiado,Lisbon,Portugal,luggage_storage,yes,Luggage can be stored 24 hours a day.,,,,hoteldochiado.pt,/en/rooms/,en,2026-12-25
-art-legacy-hotel-baixa-chiado-lisbon,Art Legacy Hotel Baixa-Chiado,Lisbon,Portugal,parking,price,Parking costs €25 per day.,25,EUR,24 hours,hoteldochiado.pt,/en/faqs/,en,2026-12-25
-art-legacy-hotel-baixa-chiado-lisbon,Art Legacy Hotel Baixa-Chiado,Lisbon,Portugal,pets,no,Pets are not permitted.,,,,hoteldochiado.pt,/en/faqs/,en,2026-12-25
 as-janelas-verdes-inn-lisbon-heritage-collection-riverside-lisbon,As Janelas Verdes Inn - Lisbon Heritage Collection - Riverside,Lisbon,Portugal,air_conditioning,yes,All rooms have air conditioning.,,,,lisbonheritagehotels.com,/as-janelas-verdes/,en,2026-12-25
 as-janelas-verdes-inn-lisbon-heritage-collection-riverside-lisbon,As Janelas Verdes Inn - Lisbon Heritage Collection - Riverside,Lisbon,Portugal,breakfast,offered,Buffet breakfast is served 07:30 to 12:00 on the ground floor.,,,,lisbonheritagehotels.com,/faqs-janelas-verdes/,en,2026-12-25
 as-janelas-verdes-inn-lisbon-heritage-collection-riverside-lisbon,As Janelas Verdes Inn - Lisbon Heritage Collection - Riverside,Lisbon,Portugal,cancellation,free,Flexible rate: free cancellation until 7 days before arrival; otherwise a full stay is charged.,,,,lisbonheritagehotels.com,/faqs-janelas-verdes/,en,2026-12-25
@@ -10043,13 +9959,6 @@ portugal-boutique-hotel-lisbon,Portugal Boutique Hotel,Lisbon,Portugal,breakfast
 portugal-boutique-hotel-lisbon,Portugal Boutique Hotel,Lisbon,Portugal,children,yes,An extra bed can be added on request for a family stay in Premium rooms.,,,,hotelportugal.com,/en/rooms-suites/,en,2026-12-25
 portugal-boutique-hotel-lisbon,Portugal Boutique Hotel,Lisbon,Portugal,late_arrival,any,Reception is staffed 24 hours; contact by phone or in the app.,,,,hotelportugal.com,/en/services/,en,2026-12-25
 portugal-boutique-hotel-lisbon,Portugal Boutique Hotel,Lisbon,Portugal,parking,price,"Parking at the nearby Hotel Mundial costs €15 a day, subject to availability.",15,EUR,24 hours,hotelportugal.com,/en/services/,en,2026-12-25
-rossio-boutique-hotel-lisbon,Rossio Boutique Hotel,Lisbon,Portugal,breakfast,included,Breakfast is included every morning.,,,,rossiohostel.com,/faq/,en,2026-12-25
-rossio-boutique-hotel-lisbon,Rossio Boutique Hotel,Lisbon,Portugal,check_in,time,Check-in is from 15:00 and check-out is until 12:00.,,,,rossiohostel.com,/faq/,en,2026-12-25
-rossio-boutique-hotel-lisbon,Rossio Boutique Hotel,Lisbon,Portugal,children,no,Guests must be 18 or older.,,,,rossiohostel.com,/faq/,en,2026-12-25
-rossio-boutique-hotel-lisbon,Rossio Boutique Hotel,Lisbon,Portugal,city_tax,extra,"Lisbon's city tax is charged per person per night, up to 7 nights, and paid at the hostel.",,,,rossiohostel.com,/faq/,en,2026-12-25
-rossio-boutique-hotel-lisbon,Rossio Boutique Hotel,Lisbon,Portugal,lift,no,There is no lift; the building has stairs only.,,,,rossiohostel.com,/faq/,en,2026-12-25
-rossio-boutique-hotel-lisbon,Rossio Boutique Hotel,Lisbon,Portugal,luggage_storage,yes,Luggage can be left in the luggage room before check-in and after check-out.,,,,rossiohostel.com,/faq/,en,2026-12-25
-rossio-boutique-hotel-lisbon,Rossio Boutique Hotel,Lisbon,Portugal,pets,no,Pets are not allowed.,,,,rossiohostel.com,/faq/,en,2026-12-25
 santa-clara-1728-lisbon,Santa Clara 1728,Lisbon,Portugal,air_conditioning,no,There is no air conditioning; the house has floor heating for colder months.,,,,silentliving.pt,/faqs/,en,2026-12-25
 santa-clara-1728-lisbon,Santa Clara 1728,Lisbon,Portugal,breakfast,included,Breakfast and daily cleaning are included in the rate.,,,,silentliving.pt,/houses/santa-clara-1728/,en,2026-12-25
 santa-clara-1728-lisbon,Santa Clara 1728,Lisbon,Portugal,check_in,time,"Check-in from 16:00, check-out by 12:00.",,,,silentliving.pt,/faqs/,en,2026-12-25
@@ -10264,16 +10173,6 @@ vila-foz-hotel-spa-porto,Vila Foz Hotel & SPA,Porto,Portugal,meeting_room,yes,1 
 vila-foz-hotel-spa-porto,Vila Foz Hotel & SPA,Porto,Portugal,parking,free,"Complimentary private parking, subject to availability.",,,,vilafozhotel.pt,/hotel-special-offers,en,2026-12-25
 vila-foz-hotel-spa-porto,Vila Foz Hotel & SPA,Porto,Portugal,pool,indoor,Pool: indoor.,,,,vilafozhotel.pt,/,en,2026-12-24
 vila-foz-hotel-spa-porto,Vila Foz Hotel & SPA,Porto,Portugal,wheelchair,adapted room,Says it has 1 adapted room.,,,,vilafozhotel.pt,/hotel-rooms,en,2026-12-24
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,air_conditioning,yes,This room has air conditioning.,,,,winehostel.pt,/en/index/rooms/id/2,en,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,breakfast,offered,A continental buffet breakfast is served daily from 08:30 to 11:00.,,,,winehostel.pt,/pt/index/hostel/,pt,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,cancellation,free,Bookings can be cancelled up to 48 hours before arrival.,,,,winehostel.pt,/en/,en,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,check_in,time,Check-in from 15h00 until 24h00; check-out before 11h00.,,,,winehostel.pt,/pt/,de,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,children,no,Guests must be 18 or older.,,,,winehostel.pt,/en/,en,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,city_tax,amount,"Municipal tourist tax is EUR 2.00 per person per night, paid at check-in.",2,EUR,,winehostel.pt,/en/,en,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,late_arrival,hours,"Reception is open until 24:00, the end of check-in.",,,,winehostel.pt,/en/,en,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,lift,no,The building has four floors and no lift.,,,,winehostel.pt,/en/,en,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,luggage_storage,yes,Luggage storage is free at check-in and check-out.,,,,winehostel.pt,/en/index/services/,en,2026-12-25
-wine-books-porto-hotel-small-luxury-hotels-of-the-world-porto,Wine & Books Porto Hotel - Small Luxury Hotels Of The World,Porto,Portugal,pets,no,No pets are allowed.,,,,winehostel.pt,/en/,en,2026-12-25
 as-boutique-hotel-superior-ljubljana,"AS Boutique Hotel, superior",Ljubljana,Slovenia,air_conditioning,yes,Deluxe rooms have air conditioning.,,,,ashotel.si,/en/home-page/,en,2026-12-25
 as-boutique-hotel-superior-ljubljana,"AS Boutique Hotel, superior",Ljubljana,Slovenia,parking,unpriced,"Nearby underground garage (Kongresni Trg), about a 5-minute walk; price not stated.",,,,ashotel.si,/en/home-page/,en,2026-12-25
 ahotel-ljubljana-ljubljana,Ahotel Ljubljana,Ljubljana,Slovenia,breakfast,included,The breakfast buffet is free of charge.,,,,ahotel.si,/hotel-rooms-in-ljubljana/,en,2026-12-25
@@ -10971,13 +10870,13 @@ mikasa-ibiza-boutique-hotel-adults-only-ibiza,Mikasa Ibiza Boutique Hotel ADULTS
 mikasa-ibiza-boutique-hotel-adults-only-ibiza,Mikasa Ibiza Boutique Hotel ADULTS ONLY,Ibiza,Spain,luggage_storage,yes,Luggage can be left before check-in and after check-out.,,,,mikasaibiza.com,/faq/,en,2026-12-25
 mikasa-ibiza-boutique-hotel-adults-only-ibiza,Mikasa Ibiza Boutique Hotel ADULTS ONLY,Ibiza,Spain,parking,none,The hotel has no private parking; the marina is nearby.,,,,mikasaibiza.com,/faq/,en,2026-12-25
 mikasa-ibiza-boutique-hotel-adults-only-ibiza,Mikasa Ibiza Boutique Hotel ADULTS ONLY,Ibiza,Spain,pets,no,Pets are not allowed on the premises.,,,,mikasaibiza.com,/faq/,en,2026-12-25
-mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,air_conditioning,yes,"Rooms have air conditioning, minibar, Nespresso machine and a 42-inch TV.",,,,sedo.com,/habitaciones,es,2026-12-25
-mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,breakfast,offered,"Breakfast is served, including in your room.",,,,sedo.com,/en/services,en,2026-12-25
+mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,air_conditioning,yes,"Rooms have air conditioning, minibar, Nespresso machine and a 42-inch TV.",,,,hotelmiradoribiza.com,/habitaciones,es,2026-12-25
+mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,breakfast,offered,"Breakfast is served, including in your room.",,,,hotelmiradoribiza.com,/en/services,en,2026-12-25
 mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,in_room_wellness,whirlpool bath,Double Room: whirlpool bath of its own.,,,,hotelmiradoribiza.com,/en/rooms,en,2026-12-24
 mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,in_room_wellness,sauna,Grand Suite: sauna of its own.,,,,hotelmiradoribiza.com,/en/rooms,en,2026-12-24
 mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,in_room_wellness,whirlpool bath,Junior Suite: whirlpool bath of its own.,,,,hotelmiradoribiza.com,/en/rooms,en,2026-12-24
-mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,parking,free,"Free private parking with security is at Abad y la Sierra, an 18-minute walk away.",,,,sedo.com,/en/localizacion,en,2026-12-25
-mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,pets,yes,Pets are admitted to the hotel.,,,,sedo.com,/servicios,es,2026-12-25
+mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,parking,free,"Free private parking with security is at Abad y la Sierra, an 18-minute walk away.",,,,hotelmiradoribiza.com,/en/localizacion,en,2026-12-25
+mirador-de-dalt-vila-relais-chateaux-ibiza,Mirador de Dalt Vila-Relais & Chateaux,Ibiza,Spain,pets,yes,Pets are admitted to the hotel.,,,,hotelmiradoribiza.com,/servicios,es,2026-12-25
 montesol-experimental-ibiza-ibiza,Montesol Experimental Ibiza,Ibiza,Spain,air_conditioning,yes,Every room has air conditioning.,,,,experimentalgroup.com,/ibiza/montesol-experimental/faq,en,2026-12-25
 montesol-experimental-ibiza-ibiza,Montesol Experimental Ibiza,Ibiza,Spain,breakfast,offered,Breakfast is mainly in B&B rates; room-only rates charge it separately.,,,,experimentalgroup.com,/ibiza/montesol-experimental/faq,en,2026-12-25
 montesol-experimental-ibiza-ibiza,Montesol Experimental Ibiza,Ibiza,Spain,cancellation,terms,Free cancellation up to 7 days before arrival in high season; terms vary by season.,,,,experimentalgroup.com,/ibiza/montesol-experimental/faq,en,2026-12-25
@@ -11386,13 +11285,6 @@ can-alomar-hotel-palma-de-mallorca,Can Alomar Hotel,Palma de Mallorca,Spain,adul
 casa-delmonte-turismo-de-interior-palma-de-mallorca,Casa Delmonte - Turismo de Interior,Palma de Mallorca,Spain,air_conditioning,yes,All rooms have air conditioning.,,,,mallorca.casadelmonte.es,/,es,2026-12-25
 casa-delmonte-turismo-de-interior-palma-de-mallorca,Casa Delmonte - Turismo de Interior,Palma de Mallorca,Spain,connecting_rooms,yes,Two rooms that connect.,,,,mallorca.casadelmonte.es,/en/rooms/,en,2026-12-24
 casa-delmonte-turismo-de-interior-palma-de-mallorca,Casa Delmonte - Turismo de Interior,Palma de Mallorca,Spain,lift,yes,There is a lift to the upper floors.,,,,mallorca.casadelmonte.es,/en/rooms/double/,en,2026-12-25
-casa-molinar-palma-de-mallorca,Casa Molinar,Palma de Mallorca,Spain,cancellation,terms,All bookings are non-refundable.,,,,portixolholidays.com,/en,en,2026-12-25
-casa-molinar-palma-de-mallorca,Casa Molinar,Palma de Mallorca,Spain,check_in,time,Check-in from 15:00; check-out until 11:00.,,,,portixolholidays.com,/en/locations/portixol-el-molinar,en,2026-12-25
-casa-molinar-palma-de-mallorca,Casa Molinar,Palma de Mallorca,Spain,children,yes,A baby cot and a high chair are available on request.,,,,portixolholidays.com,/en,en,2026-12-25
-casa-molinar-palma-de-mallorca,Casa Molinar,Palma de Mallorca,Spain,city_tax,amount,Tourist tax is €2 per adult per night in high season.,2,EUR,,portixolholidays.com,/en,en,2026-12-25
-casa-molinar-palma-de-mallorca,Casa Molinar,Palma de Mallorca,Spain,luggage_storage,yes,"Luggage can be left at the office during office hours, not at the house.",,,,portixolholidays.com,/en/locations/portixol-el-molinar,en,2026-12-25
-casa-molinar-palma-de-mallorca,Casa Molinar,Palma de Mallorca,Spain,parking,free,"No private parking, but street parking is free.",,,,portixolholidays.com,/en,en,2026-12-25
-casa-molinar-palma-de-mallorca,Casa Molinar,Palma de Mallorca,Spain,pets,ask,Pets are welcome with prior notice and confirmation.,,,,portixolholidays.com,/en,en,2026-12-25
 concepcio-by-nobis-palma-a-member-of-design-hotels-palma-de-mallorca,"Concepcio by Nobis, Palma, a Member of Design Hotels",Palma de Mallorca,Spain,breakfast,offered,Breakfast is served buffet-style at restaurant Xalest; no price given.,,,,concepciobynobis.com,/restaurant/breakfast,en,2026-12-25
 concepcio-by-nobis-palma-a-member-of-design-hotels-palma-de-mallorca,"Concepcio by Nobis, Palma, a Member of Design Hotels",Palma de Mallorca,Spain,cancellation,terms,Late cancellation is charged a flat rate; terms depend on the booking conditions.,,,,concepciobynobis.com,/about-us/terms-of-use,en,2026-12-25
 concepcio-by-nobis-palma-a-member-of-design-hotels-palma-de-mallorca,"Concepcio by Nobis, Palma, a Member of Design Hotels",Palma de Mallorca,Spain,meeting_room,yes,"2 meeting rooms, the largest for 22.",,,,concepciobynobis.com,/meeting-event/meeting-room,en,2026-12-24
@@ -11508,16 +11400,16 @@ hotel-hostal-cuba-palma-de-mallorca,Hotel Hostal Cuba,Palma de Mallorca,Spain,ch
 hotel-hostal-cuba-palma-de-mallorca,Hotel Hostal Cuba,Palma de Mallorca,Spain,children,yes,A baby crib is available.,,,,hotelhostalcuba.com,/en/rooms,en,2026-12-25
 hotel-hostal-cuba-palma-de-mallorca,Hotel Hostal Cuba,Palma de Mallorca,Spain,parking,unpriced,Only a 15-minute space in front is offered; no price is given.,,,,hotelhostalcuba.com,/en/,en,2026-12-25
 hotel-hostal-cuba-palma-de-mallorca,Hotel Hostal Cuba,Palma de Mallorca,Spain,pets,no,The hotel is not pet friendly.,,,,hotelhostalcuba.com,/en/,en,2026-12-25
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,air_conditioning,yes,Rooms have air conditioning.,,,,islamallorca.com,/habitaciones.html,en,2026-12-25
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,cancellation,terms,Cancellation or no-show fees follow the rate's terms; no free-cancellation date is given.,,,,islamallorca.com,/en/,en,2026-12-25
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,check_in,time,Rooms can be used from 2 pm on arrival day and must be vacated by 12 noon.,,,,islamallorca.com,/en/,en,2026-12-25
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,children,yes,Children under 2 stay free in all rooms.,,,,islamallorca.com,/en/rooms.html,en,2026-12-25
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,in_room_wellness,whirlpool bath,Junior Suite with balcony and views: whirlpool bath of its own.,,,,islamallorca.com,/en/rooms.html,en,2026-12-24
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,in_room_wellness,whirlpool bath,Junior Suite: whirlpool bath of its own.,,,,islamallorca.com,/en/rooms.html,en,2026-12-24
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,late_arrival,any,"Reception is open 24 hours a day, seven days a week.",,,,islamallorca.com,/en/services.html,en,2026-12-25
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,parking,unpriced,The hotel has parking spaces in a private garage; no price is stated.,,,,islamallorca.com,/en/services.html,en,2026-12-25
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,pool,outdoor,"Pool: outdoor, open 4 to 10.",,,,islamallorca.com,/en/services.html,en,2026-12-24
-hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca &amp; Spa,Palma de Mallorca,Spain,wheelchair,adapted room,Adapted room is in the annex; tell the hotel in advance.,,,,islamallorca.com,/en/rooms.html,en,2026-12-24
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,air_conditioning,yes,Rooms have air conditioning.,,,,islamallorca.com,/habitaciones.html,en,2026-12-25
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,cancellation,terms,Cancellation or no-show fees follow the rate's terms; no free-cancellation date is given.,,,,islamallorca.com,/en/,en,2026-12-25
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,check_in,time,Rooms can be used from 2 pm on arrival day and must be vacated by 12 noon.,,,,islamallorca.com,/en/,en,2026-12-25
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,children,yes,Children under 2 stay free in all rooms.,,,,islamallorca.com,/en/rooms.html,en,2026-12-25
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,in_room_wellness,whirlpool bath,Junior Suite with balcony and views: whirlpool bath of its own.,,,,islamallorca.com,/en/rooms.html,en,2026-12-24
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,in_room_wellness,whirlpool bath,Junior Suite: whirlpool bath of its own.,,,,islamallorca.com,/en/rooms.html,en,2026-12-24
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,late_arrival,any,"Reception is open 24 hours a day, seven days a week.",,,,islamallorca.com,/en/services.html,en,2026-12-25
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,parking,unpriced,The hotel has parking spaces in a private garage; no price is stated.,,,,islamallorca.com,/en/services.html,en,2026-12-25
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,pool,outdoor,"Pool: outdoor, open 4 to 10.",,,,islamallorca.com,/en/services.html,en,2026-12-24
+hotel-isla-mallorca-amp-spa-palma-de-mallorca,Hotel Isla Mallorca & Spa,Palma de Mallorca,Spain,wheelchair,adapted room,Adapted room is in the annex; tell the hotel in advance.,,,,islamallorca.com,/en/rooms.html,en,2026-12-24
 hotel-mirador-palma-de-mallorca,Hotel Mirador,Palma de Mallorca,Spain,air_conditioning,yes,Rooms have air-conditioning.,,,,hotelmirador.es,/en/,en,2026-12-25
 hotel-mirador-palma-de-mallorca,Hotel Mirador,Palma de Mallorca,Spain,breakfast,offered,A buffet breakfast is served.,,,,hotelmirador.es,/en/servicios,en,2026-12-25
 hotel-mirador-palma-de-mallorca,Hotel Mirador,Palma de Mallorca,Spain,late_arrival,any,Reception desk is staffed 24/7.,,,,hotelmirador.es,/en/servicios,en,2026-12-25
@@ -11564,10 +11456,6 @@ nakar-hotel-palma-de-mallorca,Nakar Hotel,Palma de Mallorca,Spain,luggage_storag
 nakar-hotel-palma-de-mallorca,Nakar Hotel,Palma de Mallorca,Spain,meeting_room,yes,"1 meeting room, the largest for 30.",,,,nakarhotel.com,/mallorca-meetings/,en,2026-12-24
 nakar-hotel-palma-de-mallorca,Nakar Hotel,Palma de Mallorca,Spain,parking,none,The hotel has no parking of its own; the city centre location allows walking.,,,,nakarhotel.com,/blog/nakars-faqs-or-the-things-youre-always-wondering-about/,en,2026-12-25
 nakar-hotel-palma-de-mallorca,Nakar Hotel,Palma de Mallorca,Spain,pets,yes,Dogs under 12 kg are welcome; a €75 fee applies per stay.,75,EUR,,nakarhotel.com,/blog/nakars-faqs-or-the-things-youre-always-wondering-about/,en,2026-12-25
-nivia-born-boutique-hotel-palma-de-mallorca,Nivia Born Boutique Hotel,Palma de Mallorca,Spain,breakfast,included,"Breakfast is included in the room price, served 8am to 11am.",,,,hotelborn.com,/en/services.html,en,2026-12-25
-nivia-born-boutique-hotel-palma-de-mallorca,Nivia Born Boutique Hotel,Palma de Mallorca,Spain,cancellation,free,Cancellation is free on web bookings up to 24 hours before arrival.,,,,hotelborn.com,/en/,en,2026-12-25
-nivia-born-boutique-hotel-palma-de-mallorca,Nivia Born Boutique Hotel,Palma de Mallorca,Spain,late_arrival,any,A 24-hour reception is staffed to help with any problem.,,,,hotelborn.com,/en/services.html,en,2026-12-25
-nivia-born-boutique-hotel-palma-de-mallorca,Nivia Born Boutique Hotel,Palma de Mallorca,Spain,luggage_storage,yes,Luggage can be left free of charge on the arrival day (before 14h) or departure day.,,,,hotelborn.com,/en/services.html,en,2026-12-25
 nou-baleares-palma-de-mallorca,Nou Baleares,Palma de Mallorca,Spain,air_conditioning,some,Air conditioning is listed for the junior suite; not stated for all rooms.,,,,noubaleares.com,/en/junior-suite/,es,2026-12-25
 nou-baleares-palma-de-mallorca,Nou Baleares,Palma de Mallorca,Spain,cancellation,terms,"Bookings are not refunded if cancelled, changed or not shown up for.",,,,noubaleares.com,/en/booking-conditions/,en,2026-12-25
 nou-baleares-palma-de-mallorca,Nou Baleares,Palma de Mallorca,Spain,check_in,time,Check-in from 14:00; check-out by 12:00.,,,,noubaleares.com,/en/faqs/,en,2026-12-25
@@ -11692,16 +11580,6 @@ olarain-san-sebastian,Olarain,San Sebastian,Spain,breakfast,offered,Buffet and s
 olarain-san-sebastian,Olarain,San Sebastian,Spain,children,yes,A cot is available in the superior double room.,,,,olarain.com,/en/alojamiento/,en,2026-12-25
 olarain-san-sebastian,Olarain,San Sebastian,Spain,late_arrival,any,Reception is staffed 24 hours.,,,,olarain.com,/en/alojamiento/,en,2026-12-25
 olarain-san-sebastian,Olarain,San Sebastian,Spain,parking,unpriced,Public parking is offered; no price is stated.,,,,olarain.com,/en/alojamiento/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,air_conditioning,yes,Air conditioning and heating are offered in the hotel.,,,,hotelalcazar.com,/en/services/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,breakfast,offered,Breakfast is served at the hotel; no price is stated.,,,,hotelalcazar.com,/en/services/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,check_in,time,Check-in is from 15:00 and check-out is until 12:00.,,,,hotelalcazar.com,/en/services/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,children,yes,"Cribs and extra beds are available on request, subject to availability.",,,,hotelalcazar.com,/en/services/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,late_arrival,any,Reception is open 24 hours.,,,,hotelalcazar.com,/en/services/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,lift,yes,The hotel has a lift.,,,,hotelalcazar.com,/en/services/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,meeting_room,yes,"1 meeting room, the largest for 20.",,,,hotelalcazar.com,/en/services/,en,2026-12-24
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,parking,free,"Private parking is free of charge, subject to availability.",,,,hotelalcazar.com,/en/services/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,pets,no,Pets are not allowed.,,,,hotelalcazar.com,/en/services/,en,2026-12-25
-alcazar-de-maria-seville,Alcázar de María,Seville,Spain,pool,pool,"Pool: kind not stated, open all year.",,,,hotelalcazar.com,/en/services/,en,2026-12-24
 arco-de-la-seda-hotel-boutique-seville,Arco de la Seda - Hotel Boutique,Seville,Spain,air_conditioning,yes,All rooms include air conditioning and a flat-screen TV.,,,,arcodelaseda.hotelcentro.net,/,es,2026-12-25
 arco-de-la-seda-hotel-boutique-seville,Arco de la Seda - Hotel Boutique,Seville,Spain,breakfast,included,Breakfast is included with the room booking.,,,,arcodelaseda.hotelcentro.net,/,es,2026-12-25
 arco-de-la-seda-hotel-boutique-seville,Arco de la Seda - Hotel Boutique,Seville,Spain,lift,yes,A lift is listed among the hotel's services.,,,,arcodelaseda.hotelcentro.net,/,en,2026-12-25
@@ -11819,9 +11697,6 @@ hotel-casa-palacio-don-ramon-seville,Hotel Casa Palacio Don Ramon,Seville,Spain,
 hotel-casa-palacio-don-ramon-seville,Hotel Casa Palacio Don Ramon,Seville,Spain,luggage_storage,yes,Luggage storage is offered.,,,,hoteldonramon.com,/en/about-the-hotel.html,en,2026-12-25
 hotel-casa-palacio-don-ramon-seville,Hotel Casa Palacio Don Ramon,Seville,Spain,meeting_room,yes,2 meeting rooms.,,,,hoteldonramon.com,/en/spaces.html,en,2026-12-24
 hotel-casa-palacio-don-ramon-seville,Hotel Casa Palacio Don Ramon,Seville,Spain,parking,unpriced,Valet parking is offered; no price is stated.,,,,hoteldonramon.com,/en/about-the-hotel.html,en,2026-12-25
-hotel-cetina-casa-de-las-telas-sevilla-seville,Hotel Cetina Casa de las Telas Sevilla,Seville,Spain,air_conditioning,some,The Executive room has air conditioning.,,,,hotelsevillaweb.es,/,es,2026-12-25
-hotel-cetina-casa-de-las-telas-sevilla-seville,Hotel Cetina Casa de las Telas Sevilla,Seville,Spain,children,yes,A free cot is provided for small children.,,,,hotelsevillaweb.es,/en/rooms.html,en,2026-12-25
-hotel-cetina-casa-de-las-telas-sevilla-seville,Hotel Cetina Casa de las Telas Sevilla,Seville,Spain,parking,unpriced,Arranged parking is offered; no price is stated.,,,,hotelsevillaweb.es,/,es,2026-12-25
 hotel-dona-maria-seville,Hotel Doña María,Seville,Spain,air_conditioning,yes,Rooms are equipped with air conditioning and heating.,,,,hdmaria.com,/en/habitaciones/single-room,en,2026-12-25
 hotel-dona-maria-seville,Hotel Doña María,Seville,Spain,breakfast,offered,"Buffet breakfast is served daily, 7:30 to 11:00; no price stated.",,,,hdmaria.com,/,pt,2026-12-25
 hotel-dona-maria-seville,Hotel Doña María,Seville,Spain,cancellation,terms,Some rates have special cancellation and refund conditions.,,,,hdmaria.com,/en/terms,en,2026-12-25
@@ -12737,10 +12612,6 @@ grassmarket-hotel-edinburgh,Grassmarket Hotel,Edinburgh,United Kingdom,cancellat
 grassmarket-hotel-edinburgh,Grassmarket Hotel,Edinburgh,United Kingdom,check_in,time,Check-in after 15:00 and check-out before 11:00.,,,,grassmarkethotel.co.uk,/terms-conditions/,en,2026-12-25
 grassmarket-hotel-edinburgh,Grassmarket Hotel,Edinburgh,United Kingdom,lift,part,"There are lifts, but some rooms may still need a few stairs, as the building is listed.",,,,grassmarkethotel.co.uk,/rooms/,en,2026-12-25
 grassmarket-hotel-edinburgh,Grassmarket Hotel,Edinburgh,United Kingdom,pets,no,"Pets are not accepted, except working dogs for disabled people.",,,,grassmarkethotel.co.uk,/terms-conditions/,en,2026-12-25
-holyrood-house-edinburgh,Holyrood House,Edinburgh,United Kingdom,check_in,time,Check-in is from 15:00.,,,,abbeystrandapartments.com,/about-your-stay,en,2026-12-25
-holyrood-house-edinburgh,Holyrood House,Edinburgh,United Kingdom,late_arrival,any,No reception; a four-digit code sent by email opens the building and apartment.,,,,abbeystrandapartments.com,/about-your-stay,en,2026-12-25
-holyrood-house-edinburgh,Holyrood House,Edinburgh,United Kingdom,luggage_storage,yes,Luggage can be left early if you tell them in advance.,,,,abbeystrandapartments.com,/about-your-stay,en,2026-12-25
-holyrood-house-edinburgh,Holyrood House,Edinburgh,United Kingdom,parking,unpriced,No parking on site; guests get 20% off at the nearby Dynamic Earth Car Park.,,,,abbeystrandapartments.com,/about-your-stay,en,2026-12-25
 house-of-gods-hotel-edinburgh,House of Gods Hotel,Edinburgh,United Kingdom,breakfast,offered,Breakfast is part of the Treat Me packages; no separate price is given.,,,,houseofgodshotel.com,/treat-me,en,2026-12-25
 house-of-gods-hotel-edinburgh,House of Gods Hotel,Edinburgh,United Kingdom,cancellation,terms,Free-cancellation rates are charged in full within 7 days of arrival.,,,,houseofgodshotel.com,/terms,en,2026-12-25
 house-of-gods-hotel-edinburgh,House of Gods Hotel,Edinburgh,United Kingdom,check_in,time,Check-in is guaranteed from 3pm; check-out is by 11am.,,,,houseofgodshotel.com,/terms,en,2026-12-25

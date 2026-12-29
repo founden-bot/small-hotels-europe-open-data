@@ -1,61 +1,61 @@
 city,country,country_code,hotels_read,parking_priced,parking_currency,parking_median,parking_q1,parking_q3,parking_free,parking_none,breakfast_priced,breakfast_currency,breakfast_median,breakfast_q1,breakfast_q3,breakfast_included,dogs_yes,dogs_no,dog_fee_priced,dog_fee_currency,dog_fee_median,lift_yes,lift_no,air_conditioning_yes,arrive_any_hour,in_room_wellness,pool,wheelchair_room,page
 Salzburg,Austria,AT,40,18,EUR,20,18,24.75,9,0,11,EUR,25,20.95,34.4,10,15,4,13,EUR,24,8,1,18,12,3,5,7,https://boutiqo.co/cities/salzburg
-Vienna,Austria,AT,74,47,EUR,30,25.5,35,1,1,25,EUR,26,24,29,9,43,6,36,EUR,19,35,0,46,34,6,1,18,https://boutiqo.co/cities/vienna
+Vienna,Austria,AT,72,46,EUR,30,26,35,1,1,25,EUR,26,24,29,9,42,6,35,EUR,20,34,0,45,33,6,1,18,https://boutiqo.co/cities/vienna
 Antwerp,Belgium,BE,15,7,EUR,27,22.5,32.5,0,0,5,EUR,25,21,28,0,2,5,1,,,2,3,7,4,0,1,0,https://boutiqo.co/cities/antwerp
-Bruges,Belgium,BE,26,16,EUR,30,25,30,1,1,9,EUR,20,20,28,2,2,15,1,,,9,2,19,8,2,1,8,https://boutiqo.co/cities/bruges
+Bruges,Belgium,BE,25,16,EUR,30,25,30,1,1,9,EUR,20,20,28,2,2,15,1,,,9,2,19,8,2,1,8,https://boutiqo.co/cities/bruges
 Brussels,Belgium,BE,25,9,EUR,35,35,40,0,4,6,EUR,29,21.25,31.5,0,7,6,2,,,10,0,12,13,4,1,9,https://boutiqo.co/cities/brussels
-Dubrovnik,Croatia,HR,19,5,EUR,10,10,15,6,1,0,,,,,7,1,1,0,,,3,0,11,3,5,9,9,https://boutiqo.co/cities/dubrovnik
-Split,Croatia,HR,31,8,EUR,22.5,18.75,25,3,0,1,,,,,7,7,5,0,,,5,2,26,9,4,6,4,https://boutiqo.co/cities/split
+Dubrovnik,Croatia,HR,17,5,EUR,10,10,15,6,1,0,,,,,7,1,1,0,,,3,0,11,3,5,9,9,https://boutiqo.co/cities/dubrovnik
+Split,Croatia,HR,30,8,EUR,22.5,18.75,25,3,0,1,,,,,7,7,5,0,,,5,2,26,9,4,6,4,https://boutiqo.co/cities/split
 Prague,Czechia,CZ,67,26,EUR,30,25,35,1,2,6,EUR,15,12.75,15,26,21,22,9,EUR,20,12,1,43,31,3,1,12,https://boutiqo.co/cities/prague
 Copenhagen,Denmark,DK,23,8,DKK,495,436.25,558.75,0,3,6,DKK,245,230,256.25,1,9,4,4,,,4,0,3,6,0,2,4,https://boutiqo.co/cities/copenhagen
 Tallinn,Estonia,EE,14,8,EUR,15,12.25,17.5,2,0,1,,,,,3,3,2,1,,,0,1,7,4,6,0,2,https://boutiqo.co/cities/tallinn
 Helsinki,Finland,FI,11,4,,,,,0,0,1,,,,,2,9,0,5,EUR,15,5,0,4,4,2,1,6,https://boutiqo.co/cities/helsinki
-Bordeaux,France,FR,21,8,EUR,25,24.25,26.25,1,1,7,EUR,19,18.5,28,1,6,6,5,EUR,20,3,0,10,9,5,3,15,https://boutiqo.co/cities/bordeaux
+Bordeaux,France,FR,20,8,EUR,25,24.25,26.25,1,1,7,EUR,19,18.5,28,1,6,6,5,EUR,20,3,0,9,9,5,3,15,https://boutiqo.co/cities/bordeaux
 Lyon,France,FR,25,6,EUR,37.5,27.5,43.75,2,7,8,EUR,21,18.5,27,1,14,7,6,EUR,15,6,0,13,15,2,2,14,https://boutiqo.co/cities/lyon
 Marseille,France,FR,16,2,,,,,0,0,3,,,,,0,6,1,3,,,2,2,11,8,1,7,7,https://boutiqo.co/cities/marseille
 Nice,France,FR,33,14,EUR,22,20,25,1,1,9,EUR,19,18,19.5,2,17,4,11,EUR,15,7,2,24,18,4,4,16,https://boutiqo.co/cities/nice
-Paris,France,FR,98,25,EUR,39,29.05,45,2,12,38,EUR,21,17.25,25,4,51,20,17,EUR,20,40,0,81,63,11,4,53,https://boutiqo.co/cities/paris
+Paris,France,FR,95,23,EUR,39.6,32.5,47,2,12,36,EUR,21.5,18,25.5,4,50,20,16,EUR,22.5,39,0,80,62,11,4,53,https://boutiqo.co/cities/paris
 Berlin,Germany,DE,38,17,EUR,20,15,25,0,1,12,EUR,21.5,19.25,22.75,2,12,5,8,EUR,22.5,7,0,9,16,3,1,15,https://boutiqo.co/cities/berlin
-Cologne,Germany,DE,36,15,EUR,22,19.75,26.5,0,1,13,EUR,17.9,15,22,2,11,4,4,,,2,2,15,11,3,1,9,https://boutiqo.co/cities/cologne
-Hamburg,Germany,DE,41,24,EUR,22.5,15.75,27.25,2,0,19,EUR,24,15,27.5,3,17,9,14,EUR,25,5,2,8,16,2,0,10,https://boutiqo.co/cities/hamburg
-Munich,Germany,DE,53,21,EUR,25,19,28,2,3,14,EUR,19.95,19.05,23.5,6,23,7,10,EUR,20,10,2,18,19,2,1,9,https://boutiqo.co/cities/munich
-Athens,Greece,GR,60,1,,,,,3,4,2,,,,,11,10,7,2,,,12,2,30,35,14,7,5,https://boutiqo.co/cities/athens
-Santorini,Greece,GR,36,0,,,,,14,0,0,,,,,3,2,10,0,,,1,2,18,15,25,15,2,https://boutiqo.co/cities/santorini
+Cologne,Germany,DE,35,15,EUR,22,19.75,26.5,0,1,13,EUR,17.9,15,22,1,11,4,4,,,2,2,15,10,3,1,9,https://boutiqo.co/cities/cologne
+Hamburg,Germany,DE,40,24,EUR,22.5,15.75,27.25,2,0,19,EUR,24,15,27.5,3,17,9,14,EUR,25,5,2,8,16,2,0,10,https://boutiqo.co/cities/hamburg
+Munich,Germany,DE,52,21,EUR,25,19,28,2,3,14,EUR,19.95,19.05,23.5,6,23,7,10,EUR,20,10,2,18,19,2,1,9,https://boutiqo.co/cities/munich
+Athens,Greece,GR,58,1,,,,,3,4,2,,,,,11,10,7,2,,,12,2,30,34,14,7,5,https://boutiqo.co/cities/athens
+Santorini,Greece,GR,33,0,,,,,14,0,0,,,,,3,2,10,0,,,1,2,18,15,25,15,2,https://boutiqo.co/cities/santorini
 Budapest,Hungary,HU,49,17,EUR,20,20,26,1,0,6,EUR,15,15,17.25,8,12,9,10,EUR,25,11,2,39,28,3,2,11,https://boutiqo.co/cities/budapest
 Reykjavik,Iceland,IS,15,0,,,,,4,1,1,,,,,3,1,7,0,,,3,0,0,7,1,0,2,https://boutiqo.co/cities/reykjavik
 Dublin,Ireland,IE,39,18,EUR,20,18,23.75,3,2,9,EUR,17,16.5,17,3,1,15,0,,,15,1,23,16,1,3,21,https://boutiqo.co/cities/dublin
 Bologna,Italy,IT,24,4,,,,,3,0,3,,,,,3,12,2,3,,,4,0,14,11,6,0,7,https://boutiqo.co/cities/bologna
-Florence,Italy,IT,67,26,EUR,35,30,39,5,1,2,,,,,13,28,8,4,,,21,1,40,27,15,14,18,https://boutiqo.co/cities/florence
-Lake Como,Italy,IT,18,1,,,,,3,0,0,,,,,2,4,2,1,,,2,1,9,2,1,4,2,https://boutiqo.co/cities/lake-como
-Milan,Italy,IT,69,19,EUR,28,25,35,1,3,8,EUR,20,18,25,5,25,4,2,,,14,0,30,38,9,3,16,https://boutiqo.co/cities/milan
-Naples,Italy,IT,47,9,EUR,25,20,35,1,1,2,,,,,9,10,2,4,,,9,0,29,22,10,2,8,https://boutiqo.co/cities/naples
-Palermo,Italy,IT,23,0,,,,,1,0,1,,,,,7,3,1,1,,,3,0,17,11,9,3,3,https://boutiqo.co/cities/palermo
-Rome,Italy,IT,74,6,EUR,47.5,33.75,57.5,1,3,8,EUR,15,15,16.25,11,21,4,4,,,13,0,42,32,16,2,5,https://boutiqo.co/cities/rome
+Florence,Italy,IT,64,26,EUR,35,30,39,5,1,1,,,,,13,27,8,4,,,20,1,39,27,14,14,18,https://boutiqo.co/cities/florence
+Lake Como,Italy,IT,17,1,,,,,3,0,0,,,,,1,4,2,1,,,2,1,9,2,1,4,2,https://boutiqo.co/cities/lake-como
+Milan,Italy,IT,66,18,EUR,27,25,35,1,2,8,EUR,20,18,25,5,24,4,2,,,13,0,27,37,9,3,16,https://boutiqo.co/cities/milan
+Naples,Italy,IT,45,8,EUR,27.5,23.75,35,1,1,1,,,,,9,9,2,3,,,7,0,28,21,10,2,8,https://boutiqo.co/cities/naples
+Palermo,Italy,IT,22,0,,,,,1,0,1,,,,,7,3,1,1,,,3,0,16,11,9,3,3,https://boutiqo.co/cities/palermo
+Rome,Italy,IT,73,6,EUR,47.5,33.75,57.5,1,3,8,EUR,15,15,16.25,11,21,4,4,,,13,0,42,32,16,2,5,https://boutiqo.co/cities/rome
 Sorrento,Italy,IT,42,11,EUR,25,15.5,27.5,5,0,0,,,,,6,3,4,0,,,7,0,32,16,15,22,1,https://boutiqo.co/cities/sorrento
 Venice,Italy,IT,64,0,,,,,0,1,3,,,,,6,19,3,1,,,27,2,37,25,12,1,13,https://boutiqo.co/cities/venice
 Verona,Italy,IT,10,3,,,,,2,0,0,,,,,2,3,1,0,,,1,0,5,2,4,1,2,https://boutiqo.co/cities/verona
-Amsterdam,Netherlands,NL,64,22,EUR,35,20.38,50,0,6,14,EUR,23,17.62,26,5,11,33,7,EUR,30,12,7,30,21,6,1,8,https://boutiqo.co/cities/amsterdam
-Oslo,Norway,NO,10,5,NOK,550,525,710,0,1,0,,,,,2,5,0,1,,,2,0,1,6,0,0,4,https://boutiqo.co/cities/oslo
+Amsterdam,Netherlands,NL,62,22,EUR,35,20.38,50,0,6,14,EUR,23,17.62,26,5,11,33,7,EUR,30,12,7,30,21,6,1,8,https://boutiqo.co/cities/amsterdam
+Oslo,Norway,NO,9,5,NOK,550,525,710,0,1,0,,,,,2,5,0,1,,,2,0,1,6,0,0,4,https://boutiqo.co/cities/oslo
 Krakow,Poland,PL,44,13,PLN,95,70,130,7,3,4,,,,,4,27,8,13,PLN,70,14,0,29,12,2,4,7,https://boutiqo.co/cities/krakow
-Lisbon,Portugal,PT,70,18,EUR,22.5,15,28.75,4,1,5,EUR,20,19,20,8,5,21,2,,,16,2,40,35,1,8,16,https://boutiqo.co/cities/lisbon
-Porto,Portugal,PT,27,6,EUR,16.5,13.5,23.25,1,1,2,,,,,3,2,6,0,,,5,1,14,9,2,6,5,https://boutiqo.co/cities/porto
+Lisbon,Portugal,PT,66,17,EUR,20,15,30,4,1,5,EUR,20,19,20,7,5,19,1,,,16,1,39,34,1,8,16,https://boutiqo.co/cities/lisbon
+Porto,Portugal,PT,26,6,EUR,16.5,13.5,23.25,1,1,2,,,,,3,2,5,0,,,5,0,13,9,2,6,5,https://boutiqo.co/cities/porto
 Ljubljana,Slovenia,SI,15,6,EUR,23.45,19.98,28.5,5,0,0,,,,,5,6,1,3,,,3,0,9,4,0,1,2,https://boutiqo.co/cities/ljubljana
-Barcelona,Spain,ES,66,9,EUR,28,25,30,4,4,8,EUR,16,15.5,18.12,2,9,22,4,,,17,0,27,30,6,20,20,https://boutiqo.co/cities/barcelona
-Bilbao,Spain,ES,4,0,,,,,0,0,1,,,,,0,2,0,0,,,2,0,2,0,1,0,1,https://boutiqo.co/cities/bilbao
+Barcelona,Spain,ES,65,9,EUR,28,25,30,4,4,8,EUR,16,15.5,18.12,2,9,22,4,,,17,0,27,30,6,20,20,https://boutiqo.co/cities/barcelona
+Bilbao,Spain,ES,3,0,,,,,0,0,1,,,,,0,2,0,0,,,2,0,2,0,1,0,1,https://boutiqo.co/cities/bilbao
 Granada,Spain,ES,10,4,,,,,0,0,0,,,,,0,1,1,0,,,0,0,6,1,0,0,5,https://boutiqo.co/cities/granada
 Ibiza,Spain,ES,17,1,,,,,4,3,2,,,,,1,6,3,1,,,1,0,8,7,5,5,1,https://boutiqo.co/cities/ibiza
-Madrid,Spain,ES,31,7,EUR,27,25.5,30,0,0,1,,,,,0,7,10,2,,,5,0,17,10,7,4,11,https://boutiqo.co/cities/madrid
+Madrid,Spain,ES,30,7,EUR,27,25.5,30,0,0,1,,,,,0,7,10,2,,,5,0,17,10,7,4,11,https://boutiqo.co/cities/madrid
 Malaga,Spain,ES,15,2,,,,,0,1,0,,,,,0,0,5,0,,,6,0,10,5,2,2,2,https://boutiqo.co/cities/malaga
 Marbella,Spain,ES,10,3,,,,,3,0,0,,,,,3,2,3,0,,,1,0,3,3,5,4,2,https://boutiqo.co/cities/marbella
-Palma de Mallorca,Spain,ES,41,8,EUR,25,18.75,37.75,3,4,0,,,,,8,8,11,2,,,8,0,20,16,6,18,8,https://boutiqo.co/cities/palma-de-mallorca
-San Sebastian,Spain,ES,15,1,,,,,2,0,1,,,,,0,3,3,0,,,2,0,6,3,2,2,5,https://boutiqo.co/cities/san-sebastian
-Seville,Spain,ES,43,8,EUR,30,20.75,52.5,1,2,10,EUR,20.25,13,22,3,7,14,3,,,12,0,32,22,11,17,10,https://boutiqo.co/cities/seville
-Valencia,Spain,ES,12,3,,,,,0,1,0,,,,,1,1,3,0,,,1,0,2,5,2,4,4,https://boutiqo.co/cities/valencia
+Palma de Mallorca,Spain,ES,39,8,EUR,25,18.75,37.75,2,4,0,,,,,7,8,11,2,,,8,0,20,15,6,18,8,https://boutiqo.co/cities/palma-de-mallorca
+San Sebastian,Spain,ES,14,1,,,,,2,0,1,,,,,0,3,3,0,,,2,0,6,3,2,2,5,https://boutiqo.co/cities/san-sebastian
+Seville,Spain,ES,40,8,EUR,30,20.75,52.5,0,2,10,EUR,20.25,13,22,3,7,13,3,,,11,0,31,21,11,16,10,https://boutiqo.co/cities/seville
+Valencia,Spain,ES,11,3,,,,,0,1,0,,,,,1,1,3,0,,,1,0,2,5,2,4,4,https://boutiqo.co/cities/valencia
 Stockholm,Sweden,SE,21,9,SEK,600,400,695,1,1,2,,,,,7,8,4,2,,,5,0,1,8,4,0,7,https://boutiqo.co/cities/stockholm
 Basel,Switzerland,CH,14,5,CHF,25,20,25,0,0,5,CHF,25,20,28,1,4,1,2,,,4,0,4,7,0,0,3,https://boutiqo.co/cities/basel
 Geneva,Switzerland,CH,14,5,CHF,40,40,55,0,1,2,,,,,0,8,0,4,,,1,0,7,7,2,0,2,https://boutiqo.co/cities/geneva
 Zurich,Switzerland,CH,24,15,CHF,35,30,38,0,3,1,,,,,3,13,1,9,CHF,35,9,1,10,6,2,2,5,https://boutiqo.co/cities/zurich
 Bath,United Kingdom,GB,13,6,GBP,21,20,22,3,1,1,,,,,0,5,5,2,,,0,6,0,1,1,2,1,https://boutiqo.co/cities/bath
-Edinburgh,United Kingdom,GB,31,3,,,,,7,4,5,GBP,15,15,15,1,10,11,2,,,7,7,5,8,2,0,7,https://boutiqo.co/cities/edinburgh
+Edinburgh,United Kingdom,GB,30,3,,,,,7,4,5,GBP,15,15,15,1,10,11,2,,,7,7,5,7,2,0,7,https://boutiqo.co/cities/edinburgh
 London,United Kingdom,GB,72,12,GBP,65,53.75,72.5,0,17,9,GBP,19,16,24,3,26,19,8,GBP,42.5,20,3,34,30,1,3,25,https://boutiqo.co/cities/london
 Oxford,United Kingdom,GB,10,1,,,,,3,3,0,,,,,3,2,4,1,,,2,4,3,3,0,0,6,https://boutiqo.co/cities/oxford
