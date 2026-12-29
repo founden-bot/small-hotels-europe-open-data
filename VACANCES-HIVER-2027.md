@@ -2,6 +2,8 @@
 
 **Le 27 décembre 2026, nous avons trouvé 51 hôtels dans 28 villes et lieux d'Europe qui avaient, du 15 au 18 février 2027, une seule chambre, suite ou appartement pour deux adultes et trois enfants (10, 7 et 4 ans).**
 
+Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
+
 Ces jours-là, les zones A et C sont en vacances d'hiver ; la zone B commence le 20 février. Source : calendrier du ministère de l'Éducation nationale.
 
 - Le plus de choix : Florence (5), Paris (5), Athènes (3), Budapest (3).
