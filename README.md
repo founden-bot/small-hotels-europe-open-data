@@ -1,6 +1,6 @@
 # What 2,036 small hotels in Europe say on their own websites
 
-What small hotels charge for parking, breakfast and dogs, and whether they have a lift, a room for a wheelchair, a pool or a hot tub in the room. For 2,036 small and boutique hotels in 60 European cities, read on 25,567 pages of the hotels' own websites on 23 to 25 December 2026. Also: 36 ski and spa towns in the Alps and around them for winter 2027.
+What small hotels charge for parking, breakfast and dogs, and whether they have a lift, a room for a wheelchair, a pool or a hot tub in the room. For 2,036 small and boutique hotels in 60 European cities, read on 25,567 pages of the hotels' own websites on 23 to 25 December 2026. Also: 106 ski villages and thermal spa towns in the Alps and around them for winter 2027.
 
 ## 2027 European Hotel City Tax Rates (30 Cities, Effective 1 January 2027)
 
