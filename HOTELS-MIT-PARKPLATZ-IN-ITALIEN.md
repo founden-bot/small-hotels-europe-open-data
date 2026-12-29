@@ -1,6 +1,6 @@
-# Hotels mit Parkplatz in Italien: 85 kleine Hotels mit dem Preis fürs Parken (Florenz, Sorrent, Mailand, Bologna und 4 weiteren Städten)
+# Hotels mit Parkplatz in Italien: 83 kleine Hotels mit dem Preis fürs Parken (Florenz, Sorrent, Mailand, Bologna und 4 weiteren Städten)
 
-**85 kleine Hotels in Italien sagen auf ihrer eigenen Website, was das Parken kostet. Bei 20 ist es kostenlos. 65 nennen einen Preis: von 5 € bis 80 € für einen Tag oder eine Nacht, die Hälfte davon höchstens 30 €.**
+**83 kleine Hotels in Italien sagen auf ihrer eigenen Website, was das Parken kostet. Bei 20 ist es kostenlos. 63 nennen einen Preis: von 5 € bis 80 € für einen Tag oder eine Nacht, die Hälfte davon höchstens 30 €.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -96,7 +96,6 @@ Zimmer und Preise von heute in Sorrent, mit Karte und Fotos: https://boutiqo.co/
 - [TownHouse 33 Boutique Hotel](https://boutiqo.co/de/hotels/townhouse-33-boutique-hotel-milan): Parken in der Nähe, 250 m entfernt, 20 € pro Tag
 - [Smart Hotel Central](https://boutiqo.co/de/hotels/smart-hotel-central-milan): Parken in der Nähe, 26 € pro Tag
 - [Hotel Regina](https://boutiqo.co/de/hotels/hotel-regina-milan): Parken in der Nähe, 30 € pro Nacht, vorher reservieren
-- [Palazzo Vittoria Hotel Milano](https://boutiqo.co/de/hotels/palazzo-vittoria-hotel-milano-milan): Parken in der Nähe, 35 € pro Nacht
 - [Windsor Hotel Milano](https://boutiqo.co/de/hotels/windsor-hotel-milano-milan): Parken in der Nähe, 40 € pro Tag, vorher reservieren
 - [Hotel Manin](https://boutiqo.co/de/hotels/hotel-manin-milan): Parken in der Nähe, 42 € bis 60 € pro Nacht
 - [The Corner Duomo Hotel](https://boutiqo.co/de/hotels/the-corner-duomo-hotel-milan): Parken in der Nähe, 80 € bis 100 € pro Tag
@@ -122,7 +121,6 @@ Zimmer und Preise von heute in Bologna, mit Karte und Fotos: https://boutiqo.co/
 - [Palazzo Goyze](https://boutiqo.co/de/hotels/palazzo-goyze-naples): Parkplatz am Hotel, 25 € pro Nacht, vorher reservieren
 - [Costantinopoli 104](https://boutiqo.co/de/hotels/costantinopoli-104-naples): Parkplatz für Gäste, 35 € pro Tag
 - [Le Cheminée Business Hotel Napoli](https://boutiqo.co/de/hotels/le-cheminee-business-hotel-napoli-naples): Parken in der Nähe, 10 € pro Tag
-- [Casa D Hotel Napoli](https://boutiqo.co/de/hotels/casa-d-hotel-napoli-naples): Parken in der Nähe, 18 € pro Tag
 - [Relais sul Mare Boutique Hotel](https://boutiqo.co/de/hotels/relais-sul-mare-boutique-hotel-naples): Parken in der Nähe, 20 € pro Tag
 - [Culture Hotel Centro Storico](https://boutiqo.co/de/hotels/culture-hotel-centro-storico-naples): Parken in der Nähe, 25 € pro Tag
 - [Prestige Rooms Chiaia](https://boutiqo.co/de/hotels/prestige-rooms-chiaia-naples): Parken in der Nähe, 35 € bis 40 € pro Nacht
@@ -159,6 +157,6 @@ Zimmer und Preise von heute in Comer See, mit Karte und Fotos: https://boutiqo.c
 
 ## So ist die Liste entstanden
 
-Am 24. Dezember 2026 haben wir die Websites kleiner Hotels gelesen. Hier steht ein Hotel nur, wenn seine eigene Website sagt, dass das Parken kostenlos ist, oder den Preis nennt. 173 weitere kleine Hotels in Italien bieten Parken an, ohne den Preis zu nennen. Preise ändern sich, fragen Sie vor der Buchung nach.
+Am 24. Dezember 2026 haben wir die Websites kleiner Hotels gelesen. Hier steht ein Hotel nur, wenn seine eigene Website sagt, dass das Parken kostenlos ist, oder den Preis nennt. 166 weitere kleine Hotels in Italien bieten Parken an, ohne den Preis zu nennen. Preise ändern sich, fragen Sie vor der Buchung nach.
 
 Frei nutzbar mit Boutiqo (https://boutiqo.co) als Quelle ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)).
