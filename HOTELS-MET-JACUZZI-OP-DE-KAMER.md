@@ -38,14 +38,14 @@ Kamers en prijzen van vandaag op de kaart, en de hotels met een eigen sauna of z
 - [Hotel De Hallen](https://boutiqo.co/nl/hotels/hotel-de-hallen-amsterdam). Sommige kamers: een jacuzzi
 - [Hotel Estheréa](https://boutiqo.co/nl/hotels/hotel-estherea-amsterdam). Sommige kamers: een jacuzzi
 
-Amsterdam met foto's en ligging: https://boutiqo.co/nl/steden/amsterdam/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Amsterdam, met kaart en foto's: https://boutiqo.co/nl/steden/amsterdam/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Brugge
 
 - [Hotel Van Cleef](https://boutiqo.co/nl/hotels/hotel-van-cleef-bruges). Luxury Double Room: een jacuzzi
 - [Hotel Jan Brito](https://boutiqo.co/nl/hotels/hotel-jan-brito-bruges). Sommige kamers: een bubbelbad
 
-Brugge met foto's en ligging: https://boutiqo.co/nl/steden/brugge/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Brugge, met kaart en foto's: https://boutiqo.co/nl/steden/brugge/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Brussel
 
@@ -53,7 +53,7 @@ Brugge met foto's en ligging: https://boutiqo.co/nl/steden/brugge/overnachten/ja
 - [Hotel Le Dixseptième](https://boutiqo.co/nl/hotels/hotel-le-dixseptieme-brussels). Garden Superior Suite: een jacuzzi
 - [Hotel Le Plaza Brussels](https://boutiqo.co/nl/hotels/hotel-le-plaza-brussels-brussels). Presidential Suite: een jacuzzi
 
-Brussel met foto's en ligging: https://boutiqo.co/nl/steden/brussel/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Brussel, met kaart en foto's: https://boutiqo.co/nl/steden/brussel/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Parijs
 
@@ -65,7 +65,7 @@ Brussel met foto's en ligging: https://boutiqo.co/nl/steden/brussel/overnachten/
 - [Hôtel Elysia by Inwood Hotels](https://boutiqo.co/nl/hotels/hotel-elysia-by-inwood-hotels-paris). Sommige kamers: een bubbelbad
 - [Terrass" Hotel](https://boutiqo.co/nl/hotels/terrass-hotel-paris). Sommige kamers: een jacuzzi
 
-Parijs met foto's en ligging: https://boutiqo.co/nl/steden/parijs/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Parijs, met kaart en foto's: https://boutiqo.co/nl/steden/parijs/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Rome
 
@@ -85,7 +85,7 @@ Parijs met foto's en ligging: https://boutiqo.co/nl/steden/parijs/overnachten/ja
 - [Marcella Royal Hotel - Rooftop Garden](https://boutiqo.co/nl/hotels/marcella-royal-hotel-rooftop-garden-rome). Suite with a jacuzzi bathtub: een bubbelbad
 - [Rome Life Hotel](https://boutiqo.co/nl/hotels/rome-life-hotel-rome). Grand Suite with Jacuzzi: een bubbelbad
 
-Rome met foto's en ligging: https://boutiqo.co/nl/steden/rome/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Rome, met kaart en foto's: https://boutiqo.co/nl/steden/rome/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Barcelona
 
@@ -96,28 +96,28 @@ Rome met foto's en ligging: https://boutiqo.co/nl/steden/rome/overnachten/jacuzz
 - [Hotel Àmbit Barcelona](https://boutiqo.co/nl/hotels/hotel-ambit-barcelona-barcelona). Deluxe Double Room with Spa Bath: een bubbelbad
 - [Hotel Arconte, Adults Only](https://boutiqo.co/nl/hotels/hotel-arconte-adults-only-barcelona). Sommige kamers: een bubbelbad
 
-Barcelona met foto's en ligging: https://boutiqo.co/nl/steden/barcelona/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Barcelona, met kaart en foto's: https://boutiqo.co/nl/steden/barcelona/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Valencia
 
 - [Saman Hotel Boutique](https://boutiqo.co/nl/hotels/saman-hotel-boutique-valencia). Deluxe Suite with Whirlpool Bathtub: een bubbelbad
 - [Hotel Neptuno Playa & Spa](https://boutiqo.co/nl/hotels/hotel-neptuno-playa-spa-valencia). Sommige kamers: een bubbelbad
 
-Valencia met foto's en ligging: https://boutiqo.co/nl/steden/valencia/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Valencia, met kaart en foto's: https://boutiqo.co/nl/steden/valencia/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Berlijn
 
 - [Myer's Hotel Berlin](https://boutiqo.co/nl/hotels/myer-s-hotel-berlin-berlin). Premium Plus Whirlpool: een jacuzzi
 - [The Mandala Berlin, a Member of Design Hotels](https://boutiqo.co/nl/hotels/the-mandala-berlin-a-member-of-design-hotels-berlin). Top of the Town: een bubbelbad
 
-Berlijn met foto's en ligging: https://boutiqo.co/nl/steden/berlijn/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Berlijn, met kaart en foto's: https://boutiqo.co/nl/steden/berlijn/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Lissabon
 
 - [Altis Belem Hotel & Spa, a Member of Design Hotels](https://boutiqo.co/nl/hotels/altis-belem-hotel-spa-a-member-of-design-hotels-lisbon). Quarto Club Premier: een jacuzzi in de open lucht; Suite Diplomática Premier: een jacuzzi in de open lucht
 - [Hotel Avenida Palace](https://boutiqo.co/nl/hotels/hotel-avenida-palace-lisbon). Sommige kamers: een bubbelbad
 
-Lissabon met foto's en ligging: https://boutiqo.co/nl/steden/lissabon/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Lissabon, met kaart en foto's: https://boutiqo.co/nl/steden/lissabon/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Venetië
 
@@ -132,7 +132,7 @@ Lissabon met foto's en ligging: https://boutiqo.co/nl/steden/lissabon/overnachte
 - [Canaletto Luxury Suites - San Marco Luxury](https://boutiqo.co/nl/hotels/canaletto-luxury-suites-san-marco-luxury-venice). Sommige kamers: een jacuzzi
 - [Hotel Santa Marina](https://boutiqo.co/nl/hotels/hotel-santa-marina-venice). Sommige kamers: een bubbelbad
 
-Venetië met foto's en ligging: https://boutiqo.co/nl/steden/venetie/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Venetië, met kaart en foto's: https://boutiqo.co/nl/steden/venetie/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Florence
 
@@ -150,20 +150,20 @@ Venetië met foto's en ligging: https://boutiqo.co/nl/steden/venetie/overnachten
 - [The Frame Hotel](https://boutiqo.co/nl/hotels/the-frame-hotel-florence). Suite Terrace: een jacuzzi in de open lucht
 - [The Place Firenze](https://boutiqo.co/nl/hotels/the-place-firenze-florence). Sommige kamers: een bubbelbad
 
-Florence met foto's en ligging: https://boutiqo.co/nl/steden/florence/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Florence, met kaart en foto's: https://boutiqo.co/nl/steden/florence/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Praag
 
 - [Iron Gate Hotel & Suites Prague by BHG](https://boutiqo.co/nl/hotels/iron-gate-hotel-suites-prague-by-bhg-prague). Goliath Suite: een bubbelbad; Tower Suite: een jacuzzi
 - [Hotel Metamorphis](https://boutiqo.co/nl/hotels/hotel-metamorphis-prague). Sommige kamers: een jacuzzi
 
-Praag met foto's en ligging: https://boutiqo.co/nl/steden/praag/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Praag, met kaart en foto's: https://boutiqo.co/nl/steden/praag/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Londen
 
 - [The Exhibitionist Hotel](https://boutiqo.co/nl/hotels/the-exhibitionist-hotel-london). Squint Splash Suite Room: een jacuzzi
 
-Londen met foto's en ligging: https://boutiqo.co/nl/steden/londen/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Londen, met kaart en foto's: https://boutiqo.co/nl/steden/londen/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Boedapest
 
@@ -171,14 +171,14 @@ Londen met foto's en ligging: https://boutiqo.co/nl/steden/londen/overnachten/ja
 - [Up Hotel Budapest](https://boutiqo.co/nl/hotels/up-hotel-budapest-budapest). Corner Suite terasszal és jacuzzi-val: een jacuzzi
 - [Cotton House Budapest](https://boutiqo.co/nl/hotels/cotton-house-budapest-budapest). Sommige kamers: een bubbelbad
 
-Boedapest met foto's en ligging: https://boutiqo.co/nl/steden/boedapest/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Boedapest, met kaart en foto's: https://boutiqo.co/nl/steden/boedapest/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Keulen
 
 - [Savoy Hotel](https://boutiqo.co/nl/hotels/savoy-hotel-cologne). Suite with Whirlpool: een jacuzzi; Junior suites: een bubbelbad; THE Suite: een bubbelbad
 - [Villahotel Rheinblick](https://boutiqo.co/nl/hotels/villahotel-rheinblick-cologne). Deluxe rooms: een jacuzzi
 
-Keulen met foto's en ligging: https://boutiqo.co/nl/steden/keulen/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Keulen, met kaart en foto's: https://boutiqo.co/nl/steden/keulen/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Santorini
 
@@ -205,7 +205,7 @@ Keulen met foto's en ligging: https://boutiqo.co/nl/steden/keulen/overnachten/ja
 - [Andronis Luxury Suites](https://boutiqo.co/nl/hotels/andronis-luxury-suites-santorini). Elke kamer: een jacuzzi
 - [Modernity Suites](https://boutiqo.co/nl/hotels/modernity-suites-santorini). Sommige kamers: een jacuzzi
 
-Santorini met foto's en ligging: https://boutiqo.co/nl/steden/santorini/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Santorini, met kaart en foto's: https://boutiqo.co/nl/steden/santorini/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Sorrento
 
@@ -224,7 +224,7 @@ Santorini met foto's en ligging: https://boutiqo.co/nl/steden/santorini/overnach
 - [Boutique Hotel Regina](https://boutiqo.co/nl/hotels/boutique-hotel-regina-sorrento). Sommige kamers: een jacuzzi
 - [Hotel La Vue d'Or](https://boutiqo.co/nl/hotels/hotel-la-vue-d-or-sorrento). Sommige kamers: een bubbelbad
 
-Sorrento met foto's en ligging: https://boutiqo.co/nl/steden/sorrento/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Sorrento, met kaart en foto's: https://boutiqo.co/nl/steden/sorrento/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Athene
 
@@ -241,7 +241,7 @@ Sorrento met foto's en ligging: https://boutiqo.co/nl/steden/sorrento/overnachte
 - [Pure Hotel by Athens Prime Hotels](https://boutiqo.co/nl/hotels/pure-hotel-by-athens-prime-hotels-athens). Deluxe Room with Outdoor Hot tub: een jacuzzi in de open lucht
 - [Gatsby Athens](https://boutiqo.co/nl/hotels/gatsby-athens-athens). Sommige kamers: een jacuzzi in de open lucht
 
-Athene met foto's en ligging: https://boutiqo.co/nl/steden/athene/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Athene, met kaart en foto's: https://boutiqo.co/nl/steden/athene/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Napels
 
@@ -256,7 +256,7 @@ Athene met foto's en ligging: https://boutiqo.co/nl/steden/athene/overnachten/ja
 - [Napoli Svelata](https://boutiqo.co/nl/hotels/napoli-svelata-naples). Sommige kamers: een bubbelbad
 - [Relais Della Porta](https://boutiqo.co/nl/hotels/relais-della-porta-naples). Sommige kamers: een jacuzzi
 
-Napels met foto's en ligging: https://boutiqo.co/nl/steden/napels/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Napels, met kaart en foto's: https://boutiqo.co/nl/steden/napels/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Sevilla
 
@@ -270,7 +270,7 @@ Napels met foto's en ligging: https://boutiqo.co/nl/steden/napels/overnachten/ja
 - [Las Casas de El Arenal](https://boutiqo.co/nl/hotels/las-casas-de-el-arenal-seville). Sommige kamers: een bubbelbad
 - [Legado Magdalena Hotel](https://boutiqo.co/nl/hotels/legado-magdalena-hotel-seville). Sommige kamers: een bubbelbad
 
-Sevilla met foto's en ligging: https://boutiqo.co/nl/steden/sevilla/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Sevilla, met kaart en foto's: https://boutiqo.co/nl/steden/sevilla/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Palermo
 
@@ -283,7 +283,7 @@ Sevilla met foto's en ligging: https://boutiqo.co/nl/steden/sevilla/overnachten/
 - [Palazzo Brunaccini Boutique Hotel](https://boutiqo.co/nl/hotels/palazzo-brunaccini-boutique-hotel-palermo). Deluxe: een bubbelbad
 - [Villa del Gattopardo](https://boutiqo.co/nl/hotels/villa-del-gattopardo-palermo). Suite Salina: een bubbelbad
 
-Palermo met foto's en ligging: https://boutiqo.co/nl/steden/palermo/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Palermo, met kaart en foto's: https://boutiqo.co/nl/steden/palermo/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Milaan
 
@@ -295,7 +295,7 @@ Palermo met foto's en ligging: https://boutiqo.co/nl/steden/palermo/overnachten/
 - [The Corner Duomo Hotel](https://boutiqo.co/nl/hotels/the-corner-duomo-hotel-milan). The Suite with private SPA: een jacuzzi
 - [The Street Milano Duomo | a Design Boutique Hotel](https://boutiqo.co/nl/hotels/the-street-milano-duomo-a-design-boutique-hotel-milan). King Suite with Jacuzzi Bath: een bubbelbad
 
-Milaan met foto's en ligging: https://boutiqo.co/nl/steden/milaan/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Milaan, met kaart en foto's: https://boutiqo.co/nl/steden/milaan/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Bologna
 
@@ -306,7 +306,7 @@ Milaan met foto's en ligging: https://boutiqo.co/nl/steden/milaan/overnachten/ja
 - [Albergo Rossini 1936](https://boutiqo.co/nl/hotels/albergo-rossini-1936-bologna). Suite Executive: een bubbelbad; Junior Suite con Vasca Idromassaggio: een bubbelbad
 - [Boutique Hotel Re Enzo](https://boutiqo.co/nl/hotels/boutique-hotel-re-enzo-bologna). Junior Suite with Whirlpool: een bubbelbad
 
-Bologna met foto's en ligging: https://boutiqo.co/nl/steden/bologna/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Bologna, met kaart en foto's: https://boutiqo.co/nl/steden/bologna/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Madrid
 
@@ -317,7 +317,7 @@ Bologna met foto's en ligging: https://boutiqo.co/nl/steden/bologna/overnachten/
 - [Hotel Regina](https://boutiqo.co/nl/hotels/hotel-regina-madrid). Penthouse with terrace and jacuzzi: een jacuzzi
 - [Relais & Châteaux Heritage Madrid](https://boutiqo.co/nl/hotels/relais-chateaux-heritage-madrid-madrid). Sommige kamers: een bubbelbad
 
-Madrid met foto's en ligging: https://boutiqo.co/nl/steden/madrid/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Madrid, met kaart en foto's: https://boutiqo.co/nl/steden/madrid/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Palma de Mallorca
 
@@ -328,7 +328,7 @@ Madrid met foto's en ligging: https://boutiqo.co/nl/steden/madrid/overnachten/ja
 - [Nakar Hotel](https://boutiqo.co/nl/hotels/nakar-hotel-palma-de-mallorca). Double with patio & hot tub: een jacuzzi in de open lucht
 - [Palacio Ca Sa Galesa](https://boutiqo.co/nl/hotels/palacio-ca-sa-galesa-palma-de-mallorca). Sommige kamers: een bubbelbad
 
-Palma de Mallorca met foto's en ligging: https://boutiqo.co/nl/steden/palma-de-mallorca/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Palma de Mallorca, met kaart en foto's: https://boutiqo.co/nl/steden/palma-de-mallorca/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Bordeaux
 
@@ -338,7 +338,7 @@ Palma de Mallorca met foto's en ligging: https://boutiqo.co/nl/steden/palma-de-m
 - [Hôtel Vatel](https://boutiqo.co/nl/hotels/hotel-vatel-bordeaux). Luxury room: een bubbelbad
 - [OMIRA - Nuits d'exception & Spa](https://boutiqo.co/nl/hotels/omira-nuits-d-exception-spa-bordeaux). Sommige kamers: een jacuzzi
 
-Bordeaux met foto's en ligging: https://boutiqo.co/nl/steden/bordeaux/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Bordeaux, met kaart en foto's: https://boutiqo.co/nl/steden/bordeaux/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Marbella
 
@@ -348,7 +348,7 @@ Bordeaux met foto's en ligging: https://boutiqo.co/nl/steden/bordeaux/overnachte
 - [Rio Real Golf & Hotel](https://boutiqo.co/nl/hotels/rio-real-golf-hotel-marbella). Suite Albatros: een bubbelbad
 - [The Marbella Heights Boutique Hotel](https://boutiqo.co/nl/hotels/the-marbella-heights-boutique-hotel-marbella). Suite Mandara: een bubbelbad
 
-Marbella met foto's en ligging: https://boutiqo.co/nl/steden/marbella/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Marbella, met kaart en foto's: https://boutiqo.co/nl/steden/marbella/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Ibiza
 
@@ -357,7 +357,7 @@ Marbella met foto's en ligging: https://boutiqo.co/nl/steden/marbella/overnachte
 - [Mirador de Dalt Vila-Relais & Chateaux](https://boutiqo.co/nl/hotels/mirador-de-dalt-vila-relais-chateaux-ibiza). Junior Suite: een bubbelbad; Double Room: een bubbelbad
 - [Can Jaume by Ocean Drive](https://boutiqo.co/nl/hotels/can-jaume-by-ocean-drive-ibiza). Villa: een jacuzzi in de open lucht
 
-Ibiza met foto's en ligging: https://boutiqo.co/nl/steden/ibiza/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Ibiza, met kaart en foto's: https://boutiqo.co/nl/steden/ibiza/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Nice
 
@@ -366,7 +366,7 @@ Ibiza met foto's en ligging: https://boutiqo.co/nl/steden/ibiza/overnachten/jacu
 - [Hotel Suisse](https://boutiqo.co/nl/hotels/hotel-suisse-nice). Sommige kamers: een bubbelbad
 - [Hôtel Le Soleia by Inwood Hotels](https://boutiqo.co/nl/hotels/hotel-le-soleia-by-inwood-hotels-nice). Sommige kamers: een bubbelbad
 
-Nice met foto's en ligging: https://boutiqo.co/nl/steden/nice/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Nice, met kaart en foto's: https://boutiqo.co/nl/steden/nice/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Split
 
@@ -375,7 +375,7 @@ Nice met foto's en ligging: https://boutiqo.co/nl/steden/nice/overnachten/jacuzz
 - [Hotel Park Split](https://boutiqo.co/nl/hotels/hotel-park-split-split). Executive Suite: een jacuzzi in de open lucht
 - [briig boutique hotel](https://boutiqo.co/nl/hotels/briig-boutique-hotel-split). Executive Suite: een jacuzzi in de open lucht
 
-Split met foto's en ligging: https://boutiqo.co/nl/steden/split/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Split, met kaart en foto's: https://boutiqo.co/nl/steden/split/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Verona
 
@@ -384,7 +384,7 @@ Split met foto's en ligging: https://boutiqo.co/nl/steden/split/overnachten/jacu
 - [Hotel San Pietro](https://boutiqo.co/nl/hotels/hotel-san-pietro-verona). Suite: een bubbelbad
 - [Corte Ongaro Hotel](https://boutiqo.co/nl/hotels/corte-ongaro-hotel-verona). Elke kamer: een jacuzzi
 
-Verona met foto's en ligging: https://boutiqo.co/nl/steden/verona/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Verona, met kaart en foto's: https://boutiqo.co/nl/steden/verona/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Dubrovnik
 
@@ -392,7 +392,7 @@ Verona met foto's en ligging: https://boutiqo.co/nl/steden/verona/overnachten/ja
 - [Boutique & Beach Hotel Villa Wolff](https://boutiqo.co/nl/hotels/boutique-beach-hotel-villa-wolff-dubrovnik). Suites with Balcony: een bubbelbad
 - [The Pucic Palace](https://boutiqo.co/nl/hotels/the-pucic-palace-dubrovnik). Deluxe Suite: een bubbelbad
 
-Dubrovnik met foto's en ligging: https://boutiqo.co/nl/steden/dubrovnik/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Dubrovnik, met kaart en foto's: https://boutiqo.co/nl/steden/dubrovnik/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Porto
 
@@ -400,7 +400,7 @@ Dubrovnik met foto's en ligging: https://boutiqo.co/nl/steden/dubrovnik/overnach
 - [BessaHotel Baixa](https://boutiqo.co/nl/hotels/bessahotel-baixa-porto). Superior Deluxe With Jacuzzi: een jacuzzi in de open lucht
 - [Porto Palácio Hotel by The Editory](https://boutiqo.co/nl/hotels/porto-palacio-hotel-by-the-editory-porto). Suite Deluxe Superior: een bubbelbad
 
-Porto met foto's en ligging: https://boutiqo.co/nl/steden/porto/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Porto, met kaart en foto's: https://boutiqo.co/nl/steden/porto/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Tallinn
 
@@ -408,7 +408,7 @@ Porto met foto's en ligging: https://boutiqo.co/nl/steden/porto/overnachten/jacu
 - [Kreutzwald Hotel Tallinn](https://boutiqo.co/nl/hotels/kreutzwald-hotel-tallinn-tallinn?checkin=2027-02-12&checkout=2027-02-14). ZEN Room: een bubbelbad (nog vrij van 12 tot en met 14 februari 2027 toen we op 25 december keken)
 - [The von Stackelberg Hotel Tallinn](https://boutiqo.co/nl/hotels/the-von-stackelberg-hotel-tallinn-tallinn?checkin=2027-02-12&checkout=2027-02-14). ZEN Deluxe Room: een jacuzzi (nog vrij van 12 tot en met 14 februari 2027 toen we op 25 december keken)
 
-Tallinn met foto's en ligging: https://boutiqo.co/nl/steden/tallinn/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Tallinn, met kaart en foto's: https://boutiqo.co/nl/steden/tallinn/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Wenen
 
@@ -416,100 +416,100 @@ Tallinn met foto's en ligging: https://boutiqo.co/nl/steden/tallinn/overnachten/
 - [Hotel Corvinus Vienna](https://boutiqo.co/nl/hotels/hotel-corvinus-vienna-vienna). Executive Room: een bubbelbad
 - [Hotel Kaiserhof Wien](https://boutiqo.co/nl/hotels/hotel-kaiserhof-wien-vienna). Kaiserhof Suites: een bubbelbad
 
-Wenen met foto's en ligging: https://boutiqo.co/nl/steden/wenen/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Wenen, met kaart en foto's: https://boutiqo.co/nl/steden/wenen/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Krakau
 
 - [Art Suites Luxury Hotel](https://boutiqo.co/nl/hotels/art-suites-luxury-hotel-krakow). Penthouse Art Suite: een bubbelbad; Royal Art Suite: een bubbelbad; Grand Suite Deluxe: een bubbelbad
 - [Hotel Apis](https://boutiqo.co/nl/hotels/hotel-apis-krakow). Sommige kamers: een jacuzzi
 
-Krakau met foto's en ligging: https://boutiqo.co/nl/steden/krakau/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Krakau, met kaart en foto's: https://boutiqo.co/nl/steden/krakau/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Málaga
 
 - [Anahita Boutique Hotel](https://boutiqo.co/nl/hotels/anahita-boutique-hotel-malaga). Pompeya Suite: een jacuzzi
 - [Hotel MS Maestranza Málaga Centro](https://boutiqo.co/nl/hotels/hotel-ms-maestranza-malaga-centro-malaga). Superior Rooms: een bubbelbad
 
-Málaga met foto's en ligging: https://boutiqo.co/nl/steden/malaga/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Málaga, met kaart en foto's: https://boutiqo.co/nl/steden/malaga/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Stockholm
 
 - [Berns Hotel – Boutique Hotel in the heart of Stockholm](https://boutiqo.co/nl/hotels/berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm?checkin=2027-02-12&checkout=2027-02-14). Balcony Suites: een jacuzzi in de open lucht (nog vrij van 12 tot en met 14 februari 2027 toen we op 25 december keken)
 - [Villa Källhagen](https://boutiqo.co/nl/hotels/villa-kallhagen-stockholm). Sommige kamers: een bubbelbad
 
-Stockholm met foto's en ligging: https://boutiqo.co/nl/steden/stockholm/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Stockholm, met kaart en foto's: https://boutiqo.co/nl/steden/stockholm/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Bath
 
 - [The Bird, Bath](https://boutiqo.co/nl/hotels/the-bird-bath-bath). Deluxe King: een bubbelbad
 
-Bath met foto's en ligging: https://boutiqo.co/nl/steden/bath/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Bath, met kaart en foto's: https://boutiqo.co/nl/steden/bath/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Bilbao
 
 - [Hotel Carlton](https://boutiqo.co/nl/hotels/hotel-carlton-bilbao). Imperial Suite: een bubbelbad
 
-Bilbao met foto's en ligging: https://boutiqo.co/nl/steden/bilbao/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Bilbao, met kaart en foto's: https://boutiqo.co/nl/steden/bilbao/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Dublin
 
 - [The Chancery Hotel](https://boutiqo.co/nl/hotels/the-chancery-hotel-dublin). Sommige kamers: een jacuzzi
 
-Dublin met foto's en ligging: https://boutiqo.co/nl/steden/dublin/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Dublin, met kaart en foto's: https://boutiqo.co/nl/steden/dublin/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Edinburgh
 
 - [Nira Caledonia](https://boutiqo.co/nl/hotels/nira-caledonia-edinburgh). Jacuzzi Suite: een jacuzzi
 
-Edinburgh met foto's en ligging: https://boutiqo.co/nl/steden/edinburgh/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Edinburgh, met kaart en foto's: https://boutiqo.co/nl/steden/edinburgh/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Genève
 
 - [Beau Rivage Geneva](https://boutiqo.co/nl/hotels/beau-rivage-geneva-geneva). Presidential Suite: een bubbelbad; Empress Sissi Suite: een bubbelbad
 
-Genève met foto's en ligging: https://boutiqo.co/nl/steden/geneve/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Genève, met kaart en foto's: https://boutiqo.co/nl/steden/geneve/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Comomeer
 
 - [Grand Hotel Villa Serbelloni](https://boutiqo.co/nl/hotels/grand-hotel-villa-serbelloni-lake-como). La Suite Imperiale: een bubbelbad
 
-Comomeer met foto's en ligging: https://boutiqo.co/nl/steden/comomeer/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Comomeer, met kaart en foto's: https://boutiqo.co/nl/steden/comomeer/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Lyon
 
 - [MiHotel](https://boutiqo.co/nl/hotels/mihotel-lyon). Suite Velours: een jacuzzi
 
-Lyon met foto's en ligging: https://boutiqo.co/nl/steden/lyon/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Lyon, met kaart en foto's: https://boutiqo.co/nl/steden/lyon/overnachten/jacuzzi-op-de-kamer#prices
 
 ### München
 
 - [CORTIINA Hotel](https://boutiqo.co/nl/hotels/cortiina-hotel-munich). Suite: een bubbelbad
 
-München met foto's en ligging: https://boutiqo.co/nl/steden/munchen/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in München, met kaart en foto's: https://boutiqo.co/nl/steden/munchen/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Reykjavik
 
 - [Reykjavik Domes](https://boutiqo.co/nl/hotels/reykjavik-domes-reykjavik). Standard Dome: een jacuzzi in de open lucht; Deluxe Dome: een jacuzzi in de open lucht; King Suite: een jacuzzi in de open lucht
 
-Reykjavik met foto's en ligging: https://boutiqo.co/nl/steden/reykjavik/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Reykjavik, met kaart en foto's: https://boutiqo.co/nl/steden/reykjavik/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Salzburg
 
 - [Hotel Rosenvilla](https://boutiqo.co/nl/hotels/hotel-rosenvilla-salzburg). Exclusive Suite: een jacuzzi
 
-Salzburg met foto's en ligging: https://boutiqo.co/nl/steden/salzburg/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Salzburg, met kaart en foto's: https://boutiqo.co/nl/steden/salzburg/overnachten/jacuzzi-op-de-kamer#prices
 
 ### San Sebastián
 
 - [Hotel de Londres y de Inglaterra](https://boutiqo.co/nl/hotels/hotel-de-londres-y-de-inglaterra-san-sebastian). Penthouse with Terrace and Jacuzzi: een jacuzzi
 
-San Sebastián met foto's en ligging: https://boutiqo.co/nl/steden/san-sebastian/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in San Sebastián, met kaart en foto's: https://boutiqo.co/nl/steden/san-sebastian/overnachten/jacuzzi-op-de-kamer#prices
 
 ### Zürich
 
 - [Hotel St.Gotthard](https://boutiqo.co/nl/hotels/hotel-st-gotthard-zurich?checkin=2027-02-12&checkout=2027-02-14). Junior Suites: een bubbelbad; Senior Suites: een bubbelbad; St. Gotthard Hotel Suite: een bubbelbad (nog vrij van 12 tot en met 14 februari 2027 toen we op 25 december keken)
 
-Zürich met foto's en ligging: https://boutiqo.co/nl/steden/zurich/overnachten/jacuzzi-op-de-kamer
+Kamers en prijzen van vandaag in Zürich, met kaart en foto's: https://boutiqo.co/nl/steden/zurich/overnachten/jacuzzi-op-de-kamer#prices
 
 ## Zo is de lijst gemaakt
 
