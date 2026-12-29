@@ -39,7 +39,7 @@ Chambres et prix du jour sur la carte, et les hôtels avec sauna ou piscine priv
 - [Hôtel Elysia by Inwood Hotels](https://boutiqo.co/fr/hotels/hotel-elysia-by-inwood-hotels-paris). Certaines chambres : une baignoire balnéo
 - [Terrass" Hotel](https://boutiqo.co/fr/hotels/terrass-hotel-paris). Certaines chambres : un jacuzzi
 
-Paris, avec photos et quartier : https://boutiqo.co/fr/villes/paris/ou-dormir/jacuzzi-privatif
+Paris, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/paris/ou-dormir/jacuzzi-privatif#prices
 
 ### Bordeaux
 
@@ -49,7 +49,7 @@ Paris, avec photos et quartier : https://boutiqo.co/fr/villes/paris/ou-dormir/ja
 - [Hôtel Vatel](https://boutiqo.co/fr/hotels/hotel-vatel-bordeaux). Luxury room : une baignoire balnéo
 - [OMIRA - Nuits d'exception & Spa](https://boutiqo.co/fr/hotels/omira-nuits-d-exception-spa-bordeaux). Certaines chambres : un jacuzzi
 
-Bordeaux, avec photos et quartier : https://boutiqo.co/fr/villes/bordeaux/ou-dormir/jacuzzi-privatif
+Bordeaux, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/bordeaux/ou-dormir/jacuzzi-privatif#prices
 
 ### Nice
 
@@ -58,13 +58,13 @@ Bordeaux, avec photos et quartier : https://boutiqo.co/fr/villes/bordeaux/ou-dor
 - [Hotel Suisse](https://boutiqo.co/fr/hotels/hotel-suisse-nice). Certaines chambres : une baignoire balnéo
 - [Hôtel Le Soleia by Inwood Hotels](https://boutiqo.co/fr/hotels/hotel-le-soleia-by-inwood-hotels-nice). Certaines chambres : une baignoire balnéo
 
-Nice, avec photos et quartier : https://boutiqo.co/fr/villes/nice/ou-dormir/jacuzzi-privatif
+Nice, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/nice/ou-dormir/jacuzzi-privatif#prices
 
 ### Lyon
 
 - [MiHotel](https://boutiqo.co/fr/hotels/mihotel-lyon). Suite Velours : un jacuzzi
 
-Lyon, avec photos et quartier : https://boutiqo.co/fr/villes/lyon/ou-dormir/jacuzzi-privatif
+Lyon, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/lyon/ou-dormir/jacuzzi-privatif#prices
 
 ### Rome
 
@@ -84,7 +84,7 @@ Lyon, avec photos et quartier : https://boutiqo.co/fr/villes/lyon/ou-dormir/jacu
 - [Marcella Royal Hotel - Rooftop Garden](https://boutiqo.co/fr/hotels/marcella-royal-hotel-rooftop-garden-rome). Suite with a jacuzzi bathtub : une baignoire balnéo
 - [Rome Life Hotel](https://boutiqo.co/fr/hotels/rome-life-hotel-rome). Grand Suite with Jacuzzi : une baignoire balnéo
 
-Rome, avec photos et quartier : https://boutiqo.co/fr/villes/rome/ou-dormir/jacuzzi-privatif
+Rome, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/rome/ou-dormir/jacuzzi-privatif#prices
 
 ### Venise
 
@@ -99,7 +99,7 @@ Rome, avec photos et quartier : https://boutiqo.co/fr/villes/rome/ou-dormir/jacu
 - [Canaletto Luxury Suites - San Marco Luxury](https://boutiqo.co/fr/hotels/canaletto-luxury-suites-san-marco-luxury-venice). Certaines chambres : un jacuzzi
 - [Hotel Santa Marina](https://boutiqo.co/fr/hotels/hotel-santa-marina-venice). Certaines chambres : une baignoire balnéo
 
-Venise, avec photos et quartier : https://boutiqo.co/fr/villes/venise/ou-dormir/jacuzzi-privatif
+Venise, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/venise/ou-dormir/jacuzzi-privatif#prices
 
 ### Barcelone
 
@@ -110,7 +110,7 @@ Venise, avec photos et quartier : https://boutiqo.co/fr/villes/venise/ou-dormir/
 - [Hotel Àmbit Barcelona](https://boutiqo.co/fr/hotels/hotel-ambit-barcelona-barcelona). Deluxe Double Room with Spa Bath : une baignoire balnéo
 - [Hotel Arconte, Adults Only](https://boutiqo.co/fr/hotels/hotel-arconte-adults-only-barcelona). Certaines chambres : une baignoire balnéo
 
-Barcelone, avec photos et quartier : https://boutiqo.co/fr/villes/barcelone/ou-dormir/jacuzzi-privatif
+Barcelone, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/barcelone/ou-dormir/jacuzzi-privatif#prices
 
 ### Florence
 
@@ -128,7 +128,7 @@ Barcelone, avec photos et quartier : https://boutiqo.co/fr/villes/barcelone/ou-d
 - [The Frame Hotel](https://boutiqo.co/fr/hotels/the-frame-hotel-florence). Suite Terrace : un jacuzzi en plein air
 - [The Place Firenze](https://boutiqo.co/fr/hotels/the-place-firenze-florence). Certaines chambres : une baignoire balnéo
 
-Florence, avec photos et quartier : https://boutiqo.co/fr/villes/florence/ou-dormir/jacuzzi-privatif
+Florence, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/florence/ou-dormir/jacuzzi-privatif#prices
 
 ### Amsterdam
 
@@ -139,14 +139,14 @@ Florence, avec photos et quartier : https://boutiqo.co/fr/villes/florence/ou-dor
 - [Hotel De Hallen](https://boutiqo.co/fr/hotels/hotel-de-hallen-amsterdam). Certaines chambres : un jacuzzi
 - [Hotel Estheréa](https://boutiqo.co/fr/hotels/hotel-estherea-amsterdam). Certaines chambres : un jacuzzi
 
-Amsterdam, avec photos et quartier : https://boutiqo.co/fr/villes/amsterdam/ou-dormir/jacuzzi-privatif
+Amsterdam, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/amsterdam/ou-dormir/jacuzzi-privatif#prices
 
 ### Bruges
 
 - [Hotel Van Cleef](https://boutiqo.co/fr/hotels/hotel-van-cleef-bruges). Luxury Double Room : un jacuzzi
 - [Hotel Jan Brito](https://boutiqo.co/fr/hotels/hotel-jan-brito-bruges). Certaines chambres : une baignoire balnéo
 
-Bruges, avec photos et quartier : https://boutiqo.co/fr/villes/bruges/ou-dormir/jacuzzi-privatif
+Bruges, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/bruges/ou-dormir/jacuzzi-privatif#prices
 
 ### Bruxelles
 
@@ -154,14 +154,14 @@ Bruges, avec photos et quartier : https://boutiqo.co/fr/villes/bruges/ou-dormir/
 - [Hotel Le Dixseptième](https://boutiqo.co/fr/hotels/hotel-le-dixseptieme-brussels). Garden Superior Suite : un jacuzzi
 - [Hotel Le Plaza Brussels](https://boutiqo.co/fr/hotels/hotel-le-plaza-brussels-brussels). Presidential Suite : un jacuzzi
 
-Bruxelles, avec photos et quartier : https://boutiqo.co/fr/villes/bruxelles/ou-dormir/jacuzzi-privatif
+Bruxelles, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/bruxelles/ou-dormir/jacuzzi-privatif#prices
 
 ### Lisbonne
 
 - [Altis Belem Hotel & Spa, a Member of Design Hotels](https://boutiqo.co/fr/hotels/altis-belem-hotel-spa-a-member-of-design-hotels-lisbon). Quarto Club Premier : un jacuzzi en plein air; Suite Diplomática Premier : un jacuzzi en plein air
 - [Hotel Avenida Palace](https://boutiqo.co/fr/hotels/hotel-avenida-palace-lisbon). Certaines chambres : une baignoire balnéo
 
-Lisbonne, avec photos et quartier : https://boutiqo.co/fr/villes/lisbonne/ou-dormir/jacuzzi-privatif
+Lisbonne, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/lisbonne/ou-dormir/jacuzzi-privatif#prices
 
 ### Madrid
 
@@ -172,13 +172,13 @@ Lisbonne, avec photos et quartier : https://boutiqo.co/fr/villes/lisbonne/ou-dor
 - [Hotel Regina](https://boutiqo.co/fr/hotels/hotel-regina-madrid). Penthouse with terrace and jacuzzi : un jacuzzi
 - [Relais & Châteaux Heritage Madrid](https://boutiqo.co/fr/hotels/relais-chateaux-heritage-madrid-madrid). Certaines chambres : une baignoire balnéo
 
-Madrid, avec photos et quartier : https://boutiqo.co/fr/villes/madrid/ou-dormir/jacuzzi-privatif
+Madrid, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/madrid/ou-dormir/jacuzzi-privatif#prices
 
 ### Genève
 
 - [Beau Rivage Geneva](https://boutiqo.co/fr/hotels/beau-rivage-geneva-geneva). Presidential Suite : une baignoire balnéo; Empress Sissi Suite : une baignoire balnéo
 
-Genève, avec photos et quartier : https://boutiqo.co/fr/villes/geneve/ou-dormir/jacuzzi-privatif
+Genève, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/geneve/ou-dormir/jacuzzi-privatif#prices
 
 ### Santorin
 
@@ -205,7 +205,7 @@ Genève, avec photos et quartier : https://boutiqo.co/fr/villes/geneve/ou-dormir
 - [Andronis Luxury Suites](https://boutiqo.co/fr/hotels/andronis-luxury-suites-santorini). Toutes les chambres : un jacuzzi
 - [Modernity Suites](https://boutiqo.co/fr/hotels/modernity-suites-santorini). Certaines chambres : un jacuzzi
 
-Santorin, avec photos et quartier : https://boutiqo.co/fr/villes/santorin/ou-dormir/jacuzzi-privatif
+Santorin, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/santorin/ou-dormir/jacuzzi-privatif#prices
 
 ### Sorrente
 
@@ -224,7 +224,7 @@ Santorin, avec photos et quartier : https://boutiqo.co/fr/villes/santorin/ou-dor
 - [Boutique Hotel Regina](https://boutiqo.co/fr/hotels/boutique-hotel-regina-sorrento). Certaines chambres : un jacuzzi
 - [Hotel La Vue d'Or](https://boutiqo.co/fr/hotels/hotel-la-vue-d-or-sorrento). Certaines chambres : une baignoire balnéo
 
-Sorrente, avec photos et quartier : https://boutiqo.co/fr/villes/sorrente/ou-dormir/jacuzzi-privatif
+Sorrente, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/sorrente/ou-dormir/jacuzzi-privatif#prices
 
 ### Athènes
 
@@ -241,7 +241,7 @@ Sorrente, avec photos et quartier : https://boutiqo.co/fr/villes/sorrente/ou-dor
 - [Pure Hotel by Athens Prime Hotels](https://boutiqo.co/fr/hotels/pure-hotel-by-athens-prime-hotels-athens). Deluxe Room with Outdoor Hot tub : un jacuzzi en plein air
 - [Gatsby Athens](https://boutiqo.co/fr/hotels/gatsby-athens-athens). Certaines chambres : un jacuzzi en plein air
 
-Athènes, avec photos et quartier : https://boutiqo.co/fr/villes/athenes/ou-dormir/jacuzzi-privatif
+Athènes, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/athenes/ou-dormir/jacuzzi-privatif#prices
 
 ### Naples
 
@@ -256,7 +256,7 @@ Athènes, avec photos et quartier : https://boutiqo.co/fr/villes/athenes/ou-dorm
 - [Napoli Svelata](https://boutiqo.co/fr/hotels/napoli-svelata-naples). Certaines chambres : une baignoire balnéo
 - [Relais Della Porta](https://boutiqo.co/fr/hotels/relais-della-porta-naples). Certaines chambres : un jacuzzi
 
-Naples, avec photos et quartier : https://boutiqo.co/fr/villes/naples/ou-dormir/jacuzzi-privatif
+Naples, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/naples/ou-dormir/jacuzzi-privatif#prices
 
 ### Séville
 
@@ -270,7 +270,7 @@ Naples, avec photos et quartier : https://boutiqo.co/fr/villes/naples/ou-dormir/
 - [Las Casas de El Arenal](https://boutiqo.co/fr/hotels/las-casas-de-el-arenal-seville). Certaines chambres : une baignoire balnéo
 - [Legado Magdalena Hotel](https://boutiqo.co/fr/hotels/legado-magdalena-hotel-seville). Certaines chambres : une baignoire balnéo
 
-Séville, avec photos et quartier : https://boutiqo.co/fr/villes/seville/ou-dormir/jacuzzi-privatif
+Séville, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/seville/ou-dormir/jacuzzi-privatif#prices
 
 ### Palerme
 
@@ -283,7 +283,7 @@ Séville, avec photos et quartier : https://boutiqo.co/fr/villes/seville/ou-dorm
 - [Palazzo Brunaccini Boutique Hotel](https://boutiqo.co/fr/hotels/palazzo-brunaccini-boutique-hotel-palermo). Deluxe : une baignoire balnéo
 - [Villa del Gattopardo](https://boutiqo.co/fr/hotels/villa-del-gattopardo-palermo). Suite Salina : une baignoire balnéo
 
-Palerme, avec photos et quartier : https://boutiqo.co/fr/villes/palerme/ou-dormir/jacuzzi-privatif
+Palerme, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/palerme/ou-dormir/jacuzzi-privatif#prices
 
 ### Milan
 
@@ -295,7 +295,7 @@ Palerme, avec photos et quartier : https://boutiqo.co/fr/villes/palerme/ou-dormi
 - [The Corner Duomo Hotel](https://boutiqo.co/fr/hotels/the-corner-duomo-hotel-milan). The Suite with private SPA : un jacuzzi
 - [The Street Milano Duomo | a Design Boutique Hotel](https://boutiqo.co/fr/hotels/the-street-milano-duomo-a-design-boutique-hotel-milan). King Suite with Jacuzzi Bath : une baignoire balnéo
 
-Milan, avec photos et quartier : https://boutiqo.co/fr/villes/milan/ou-dormir/jacuzzi-privatif
+Milan, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/milan/ou-dormir/jacuzzi-privatif#prices
 
 ### Bologne
 
@@ -306,7 +306,7 @@ Milan, avec photos et quartier : https://boutiqo.co/fr/villes/milan/ou-dormir/ja
 - [Albergo Rossini 1936](https://boutiqo.co/fr/hotels/albergo-rossini-1936-bologna). Suite Executive : une baignoire balnéo; Junior Suite con Vasca Idromassaggio : une baignoire balnéo
 - [Boutique Hotel Re Enzo](https://boutiqo.co/fr/hotels/boutique-hotel-re-enzo-bologna). Junior Suite with Whirlpool : une baignoire balnéo
 
-Bologne, avec photos et quartier : https://boutiqo.co/fr/villes/bologne/ou-dormir/jacuzzi-privatif
+Bologne, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/bologne/ou-dormir/jacuzzi-privatif#prices
 
 ### Palma de Majorque
 
@@ -317,7 +317,7 @@ Bologne, avec photos et quartier : https://boutiqo.co/fr/villes/bologne/ou-dormi
 - [Nakar Hotel](https://boutiqo.co/fr/hotels/nakar-hotel-palma-de-mallorca). Double with patio & hot tub : un jacuzzi en plein air
 - [Palacio Ca Sa Galesa](https://boutiqo.co/fr/hotels/palacio-ca-sa-galesa-palma-de-mallorca). Certaines chambres : une baignoire balnéo
 
-Palma de Majorque, avec photos et quartier : https://boutiqo.co/fr/villes/palma-de-majorque/ou-dormir/jacuzzi-privatif
+Palma de Majorque, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/palma-de-majorque/ou-dormir/jacuzzi-privatif#prices
 
 ### Marbella
 
@@ -327,7 +327,7 @@ Palma de Majorque, avec photos et quartier : https://boutiqo.co/fr/villes/palma-
 - [Rio Real Golf & Hotel](https://boutiqo.co/fr/hotels/rio-real-golf-hotel-marbella). Suite Albatros : une baignoire balnéo
 - [The Marbella Heights Boutique Hotel](https://boutiqo.co/fr/hotels/the-marbella-heights-boutique-hotel-marbella). Suite Mandara : une baignoire balnéo
 
-Marbella, avec photos et quartier : https://boutiqo.co/fr/villes/marbella/ou-dormir/jacuzzi-privatif
+Marbella, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/marbella/ou-dormir/jacuzzi-privatif#prices
 
 ### Ibiza
 
@@ -336,7 +336,7 @@ Marbella, avec photos et quartier : https://boutiqo.co/fr/villes/marbella/ou-dor
 - [Mirador de Dalt Vila-Relais & Chateaux](https://boutiqo.co/fr/hotels/mirador-de-dalt-vila-relais-chateaux-ibiza). Junior Suite : une baignoire balnéo; Double Room : une baignoire balnéo
 - [Can Jaume by Ocean Drive](https://boutiqo.co/fr/hotels/can-jaume-by-ocean-drive-ibiza). Villa : un jacuzzi en plein air
 
-Ibiza, avec photos et quartier : https://boutiqo.co/fr/villes/ibiza/ou-dormir/jacuzzi-privatif
+Ibiza, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/ibiza/ou-dormir/jacuzzi-privatif#prices
 
 ### Split
 
@@ -345,7 +345,7 @@ Ibiza, avec photos et quartier : https://boutiqo.co/fr/villes/ibiza/ou-dormir/ja
 - [Hotel Park Split](https://boutiqo.co/fr/hotels/hotel-park-split-split). Executive Suite : un jacuzzi en plein air
 - [briig boutique hotel](https://boutiqo.co/fr/hotels/briig-boutique-hotel-split). Executive Suite : un jacuzzi en plein air
 
-Split, avec photos et quartier : https://boutiqo.co/fr/villes/split/ou-dormir/jacuzzi-privatif
+Split, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/split/ou-dormir/jacuzzi-privatif#prices
 
 ### Vérone
 
@@ -354,7 +354,7 @@ Split, avec photos et quartier : https://boutiqo.co/fr/villes/split/ou-dormir/ja
 - [Hotel San Pietro](https://boutiqo.co/fr/hotels/hotel-san-pietro-verona). Suite : une baignoire balnéo
 - [Corte Ongaro Hotel](https://boutiqo.co/fr/hotels/corte-ongaro-hotel-verona). Toutes les chambres : un jacuzzi
 
-Vérone, avec photos et quartier : https://boutiqo.co/fr/villes/verone/ou-dormir/jacuzzi-privatif
+Vérone, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/verone/ou-dormir/jacuzzi-privatif#prices
 
 ### Budapest
 
@@ -362,7 +362,7 @@ Vérone, avec photos et quartier : https://boutiqo.co/fr/villes/verone/ou-dormir
 - [Up Hotel Budapest](https://boutiqo.co/fr/hotels/up-hotel-budapest-budapest). Corner Suite terasszal és jacuzzi-val : un jacuzzi
 - [Cotton House Budapest](https://boutiqo.co/fr/hotels/cotton-house-budapest-budapest). Certaines chambres : une baignoire balnéo
 
-Budapest, avec photos et quartier : https://boutiqo.co/fr/villes/budapest/ou-dormir/jacuzzi-privatif
+Budapest, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/budapest/ou-dormir/jacuzzi-privatif#prices
 
 ### Dubrovnik
 
@@ -370,7 +370,7 @@ Budapest, avec photos et quartier : https://boutiqo.co/fr/villes/budapest/ou-dor
 - [Boutique & Beach Hotel Villa Wolff](https://boutiqo.co/fr/hotels/boutique-beach-hotel-villa-wolff-dubrovnik). Suites with Balcony : une baignoire balnéo
 - [The Pucic Palace](https://boutiqo.co/fr/hotels/the-pucic-palace-dubrovnik). Deluxe Suite : une baignoire balnéo
 
-Dubrovnik, avec photos et quartier : https://boutiqo.co/fr/villes/dubrovnik/ou-dormir/jacuzzi-privatif
+Dubrovnik, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/dubrovnik/ou-dormir/jacuzzi-privatif#prices
 
 ### Porto
 
@@ -378,7 +378,7 @@ Dubrovnik, avec photos et quartier : https://boutiqo.co/fr/villes/dubrovnik/ou-d
 - [BessaHotel Baixa](https://boutiqo.co/fr/hotels/bessahotel-baixa-porto). Superior Deluxe With Jacuzzi : un jacuzzi en plein air
 - [Porto Palácio Hotel by The Editory](https://boutiqo.co/fr/hotels/porto-palacio-hotel-by-the-editory-porto). Suite Deluxe Superior : une baignoire balnéo
 
-Porto, avec photos et quartier : https://boutiqo.co/fr/villes/porto/ou-dormir/jacuzzi-privatif
+Porto, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/porto/ou-dormir/jacuzzi-privatif#prices
 
 ### Tallinn
 
@@ -386,7 +386,7 @@ Porto, avec photos et quartier : https://boutiqo.co/fr/villes/porto/ou-dormir/ja
 - [Kreutzwald Hotel Tallinn](https://boutiqo.co/fr/hotels/kreutzwald-hotel-tallinn-tallinn?checkin=2027-02-12&checkout=2027-02-14). ZEN Room : une baignoire balnéo (encore libre du 12 au 14 février 2027 quand nous avons regardé, le 25 décembre)
 - [The von Stackelberg Hotel Tallinn](https://boutiqo.co/fr/hotels/the-von-stackelberg-hotel-tallinn-tallinn?checkin=2027-02-12&checkout=2027-02-14). ZEN Deluxe Room : un jacuzzi (encore libre du 12 au 14 février 2027 quand nous avons regardé, le 25 décembre)
 
-Tallinn, avec photos et quartier : https://boutiqo.co/fr/villes/tallinn/ou-dormir/jacuzzi-privatif
+Tallinn, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/tallinn/ou-dormir/jacuzzi-privatif#prices
 
 ### Vienne
 
@@ -394,122 +394,122 @@ Tallinn, avec photos et quartier : https://boutiqo.co/fr/villes/tallinn/ou-dormi
 - [Hotel Corvinus Vienna](https://boutiqo.co/fr/hotels/hotel-corvinus-vienna-vienna). Executive Room : une baignoire balnéo
 - [Hotel Kaiserhof Wien](https://boutiqo.co/fr/hotels/hotel-kaiserhof-wien-vienna). Kaiserhof Suites : une baignoire balnéo
 
-Vienne, avec photos et quartier : https://boutiqo.co/fr/villes/vienne/ou-dormir/jacuzzi-privatif
+Vienne, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/vienne/ou-dormir/jacuzzi-privatif#prices
 
 ### Berlin
 
 - [Myer's Hotel Berlin](https://boutiqo.co/fr/hotels/myer-s-hotel-berlin-berlin). Premium Plus Whirlpool : un jacuzzi
 - [The Mandala Berlin, a Member of Design Hotels](https://boutiqo.co/fr/hotels/the-mandala-berlin-a-member-of-design-hotels-berlin). Top of the Town : une baignoire balnéo
 
-Berlin, avec photos et quartier : https://boutiqo.co/fr/villes/berlin/ou-dormir/jacuzzi-privatif
+Berlin, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/berlin/ou-dormir/jacuzzi-privatif#prices
 
 ### Cologne
 
 - [Savoy Hotel](https://boutiqo.co/fr/hotels/savoy-hotel-cologne). Suite with Whirlpool : un jacuzzi; Junior suites : une baignoire balnéo; THE Suite : une baignoire balnéo
 - [Villahotel Rheinblick](https://boutiqo.co/fr/hotels/villahotel-rheinblick-cologne). Deluxe rooms : un jacuzzi
 
-Cologne, avec photos et quartier : https://boutiqo.co/fr/villes/cologne/ou-dormir/jacuzzi-privatif
+Cologne, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/cologne/ou-dormir/jacuzzi-privatif#prices
 
 ### Cracovie
 
 - [Art Suites Luxury Hotel](https://boutiqo.co/fr/hotels/art-suites-luxury-hotel-krakow). Penthouse Art Suite : une baignoire balnéo; Royal Art Suite : une baignoire balnéo; Grand Suite Deluxe : une baignoire balnéo
 - [Hotel Apis](https://boutiqo.co/fr/hotels/hotel-apis-krakow). Certaines chambres : un jacuzzi
 
-Cracovie, avec photos et quartier : https://boutiqo.co/fr/villes/cracovie/ou-dormir/jacuzzi-privatif
+Cracovie, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/cracovie/ou-dormir/jacuzzi-privatif#prices
 
 ### Málaga
 
 - [Anahita Boutique Hotel](https://boutiqo.co/fr/hotels/anahita-boutique-hotel-malaga). Pompeya Suite : un jacuzzi
 - [Hotel MS Maestranza Málaga Centro](https://boutiqo.co/fr/hotels/hotel-ms-maestranza-malaga-centro-malaga). Superior Rooms : une baignoire balnéo
 
-Málaga, avec photos et quartier : https://boutiqo.co/fr/villes/malaga/ou-dormir/jacuzzi-privatif
+Málaga, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/malaga/ou-dormir/jacuzzi-privatif#prices
 
 ### Prague
 
 - [Iron Gate Hotel & Suites Prague by BHG](https://boutiqo.co/fr/hotels/iron-gate-hotel-suites-prague-by-bhg-prague). Goliath Suite : une baignoire balnéo; Tower Suite : un jacuzzi
 - [Hotel Metamorphis](https://boutiqo.co/fr/hotels/hotel-metamorphis-prague). Certaines chambres : un jacuzzi
 
-Prague, avec photos et quartier : https://boutiqo.co/fr/villes/prague/ou-dormir/jacuzzi-privatif
+Prague, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/prague/ou-dormir/jacuzzi-privatif#prices
 
 ### Stockholm
 
 - [Berns Hotel – Boutique Hotel in the heart of Stockholm](https://boutiqo.co/fr/hotels/berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm?checkin=2027-02-12&checkout=2027-02-14). Balcony Suites : un jacuzzi en plein air (encore libre du 12 au 14 février 2027 quand nous avons regardé, le 25 décembre)
 - [Villa Källhagen](https://boutiqo.co/fr/hotels/villa-kallhagen-stockholm). Certaines chambres : une baignoire balnéo
 
-Stockholm, avec photos et quartier : https://boutiqo.co/fr/villes/stockholm/ou-dormir/jacuzzi-privatif
+Stockholm, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/stockholm/ou-dormir/jacuzzi-privatif#prices
 
 ### Valence
 
 - [Saman Hotel Boutique](https://boutiqo.co/fr/hotels/saman-hotel-boutique-valencia). Deluxe Suite with Whirlpool Bathtub : une baignoire balnéo
 - [Hotel Neptuno Playa & Spa](https://boutiqo.co/fr/hotels/hotel-neptuno-playa-spa-valencia). Certaines chambres : une baignoire balnéo
 
-Valence, avec photos et quartier : https://boutiqo.co/fr/villes/valence/ou-dormir/jacuzzi-privatif
+Valence, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/valence/ou-dormir/jacuzzi-privatif#prices
 
 ### Bath
 
 - [The Bird, Bath](https://boutiqo.co/fr/hotels/the-bird-bath-bath). Deluxe King : une baignoire balnéo
 
-Bath, avec photos et quartier : https://boutiqo.co/fr/villes/bath/ou-dormir/jacuzzi-privatif
+Bath, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/bath/ou-dormir/jacuzzi-privatif#prices
 
 ### Bilbao
 
 - [Hotel Carlton](https://boutiqo.co/fr/hotels/hotel-carlton-bilbao). Imperial Suite : une baignoire balnéo
 
-Bilbao, avec photos et quartier : https://boutiqo.co/fr/villes/bilbao/ou-dormir/jacuzzi-privatif
+Bilbao, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/bilbao/ou-dormir/jacuzzi-privatif#prices
 
 ### Dublin
 
 - [The Chancery Hotel](https://boutiqo.co/fr/hotels/the-chancery-hotel-dublin). Certaines chambres : un jacuzzi
 
-Dublin, avec photos et quartier : https://boutiqo.co/fr/villes/dublin/ou-dormir/jacuzzi-privatif
+Dublin, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/dublin/ou-dormir/jacuzzi-privatif#prices
 
 ### Édimbourg
 
 - [Nira Caledonia](https://boutiqo.co/fr/hotels/nira-caledonia-edinburgh). Jacuzzi Suite : un jacuzzi
 
-Édimbourg, avec photos et quartier : https://boutiqo.co/fr/villes/edimbourg/ou-dormir/jacuzzi-privatif
+Édimbourg, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/edimbourg/ou-dormir/jacuzzi-privatif#prices
 
 ### Lac de Côme
 
 - [Grand Hotel Villa Serbelloni](https://boutiqo.co/fr/hotels/grand-hotel-villa-serbelloni-lake-como). La Suite Imperiale : une baignoire balnéo
 
-Lac de Côme, avec photos et quartier : https://boutiqo.co/fr/villes/lac-de-come/ou-dormir/jacuzzi-privatif
+Lac de Côme, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/lac-de-come/ou-dormir/jacuzzi-privatif#prices
 
 ### Londres
 
 - [The Exhibitionist Hotel](https://boutiqo.co/fr/hotels/the-exhibitionist-hotel-london). Squint Splash Suite Room : un jacuzzi
 
-Londres, avec photos et quartier : https://boutiqo.co/fr/villes/londres/ou-dormir/jacuzzi-privatif
+Londres, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/londres/ou-dormir/jacuzzi-privatif#prices
 
 ### Munich
 
 - [CORTIINA Hotel](https://boutiqo.co/fr/hotels/cortiina-hotel-munich). Suite : une baignoire balnéo
 
-Munich, avec photos et quartier : https://boutiqo.co/fr/villes/munich/ou-dormir/jacuzzi-privatif
+Munich, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/munich/ou-dormir/jacuzzi-privatif#prices
 
 ### Reykjavik
 
 - [Reykjavik Domes](https://boutiqo.co/fr/hotels/reykjavik-domes-reykjavik). Standard Dome : un jacuzzi en plein air; Deluxe Dome : un jacuzzi en plein air; King Suite : un jacuzzi en plein air
 
-Reykjavik, avec photos et quartier : https://boutiqo.co/fr/villes/reykjavik/ou-dormir/jacuzzi-privatif
+Reykjavik, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/reykjavik/ou-dormir/jacuzzi-privatif#prices
 
 ### Salzbourg
 
 - [Hotel Rosenvilla](https://boutiqo.co/fr/hotels/hotel-rosenvilla-salzburg). Exclusive Suite : un jacuzzi
 
-Salzbourg, avec photos et quartier : https://boutiqo.co/fr/villes/salzbourg/ou-dormir/jacuzzi-privatif
+Salzbourg, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/salzbourg/ou-dormir/jacuzzi-privatif#prices
 
 ### Saint-Sébastien
 
 - [Hotel de Londres y de Inglaterra](https://boutiqo.co/fr/hotels/hotel-de-londres-y-de-inglaterra-san-sebastian). Penthouse with Terrace and Jacuzzi : un jacuzzi
 
-Saint-Sébastien, avec photos et quartier : https://boutiqo.co/fr/villes/saint-sebastien/ou-dormir/jacuzzi-privatif
+Saint-Sébastien, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/saint-sebastien/ou-dormir/jacuzzi-privatif#prices
 
 ### Zurich
 
 - [Hotel St.Gotthard](https://boutiqo.co/fr/hotels/hotel-st-gotthard-zurich?checkin=2027-02-12&checkout=2027-02-14). Junior Suites : une baignoire balnéo; Senior Suites : une baignoire balnéo; St. Gotthard Hotel Suite : une baignoire balnéo (encore libre du 12 au 14 février 2027 quand nous avons regardé, le 25 décembre)
 
-Zurich, avec photos et quartier : https://boutiqo.co/fr/villes/zurich/ou-dormir/jacuzzi-privatif
+Zurich, chambres et prix du jour, avec carte et photos : https://boutiqo.co/fr/villes/zurich/ou-dormir/jacuzzi-privatif#prices
 
 ## Comment la liste est faite
 
