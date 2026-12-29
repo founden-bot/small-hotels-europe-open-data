@@ -1,6 +1,6 @@
-# Escapada de invierno con piscina: 55 hoteles pequeños en Europa con piscina cubierta o abierta todo el año (Barcelona, Sevilla, Palma de Mallorca, Madrid, Lisboa)
+# Escapada de invierno con piscina: 54 hoteles pequeños en Europa con piscina cubierta o abierta todo el año (Barcelona, Sevilla, Palma de Mallorca, Madrid, Lisboa)
 
-**55 hoteles pequeños en 33 ciudades europeas tienen, según su propia web, una piscina para el invierno: 46 una piscina cubierta y 9 una piscina abierta todo el año. Las ciudades con más: Sevilla (4), Palma de Mallorca (4), Lisboa (3), Oporto (3), Dubrovnik (3) y Salzburgo (3).**
+**54 hoteles pequeños en 33 ciudades europeas tienen, según su propia web, una piscina para el invierno: 46 una piscina cubierta y 8 una piscina abierta todo el año. Las ciudades con más: Palma de Mallorca (4), Sevilla (3), Lisboa (3), Oporto (3), Dubrovnik (3) y Salzburgo (3).**
 
 Lista elaborada por Boutiqo (https://boutiqo.co), un comparador de hoteles pequeños en Europa, a partir de sus propias comprobaciones. Al final explicamos cómo lo miramos.
 
@@ -24,7 +24,6 @@ Habitaciones y precios de hoy en el mapa, y todos los hoteles pequeños con pisc
 ### Sevilla
 
 - [Hotel Amadeus Sevilla](https://boutiqo.co/stays/hotel-amadeus-sevilla-seville): piscina exterior, abierta todo el año, climatizada
-- [Alcázar de María](https://boutiqo.co/stays/alcazar-de-maria-seville): piscina abierta todo el año
 - [Monte Triana](https://boutiqo.co/stays/monte-triana-seville): piscina en la azotea, abierta todo el año, sin climatizar
 - [Sweet Sevilla Suites - Smart Hotel](https://boutiqo.co/stays/sweet-sevilla-suites-smart-hotel-seville): piscina en la azotea, abierta todo el año
 
@@ -172,6 +171,6 @@ Habitaciones y precios de hoy en el mapa, y todos los hoteles pequeños con pisc
 
 ## Cómo está hecha la lista
 
-El 24 de diciembre de 2026 leímos las webs de 2.335 hoteles pequeños en 60 ciudades. 235 dicen que sus clientes pueden usar una piscina. Aquí están los que la tienen cubierta o abierta todo el año.
+El 24 de diciembre de 2026 leímos las webs de 2.289 hoteles pequeños en 60 ciudades. 234 dicen que sus clientes pueden usar una piscina. Aquí están los que la tienen cubierta o abierta todo el año.
 
 Uso libre citando a Boutiqo (https://boutiqo.co) como fuente ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)).
