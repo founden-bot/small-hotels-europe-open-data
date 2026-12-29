@@ -2,6 +2,8 @@
 
 **Am 27. Dezember 2026 haben wir 39 kleine Hotels an 24 Orten in Europa gefunden, die vom 29. März bis 1. April 2027 ein einziges Zimmer, eine Suite oder ein Apartment für zwei Erwachsene und drei Kinder (10, 7 und 4) hatten.**
 
+Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
+
 In diesen Tagen sind Osterferien in allen Bundesländern außer Hamburg (1. bis 12. März) und Sachsen-Anhalt (22. bis 27. März). Quelle: Ferienkalender der Kultusministerkonferenz.
 
 - Die größte Auswahl: Paris (5), Budapest (3), Florenz (3), Rom (3).
