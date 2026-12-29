@@ -1,6 +1,6 @@
-# Hôtels avec parking en France : 58 petits hôtels avec le prix du parking (Paris, Nice, Bordeaux, Lyon et Marseille)
+# Hôtels avec parking en France : 57 petits hôtels avec le prix du parking (Paris, Nice, Bordeaux, Lyon et Marseille)
 
-**58 petits hôtels en France disent sur leur propre site ce que coûte le parking. Il est gratuit dans 7 d'entre eux. 51 donnent un prix : de 12 € à 79 € pour un jour ou une nuit, 29 € au plus pour la moitié d'entre eux.**
+**57 petits hôtels en France disent sur leur propre site ce que coûte le parking. Il est gratuit dans 7 d'entre eux. 50 donnent un prix : de 12 € à 79 € pour un jour ou une nuit, 29,02 € au plus pour la moitié d'entre eux.**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
 
@@ -45,7 +45,6 @@ Chambres et prix du jour sur la carte, et tous les hôtels en France qui disent 
 - [Le Relais Montmartre](https://boutiqo.co/fr/hotels/le-relais-montmartre-paris) : parking pour les clients, 79 € par jour, à réserver
 - [Hôtel des Arts Montmartre](https://boutiqo.co/fr/hotels/hotel-des-arts-montmartre-paris) : parking à proximité, 19 € par jour, à réserver
 - [Hotel Touraine Opera](https://boutiqo.co/fr/hotels/hotel-touraine-opera-paris) : parking à proximité, 19 € par jour
-- [Rochester Champs Elysees](https://boutiqo.co/fr/hotels/rochester-champs-elysees-paris) : parking à proximité, 25 € par jour
 - [Hotel West-End](https://boutiqo.co/fr/hotels/hotel-west-end-paris) : parking à proximité, 29,05 € par jour
 - [Hôtel Elysées Régencia](https://boutiqo.co/fr/hotels/hotel-elysees-regencia-paris) : parking à proximité, à 50 m, 35 € par jour
 - [Hotel Mademoiselle](https://boutiqo.co/fr/hotels/hotel-mademoiselle-paris) : parking à proximité, à 100 m, 39 € par jour
@@ -116,6 +115,6 @@ Marseille, chambres et prix du jour, avec carte et photos : https://boutiqo.co/f
 
 ## Comment la liste est faite
 
-Le 24 décembre 2026, nous avons lu les sites de petits hôtels. Un hôtel n'est ici que si son propre site dit que le parking est gratuit ou en donne le prix. 85 autres petits hôtels en France proposent un parking sans dire le prix. Les prix changent, demandez avant de réserver.
+Le 24 décembre 2026, nous avons lu les sites de petits hôtels. Un hôtel n'est ici que si son propre site dit que le parking est gratuit ou en donne le prix. 84 autres petits hôtels en France proposent un parking sans dire le prix. Les prix changent, demandez avant de réserver.
 
 Libre d'utilisation en citant Boutiqo (https://boutiqo.co) comme source ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)).
