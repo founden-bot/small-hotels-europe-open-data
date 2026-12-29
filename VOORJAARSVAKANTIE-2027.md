@@ -2,6 +2,8 @@
 
 **Op 27 december 2026 vonden we 51 hotels op 28 plekken in Europa die van 15 tot 18 februari 2027 één kamer, suite of appartement hadden voor twee volwassenen en drie kinderen (10, 7 en 4).**
 
+Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
+
 In die dagen heeft regio Zuid voorjaarsvakantie (13 tot en met 21 februari, de adviesdata van de Rijksoverheid). Noord en Midden zijn van 20 tot en met 28 februari vrij.
 
 - De meeste keus: Florence (5), Parijs (5), Athene (3), Boedapest (3).
