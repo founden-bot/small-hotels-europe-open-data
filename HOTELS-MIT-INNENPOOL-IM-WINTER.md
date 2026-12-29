@@ -1,6 +1,6 @@
-# Städtereise im Winter mit Pool: 55 kleine Hotels in Europa mit Innenpool oder ganzjährig offenem Pool (Palma de Mallorca, Barcelona, Lissabon, Rom, Wien)
+# Städtereise im Winter mit Pool: 54 kleine Hotels in Europa mit Innenpool oder ganzjährig offenem Pool (Palma de Mallorca, Barcelona, Lissabon, Rom, Wien)
 
-**55 kleine Hotels in 33 europäischen Städten haben laut ihrer eigenen Website einen Pool für den Winter: 46 einen Innenpool, 9 einen Pool, der das ganze Jahr offen ist. Die meisten stehen in Palma de Mallorca (4), Sevilla (4), Lissabon (3), Salzburg (3), Porto (3) und Dubrovnik (3).**
+**54 kleine Hotels in 33 europäischen Städten haben laut ihrer eigenen Website einen Pool für den Winter: 46 einen Innenpool, 8 einen Pool, der das ganze Jahr offen ist. Die meisten stehen in Palma de Mallorca (4), Lissabon (3), Salzburg (3), Sevilla (3), Porto (3) und Dubrovnik (3).**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -51,7 +51,6 @@ Deutsch | [Français](HOTELS-AVEC-PISCINE-INTERIEURE-EN-HIVER.md) | [Nederlands]
 ### Sevilla
 
 - [Hotel Amadeus Sevilla](https://boutiqo.co/de/hotels/hotel-amadeus-sevilla-seville): Außenpool, ganzjährig offen, beheizt
-- [Alcázar de María](https://boutiqo.co/de/hotels/alcazar-de-maria-seville): Pool, ganzjährig offen
 - [Monte Triana](https://boutiqo.co/de/hotels/monte-triana-seville): Pool auf dem Dach, ganzjährig offen, nicht beheizt
 - [Sweet Sevilla Suites - Smart Hotel](https://boutiqo.co/de/hotels/sweet-sevilla-suites-smart-hotel-seville): Pool auf dem Dach, ganzjährig offen
 
@@ -172,6 +171,6 @@ Deutsch | [Français](HOTELS-AVEC-PISCINE-INTERIEURE-EN-HIVER.md) | [Nederlands]
 
 ## So ist die Liste entstanden
 
-Am 24. Dezember 2026 haben wir die Websites von 2.335 kleinen Hotels in 60 Städten gelesen. 235 sagen, dass Gäste einen Pool nutzen können. Hier stehen die, deren Pool innen liegt oder das ganze Jahr offen ist.
+Am 24. Dezember 2026 haben wir die Websites von 2.289 kleinen Hotels in 60 Städten gelesen. 234 sagen, dass Gäste einen Pool nutzen können. Hier stehen die, deren Pool innen liegt oder das ganze Jahr offen ist.
 
 Frei nutzbar mit Boutiqo (https://boutiqo.co) als Quelle ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)).
