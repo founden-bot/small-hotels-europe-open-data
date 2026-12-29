@@ -1,6 +1,6 @@
-# Hotels mit Parkplatz in Österreich: 66 kleine Hotels mit dem Preis fürs Parken (Wien und Salzburg)
+# Hotels mit Parkplatz in Österreich: 65 kleine Hotels mit dem Preis fürs Parken (Wien und Salzburg)
 
-**66 kleine Hotels in Österreich sagen auf ihrer eigenen Website, was das Parken kostet. Bei 8 ist es kostenlos. 58 nennen einen Preis: von 5 € bis 60 € für einen Tag oder eine Nacht, die Hälfte davon höchstens 28,45 €.**
+**65 kleine Hotels in Österreich sagen auf ihrer eigenen Website, was das Parken kostet. Bei 8 ist es kostenlos. 57 nennen einen Preis: von 5 € bis 60 € für einen Tag oder eine Nacht, die Hälfte davon höchstens 28,90 €.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -38,7 +38,6 @@ Zimmer und Preise von heute auf der Karte, und alle Hotels in Österreich, die s
 - [Rainers Hotel Vienna](https://boutiqo.co/de/hotels/rainers-hotel-vienna-vienna): Parkplatz am Hotel, 19 € pro Tag
 - [arte Hotel Wien Stadthalle](https://boutiqo.co/de/hotels/arte-hotel-wien-stadthalle-vienna): Parkplatz am Hotel, 20 € pro Tag
 - [Hotel Bellevue Wien](https://boutiqo.co/de/hotels/hotel-bellevue-wien-vienna): Parkplatz am Hotel, 25 € pro Tag, vorher reservieren
-- [Hotel Wien-Schönbrunn](https://boutiqo.co/de/hotels/hotel-wien-schonbrunn-vienna): Parkplatz am Hotel, 25 € pro Nacht
 - [The Weekend Hotel](https://boutiqo.co/de/hotels/the-weekend-hotel-vienna): Parkplatz am Hotel, 25 € bis 29 € pro Tag
 - [Henriette Stadthotel Vienna](https://boutiqo.co/de/hotels/henriette-stadthotel-vienna-vienna): Parkplatz am Hotel, 26 € pro Tag
 - [Hotel Kaiserhof Wien](https://boutiqo.co/de/hotels/hotel-kaiserhof-wien-vienna): das Hotel parkt Ihr Auto, 26 € pro Tag
