@@ -1,0 +1,224 @@
+# Hotels met één kamer voor 6 personen: 85 kleine hotels in 38 Europese steden (Parijs, Rome, Barcelona, Florence, Antwerpen)
+
+**85 kleine hotels in 38 Europese steden hebben volgens hun eigen website één kamer, suite of appartement voor zes of meer personen. 60 daarvan met aparte slaapkamers of twee kamers met een deur ertussen, en 25 voor zeven of meer. De meeste staan in Florence (8), Parijs (7), Rome (5), Boedapest (5), Barcelona (4) en Edinburgh (4).**
+
+Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
+
+Al deze kamers, met beschikbaarheid voor twee volwassenen en vier kinderen: **https://boutiqo.co/nl/familiekamers-voor-vijf?kids=12-9-7-4#rooms**
+
+[Deutsch](HOTELZIMMER-FUER-6-PERSONEN.md) | [Français](HOTELS-CHAMBRE-POUR-6-PERSONNES.md) | Nederlands | [Español](HOTELES-HABITACION-PARA-6-PERSONAS.md)
+
+[Kamers voor 5 personen in Europa](HOTELS-MET-FAMILIEKAMER-VOOR-5-PERSONEN.md) | [Kamers voor 5 personen in Italië](HOTELS-IN-ITALIE-FAMILIEKAMER-VOOR-5-PERSONEN.md)
+
+## Voordat u boekt
+
+- Zoek met alle zes personen en de leeftijd van elk kind. Anders toont de boekingssite te kleine kamers.
+- Kijk welke bedden er staan. Bij een slaapbank slapen twee van u in de woonkamer.
+- Is er niets vrij, dan zijn twee kamers met een verbindingsdeur de beste tweede keus: https://boutiqo.co/nl/hotels-met-verbindingsdeur
+
+## Per stad
+
+### Parijs
+
+- [Maison Mère](https://boutiqo.co/nl/hotels/maison-mere-paris?kids=12-9-7-4): Suite Crème de la crème, voor 6, 2 slaapkamers, 45 m², twee kamers op één eigen overloop
+- [L'Empire Paris - Louvre](https://boutiqo.co/nl/hotels/l-empire-paris-louvre-paris?kids=12-9-7-4): Bonaparte Suite, voor 6, alles in één kamer, kingsize bed en twee slaapbanken, 60 m²
+- [Château des Fleurs Hôtel & Spa Paris](https://boutiqo.co/nl/hotels/chateau-des-fleurs-hotel-spa-paris-paris?kids=12-9-7-4): Family Suite, voor 6, kamers met verbindingsdeur, 2 slaapkamers, twee tweepersoonsbedden, twee eenpersoonsbedden op aanvraag
+- [Hôtel Napoleon Paris](https://boutiqo.co/nl/hotels/hotel-napoleon-paris-paris?kids=12-9-7-4): Imperial Suite, voor 6, 2 slaapkamers, twee badkamers, slaapbank, privéterras, 90 m²
+- [Hotel Le Mathurin](https://boutiqo.co/nl/hotels/hotel-le-mathurin-paris?kids=12-9-7-4): Family Suite, voor 6, kamers met verbindingsdeur, 2 slaapkamers, twee kingsize bedden en een slaapbank, twee badkamers, 50 m²
+- [Hôtel Vernet Champs Elysées Paris](https://boutiqo.co/nl/hotels/hotel-vernet-champs-elysees-paris-paris?kids=12-9-7-4): Two-Bedroom Suite, voor 6, kamers met verbindingsdeur, 2 slaapkamers, 80 m², vier volwassenen en twee kinderen; Three-Bedroom Suite, voor 8, kamers met verbindingsdeur, 3 slaapkamers, 100 m², zes volwassenen en twee kinderen
+- [Cour des Vosges](https://boutiqo.co/nl/hotels/cour-des-vosges-paris?kids=12-9-7-4): Three-Bedroom Suite, voor 7, appartement, 3 slaapkamers, drie kingsize bedden, of twee kingsize bedden en twee eenpersoonsbedden
+
+### Rome
+
+- [Hotel Palazzo Manfredi – Small Luxury Hotels of the World](https://boutiqo.co/nl/hotels/hotel-palazzo-manfredi-small-luxury-hotels-of-the-world-rome?kids=12-9-7-4): Manfredi Luxury Apartments, voor 6, appartement, de eigen appartementen van het hotel, voor vier tot zes personen
+- [Hotel Mozart](https://boutiqo.co/nl/hotels/hotel-mozart-rome?kids=12-9-7-4): Corelli Suite, in the hotel's Elite Apartments, voor 6, 2 slaapkamers, een tweepersoonsbed en een eenpersoonsbed in elke slaapkamer, 90 m²
+- [Hotel dei Mellini](https://boutiqo.co/nl/hotels/hotel-dei-mellini-rome?kids=12-9-7-4): Family Room for seven, voor 7, kamers met verbindingsdeur, 3 slaapkamers, 80 m², drie kamers achter één voordeur
+- [Elizabeth Unique Hotel | a Member of Design Hotels™](https://boutiqo.co/nl/hotels/elizabeth-unique-hotel-a-member-of-design-hotels-rome?kids=12-9-7-4): Two-room suite, voor 8, Twee gekoppelde suites, kingsize bed en een tweepersoonsslaapbank, 85 m², vraag welke bedden worden bijgeplaatst boven vier personen
+- [Casa Monti Roma](https://boutiqo.co/nl/hotels/casa-monti-roma-rome?kids=12-9-7-4): Family Suite, voor 6, 2 slaapkamers, twee badkamers, slaapbank in de hoofdslaapkamer, 69 m²
+
+### Barcelona
+
+- [Hotel Roger de Llúria](https://boutiqo.co/nl/hotels/hotel-roger-de-lluria-barcelona?kids=12-9-7-4): Two-bedroom suite, voor 6, 2 slaapkamers, 85 m²
+- [Hotel Boutique La Pau](https://boutiqo.co/nl/hotels/hotel-boutique-la-pau-barcelona?kids=12-9-7-4): Family Junior Suite (two connecting rooms), voor 8, kamers met verbindingsdeur, 2 slaapkamers, 78 m²; Family Executive, voor 6, alles in één kamer, 54 m²; Family Suite Deluxe, voor 10, 109 m²
+- [Hotel El Palace Barcelona](https://boutiqo.co/nl/hotels/hotel-el-palace-barcelona-barcelona?kids=12-9-7-4): Three-Bedroom Family Suite, voor 7, 3 slaapkamers, kingsize bed of twee eenpersoonsbedden, twee slaapbanken, 140 m²
+- [Archie Living](https://boutiqo.co/nl/hotels/archie-living-barcelona?kids=12-9-7-4): Three-bedroom apartment, voor 6, appartement, 3 slaapkamers, drie kingsize bedden, 116 m², drie badkamers
+
+### Florence
+
+- [Rivoli Boutique Hotel](https://boutiqo.co/nl/hotels/rivoli-boutique-hotel-florence?kids=12-9-7-4): Deluxe Family Room, voor 6, kamers met verbindingsdeur, 2 slaapkamers, tweepersoonsbedden of aparte bedden in twee slaapkamers, voor drie tot zes gasten, 40 tot 58 m²
+- [Hotel Regency - Small Luxury Hotels of the World](https://boutiqo.co/nl/hotels/hotel-regency-small-luxury-hotels-of-the-world-florence?kids=12-9-7-4): Penthouse Suite, voor 6, 2 slaapkamers, kingsize of twee eenpersoonsbedden, queensize bed en een slaapbank, 90 m²
+- [Brunelleschi Hotel](https://boutiqo.co/nl/hotels/brunelleschi-hotel-florence?kids=12-9-7-4): Deluxe Family Three-Bedroom, voor 8, kamers met verbindingsdeur, 3 slaapkamers, maximaal acht volwassenen
+- [FH55 Hotel Calzaiuoli](https://boutiqo.co/nl/hotels/fh55-hotel-calzaiuoli-florence?kids=12-9-7-4): Family Room with Bargello view, voor 6, kamers met verbindingsdeur, twee tweepersoonsbedden of vier eenpersoonsbedden, slaapbank, extra bed, 47 m²; Two-Bedroom Compound, voor 6, kamers met verbindingsdeur, 2 slaapkamers, 60 m²
+- [Villa Neroli - Place of Charme](https://boutiqo.co/nl/hotels/villa-neroli-place-of-charme-florence?kids=12-9-7-4): Family Room (Camera Family), voor 6, alles in één kamer, twee tweepersoonsbedden en twee eenpersoonsbedden, 38 m²
+- [Grand Hotel Minerva](https://boutiqo.co/nl/hotels/grand-hotel-minerva-florence?kids=12-9-7-4): Terrace Family Suite (rooms 106 and 107), voor 6, kamers met verbindingsdeur, 80 m², maximaal zes volwassenen, privéterras
+- [Palazzo Guicciardini](https://boutiqo.co/nl/hotels/palazzo-guicciardini-florence?kids=12-9-7-4): Double Suite, voor 6, 80 m²
+- [Hotel Palazzo dal Borgo](https://boutiqo.co/nl/hotels/hotel-palazzo-dal-borgo-florence?kids=12-9-7-4): Family Room (Camera Family), voor 6, alles in één kamer, twee tweepersoons hemelbedden, 45 m²
+
+### Antwerpen
+
+- [YUST Antwerp](https://boutiqo.co/nl/hotels/yust-antwerp-antwerp?kids=12-9-7-4): YUST a Family Room, voor 6, het hotel zegt vier tot zes personen
+- [De Gulden Poorte, a LXRYHOME Hotel Collection](https://boutiqo.co/nl/hotels/de-gulden-poorte-a-lxryhome-hotel-collection-antwerp?kids=12-9-7-4): Two-Bedroom Suite, voor 6, 2 slaapkamers, met een opklapbed, 100 m², met een keuken
+- [Plezantwerpen, Zuiderzin](https://boutiqo.co/nl/hotels/plezantwerpen-zuiderzin-antwerp?kids=12-9-7-4): The whole house, voor 6, heel huis, 2 slaapkamers, drie tweepersoonsbedden, met een kleine keuken, in een autovrije straat
+
+### Boedapest
+
+- [Onyx Luxury Budapest](https://boutiqo.co/nl/hotels/onyx-luxury-budapest-budapest?kids=12-9-7-4): Deluxe family suite on two floors, voor 6, 2 slaapkamers, tweepersoonsbed en twee slaapbanken, 57 m²
+- [House Octogon](https://boutiqo.co/nl/hotels/house-octogon-budapest?kids=12-9-7-4): Three-bedroom apartment, voor 6, appartement, 3 slaapkamers
+- [Smart Hotel Budapest](https://boutiqo.co/nl/hotels/smart-hotel-budapest-budapest?kids=12-9-7-4): Grand Superior Apartment, voor 8, appartement, 2 slaapkamers, vier tweepersoonsbedden, 110 m², zes volwassenen en twee kinderen
+- [The Amberlyn Suite Hotel](https://boutiqo.co/nl/hotels/the-amberlyn-suite-hotel-budapest?kids=12-9-7-4): Superior Apartment, voor 6, appartement, 2 slaapkamers, queensize bedden, 64 m²; Superior Penthouse, voor 8, appartement, 3 slaapkamers, queensize bedden, 90 m², zes volwassenen en twee kinderen
+- [Escala Hotel & Suites](https://boutiqo.co/nl/hotels/escala-hotel-suites-budapest?kids=12-9-7-4): Three-Bedroom Penthouse Suite, voor 7, 3 slaapkamers, 100 m², twee badkamers, groot dakterras
+
+### Edinburgh
+
+- [The Pavilion at Lamb's House](https://boutiqo.co/nl/hotels/the-pavilion-at-lamb-s-house-edinburgh?kids=12-9-7-4): The whole pavilion, voor 6, heel huis, 3 slaapkamers
+- [No6 West Coates](https://boutiqo.co/nl/hotels/no6-west-coates-edinburgh?kids=12-9-7-4): Three-bedroom apartment, voor 6, appartement, 3 slaapkamers, twee tweepersoonsbedden en twee eenpersoonsbedden
+- [94DR](https://boutiqo.co/nl/hotels/94dr-edinburgh?kids=12-9-7-4): The whole townhouse, voor 12, heel huis, 6 slaapkamers, voor groepen: het huis is helemaal voor u alleen
+- [The Place](https://boutiqo.co/nl/hotels/the-place-edinburgh?kids=12-9-7-4): Two-Bedroom Apartment, voor 6, appartement, 2 slaapkamers, tweepersoons- en eenpersoonsbedden, volledige keuken
+
+### Nice
+
+- [Goldstar Resort & Suites](https://boutiqo.co/nl/hotels/goldstar-resort-suites-nice?kids=12-9-7-4): Three-room suite, voor 6, 70 m²
+- [Palais Saleya Boutique Hôtel](https://boutiqo.co/nl/hotels/palais-saleya-boutique-hotel-nice?kids=12-9-7-4): Three-Bedroom Apartment, voor 8, appartement, 3 slaapkamers, drie tweepersoonsbedden en een slaapbank, 110 m², twee badkamers; Two-Bedroom Apartment, voor 6, appartement, 2 slaapkamers, twee tweepersoonsbedden en een slaapbank, 80 m²; Prestige Suite, voor 6, 2 slaapkamers, twee tweepersoonsbedden en een slaapbank, 60 m²
+- [Palais Ségurane Nice Boutique Hôtel](https://boutiqo.co/nl/hotels/palais-segurane-nice-boutique-hotel-nice?kids=12-9-7-4): Prestige Mezzanine Suite, voor 8, 3 slaapkamers, vijf bedden, 80 m²; Prestige Suite, voor 6, 2 slaapkamers, twee kingsize bedden en een slaapbank, 65 m², twee badkamers
+- [Westminster Hotel & Spa Nice](https://boutiqo.co/nl/hotels/westminster-hotel-spa-nice-nice?kids=12-9-7-4): Large Suite Cap de Nice, voor 6, 3 slaapkamers, kingsize bed, twee queensize bedden en een slaapbank, 110 m²
+
+### Athene
+
+- [Trendy Hotel by Athens Prime Hotels](https://boutiqo.co/nl/hotels/trendy-hotel-by-athens-prime-hotels-athens?kids=12-9-7-4): Family Room, voor 6, alles in één kamer, tweepersoonsbed of twee eenpersoonsbedden en een bank
+- [Be My Guest Athens](https://boutiqo.co/nl/hotels/be-my-guest-athens-athens?kids=12-9-7-4): Two-bedroom suite, voor 6, 2 slaapkamers, 72 m²
+- [Coral Hotel Athens](https://boutiqo.co/nl/hotels/coral-hotel-athens-athens?kids=12-9-7-4): Coral Apartment with sea view, 4th floor, voor 8, appartement, 175 m², eén straatblok van het hotel, twee badkamers
+
+### Lissabon
+
+- [Portugal Boutique Hotel](https://boutiqo.co/nl/hotels/portugal-boutique-hotel-lisbon?kids=12-9-7-4): Family Room (two connecting bedrooms), voor 6, kamers met verbindingsdeur, 2 slaapkamers, 58 m²; Attic Family Room, voor 6, 66 m²
+- [Le Consulat](https://boutiqo.co/nl/hotels/le-consulat-lisbon?kids=12-9-7-4): Two-Bedroom Suite with square view, voor 6, 2 slaapkamers, twee badkamers en een woonkamer; Two-Bedroom Apartment, voor 6, appartement, 2 slaapkamers, twee badkamers en een volledige keuken
+- [Independente Bica](https://boutiqo.co/nl/hotels/independente-bica-lisbon?kids=12-9-7-4): Mateus Family & Friends Room, voor 6, alles in één kamer, 37 m²
+
+### Praag
+
+- [Michelangelo Grand Hotel](https://boutiqo.co/nl/hotels/michelangelo-grand-hotel-prague?kids=12-9-7-4): Deluxe Connecting Rooms, voor 6, kamers met verbindingsdeur, twee badkamers
+- [Hotel Bologna](https://boutiqo.co/nl/hotels/hotel-bologna-prague?kids=12-9-7-4): Family Room, voor 6, alles in één kamer; Room for four to six, voor 6, alles in één kamer
+- [Hotel CUBE Prague](https://boutiqo.co/nl/hotels/hotel-cube-prague-prague?kids=12-9-7-4): Presidential Apartment, voor 8, appartement, 2 slaapkamers, 225 m², woonkamer en werkkamer
+
+### Sevilla
+
+- [Hotel Fernando III](https://boutiqo.co/nl/hotels/hotel-fernando-iii-seville?kids=12-9-7-4): Penthouse apartment with terrace, voor 6, appartement, drie tweepersoonsbedden, 90 m², in een apart gebouw; keuken, twee badkamers
+- [Hotel Posada del Lucero](https://boutiqo.co/nl/hotels/hotel-posada-del-lucero-seville?kids=12-9-7-4): Casa de Doña María, voor 6, heel huis, 4 slaapkamers, vier tweepersoonsbedden, patiohuis ernaast met eigen ingang, keuken, vijf badkamers
+- [Hotel Rey Alfonso X](https://boutiqo.co/nl/hotels/hotel-rey-alfonso-x-seville?kids=12-9-7-4): Penthouse apartment with terrace, voor 6, appartement, 4 slaapkamers, vier tweepersoonsbedden, 116 m², keuken, twee badkamers
+
+### Wenen
+
+- [House of Ble](https://boutiqo.co/nl/hotels/house-of-ble-vienna?kids=12-9-7-4): Horizon Suite, voor 6, alles in één kamer, 54 m², een andere pagina van het hotel zegt vier, dus vraag het na
+- [Hotel Sacher Wien](https://boutiqo.co/nl/hotels/hotel-sacher-wien-vienna?kids=12-9-7-4): Family Suite, voor 9, 3 slaapkamers, eigen woonkamer
+- [Henriette Stadthotel Vienna](https://boutiqo.co/nl/hotels/henriette-stadthotel-vienna-vienna?kids=12-9-7-4): Deluxe Apartment, voor 6, appartement, 2 slaapkamers, twee slaapkamers en een kinderkamer, soms met balkon
+
+### Bath
+
+- [Lady Margaret's](https://boutiqo.co/nl/hotels/lady-margaret-s-bath?kids=12-9-7-4): The whole house, voor 10, heel huis, 5 slaapkamers, tweepersoonsbedden of twee eenpersoonsbedden
+- [The Paragon Townhouse](https://boutiqo.co/nl/hotels/the-paragon-townhouse-bath?kids=12-9-7-4): The whole house, voor 8, heel huis, 4 slaapkamers, tweepersoonsbedden of twee eenpersoonsbedden, zo nodig twee dagbedden extra
+
+### Dubrovnik
+
+- [Royal Palm Hotel](https://boutiqo.co/nl/hotels/royal-palm-hotel-dubrovnik?kids=12-9-7-4): Superior Suite, voor 6, 2 slaapkamers, twee kingsize bedden en een slaapbank, 68 m², twee badkamers
+- [Royal Neptun Hotel](https://boutiqo.co/nl/hotels/royal-neptun-hotel-dubrovnik?kids=12-9-7-4): Premium Skyline Suite, voor 6, 2 slaapkamers, twee tweepersoonsbedden en een bank, 70 m²
+
+### Palma de Mallorca
+
+- [Portella Palma](https://boutiqo.co/nl/hotels/portella-palma-palma-de-mallorca?kids=12-9-7-4): Four Bedroom Apartment, voor 10, appartement, 4 slaapkamers, vier kingsize bedden, 127 m², vier badkamers
+- [Palacio Can Marqués by Puro](https://boutiqo.co/nl/hotels/palacio-can-marques-by-puro-palma-de-mallorca?kids=12-9-7-4): The Riad, voor 6, 3 slaapkamers, 380 m², drie badkamers, een keuken en een terras
+
+### Reykjavik
+
+- [Kvosin Downtown Hotel](https://boutiqo.co/nl/hotels/kvosin-downtown-hotel-reykjavik?kids=12-9-7-4): Family Suite, voor 6, tweepersoonsbed en slaapbank, 43 m²
+- [Hotel Ísland – Spa & Wellness Hotel](https://boutiqo.co/nl/hotels/hotel-island-spa-wellness-hotel-reykjavik?kids=12-9-7-4): Superior Family Room, voor 6, alles in één kamer, kingsize bed en twee queensize bedden, 50 m²
+
+### Salzburg
+
+- [Hotel Sacher Salzburg](https://boutiqo.co/nl/hotels/hotel-sacher-salzburg-salzburg?kids=12-9-7-4): Family Suite with View, voor 7, kamers met verbindingsdeur, 3 slaapkamers
+- [Levy's Rooms & Breakfast](https://boutiqo.co/nl/hotels/levy-s-rooms-breakfast-salzburg?kids=12-9-7-4): Apartment Levy's Living, voor 6, appartement, 2 slaapkamers, 75 m²
+
+### Amsterdam
+
+- [The July - Boat & Co](https://boutiqo.co/nl/hotels/the-july-boat-co-amsterdam?kids=12-9-7-4): Two-bedroom apartment, voor 6, appartement, 2 slaapkamers, kingsize bed en twee eenpersoonsbedden, slaapbank, 61 m², voor de slaapbank geldt een toeslag per persoon
+
+### Berlijn
+
+- [Hotel Transit Loft Berlin](https://boutiqo.co/nl/hotels/hotel-transit-loft-berlin-berlin?kids=12-9-7-4): Six-bed room, voor 6
+
+### Brugge
+
+- [Hotel Aragon](https://boutiqo.co/nl/hotels/hotel-aragon-bruges?kids=12-9-7-4): Family Classic Apartment, voor 6, appartement, met een keuken, in het gebouw om de hoek
+
+### Dublin
+
+- [The Grafton Hotel](https://boutiqo.co/nl/hotels/the-grafton-hotel-dublin?kids=12-9-7-4): Deluxe Family Room for six, voor 6, alles in één kamer, een tweepersoonsbed en twee stapelbedden
+
+### Granada
+
+- [Boutique Hotel Luna Granada Centro](https://boutiqo.co/nl/hotels/boutique-hotel-luna-granada-centro-granada?kids=12-9-7-4): Premium 2 bedroom apartment, voor 6, appartement, 2 slaapkamers, 50 m², twee badkamers. In een ander gebouw van het hotel, bij de kathedraal
+
+### Hamburg
+
+- [Sleephotels 1970's](https://boutiqo.co/nl/hotels/sleephotels-1970-s-hamburg?kids=12-9-7-4): Family suite, voor 8, drie tweepersoonsbedden, 20 m²
+
+### Comomeer
+
+- [DBH – Boutique Hotel Lake Como](https://boutiqo.co/nl/hotels/dbh-boutique-hotel-lake-como-lake-como?kids=12-9-7-4): Duplex Grand Suite, voor 6, 2 slaapkamers, 64 m², twee badkamers
+
+### Ljubljana
+
+- [ONE66 Hotel](https://boutiqo.co/nl/hotels/one66-hotel-ljubljana?kids=12-9-7-4): Two Bedroom Apartment, voor 6, appartement, 2 slaapkamers, met een slaapbank, 66 m²
+
+### Londen
+
+- [Milestone Hotel Kensington](https://boutiqo.co/nl/hotels/milestone-hotel-kensington-london?kids=12-9-7-4): Interconnecting rooms and suites, voor 11, kamers met verbindingsdeur, vier tot elf personen, geboekt via het hotel
+
+### Lyon
+
+- [MiHotel](https://boutiqo.co/nl/hotels/mihotel-lyon?kids=12-9-7-4): Suite Divine, voor 6
+
+### Madrid
+
+- [Hotel Suites Feria de Madrid](https://boutiqo.co/nl/hotels/hotel-suites-feria-de-madrid-madrid?kids=12-9-7-4): Family suite, voor 6, 2 slaapkamers, tweepersoonsbed en vier eenpersoonsbedden, twee badkamers
+
+### Marbella
+
+- [Vasari Resort](https://boutiqo.co/nl/hotels/vasari-resort-marbella?kids=12-9-7-4): Three-Bedroom Apartment, voor 7, appartement, 3 slaapkamers, twee eenpersoonsbedden in elke slaapkamer en een extra bed, met keuken, drie badkamers en terras
+
+### Marseille
+
+- [Un Mas en Ville](https://boutiqo.co/nl/hotels/un-mas-en-ville-marseille?kids=12-9-7-4): Cabanon, voor 6, drie bedden, twee- en eenpersoons, 30 m²
+
+### Milaan
+
+- [Art Hotel Navigli](https://boutiqo.co/nl/hotels/art-hotel-navigli-milan?kids=12-9-7-4): Junior connected room, voor 6, kamers met verbindingsdeur, 45 m²
+
+### Porto
+
+- [Hotel Spot Family Suites](https://boutiqo.co/nl/hotels/hotel-spot-family-suites-porto?kids=12-9-7-4): Master suite, voor 6
+
+### Santorini
+
+- [Acroterra Rosa Luxury Suites & Spa](https://boutiqo.co/nl/hotels/acroterra-rosa-luxury-suites-spa-santorini?kids=12-9-7-4): Two-Bedroom Suite with caldera view, voor 6, kamers met verbindingsdeur, 2 slaapkamers, kingsize bed in elke suite, 80 m², twee gekoppelde suites, hottub
+
+### Split
+
+- [Heritage hotel Santa Lucia](https://boutiqo.co/nl/hotels/heritage-hotel-santa-lucia-split?kids=12-9-7-4): Family gallery suite, voor 6, 67 m²
+
+### Stockholm
+
+- [Mornington Hotel Bromma](https://boutiqo.co/nl/hotels/mornington-hotel-bromma-stockholm?kids=12-9-7-4): Studio Apartment XL, voor 8, appartement, zes bedden in drie slaapcabines en een bank voor twee
+
+### Valencia
+
+- [Ad Hoc Carmen](https://boutiqo.co/nl/hotels/ad-hoc-carmen-valencia?kids=12-9-7-4): Family Duplex with Terrace, voor 6, Op twee verdiepingen, 75 m², twee badkamers
+
+### Zürich
+
+- [FIVE Zurich - Luxury City Resort](https://boutiqo.co/nl/hotels/five-zurich-luxury-city-resort-zurich?kids=12-9-7-4): 3 BED Luxe Connecting Rooms, voor 8, kamers met verbindingsdeur, 3 slaapkamers, 136 m²; 2 BED Luxe Connecting Rooms, voor 6, kamers met verbindingsdeur, 2 slaapkamers, 106 m²
+
+## Zo is de lijst gemaakt
+
+We lazen de websites van de hotels in december 2026. Een kamer staat hier alleen als het hotel zelf zes of meer personen noemt en online te boeken is. De link opent de pagina van het hotel voor twee volwassenen en vier kinderen. Het aantal kan veranderen, controleer het voordat u betaalt.
+
+Vrij te gebruiken met Boutiqo (https://boutiqo.co) als bron ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl)).
