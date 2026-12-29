@@ -1,6 +1,6 @@
-# Hotels mit Parkplatz in Frankreich: 58 kleine Hotels mit dem Preis fürs Parken (Paris, Nizza, Bordeaux, Lyon und Marseille)
+# Hotels mit Parkplatz in Frankreich: 57 kleine Hotels mit dem Preis fürs Parken (Paris, Nizza, Bordeaux, Lyon und Marseille)
 
-**58 kleine Hotels in Frankreich sagen auf ihrer eigenen Website, was das Parken kostet. Bei 7 ist es kostenlos. 51 nennen einen Preis: von 12 € bis 79 € für einen Tag oder eine Nacht, die Hälfte davon höchstens 29 €.**
+**57 kleine Hotels in Frankreich sagen auf ihrer eigenen Website, was das Parken kostet. Bei 7 ist es kostenlos. 50 nennen einen Preis: von 12 € bis 79 € für einen Tag oder eine Nacht, die Hälfte davon höchstens 29,02 €.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -45,7 +45,6 @@ Zimmer und Preise von heute auf der Karte, und alle Hotels in Frankreich, die sa
 - [Le Relais Montmartre](https://boutiqo.co/de/hotels/le-relais-montmartre-paris): Parkplatz für Gäste, 79 € pro Tag, vorher reservieren
 - [Hôtel des Arts Montmartre](https://boutiqo.co/de/hotels/hotel-des-arts-montmartre-paris): Parken in der Nähe, 19 € pro Tag, vorher reservieren
 - [Hotel Touraine Opera](https://boutiqo.co/de/hotels/hotel-touraine-opera-paris): Parken in der Nähe, 19 € pro Tag
-- [Rochester Champs Elysees](https://boutiqo.co/de/hotels/rochester-champs-elysees-paris): Parken in der Nähe, 25 € pro Tag
 - [Hotel West-End](https://boutiqo.co/de/hotels/hotel-west-end-paris): Parken in der Nähe, 29,05 € pro Tag
 - [Hôtel Elysées Régencia](https://boutiqo.co/de/hotels/hotel-elysees-regencia-paris): Parken in der Nähe, 50 m entfernt, 35 € pro Tag
 - [Hotel Mademoiselle](https://boutiqo.co/de/hotels/hotel-mademoiselle-paris): Parken in der Nähe, 100 m entfernt, 39 € pro Tag
@@ -116,6 +115,6 @@ Zimmer und Preise von heute in Marseille, mit Karte und Fotos: https://boutiqo.c
 
 ## So ist die Liste entstanden
 
-Am 24. Dezember 2026 haben wir die Websites kleiner Hotels gelesen. Hier steht ein Hotel nur, wenn seine eigene Website sagt, dass das Parken kostenlos ist, oder den Preis nennt. 85 weitere kleine Hotels in Frankreich bieten Parken an, ohne den Preis zu nennen. Preise ändern sich, fragen Sie vor der Buchung nach.
+Am 24. Dezember 2026 haben wir die Websites kleiner Hotels gelesen. Hier steht ein Hotel nur, wenn seine eigene Website sagt, dass das Parken kostenlos ist, oder den Preis nennt. 84 weitere kleine Hotels in Frankreich bieten Parken an, ohne den Preis zu nennen. Preise ändern sich, fragen Sie vor der Buchung nach.
 
 Frei nutzbar mit Boutiqo (https://boutiqo.co) als Quelle ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)).
