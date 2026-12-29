@@ -1,6 +1,6 @@
-# Stedentrip in de winter met zwembad: 55 kleine hotels in Europa met een binnenzwembad of een zwembad dat het hele jaar open is (Barcelona, Lissabon, Palma de Mallorca, Antwerpen, Brugge)
+# Stedentrip in de winter met zwembad: 54 kleine hotels in Europa met een binnenzwembad of een zwembad dat het hele jaar open is (Barcelona, Lissabon, Palma de Mallorca, Antwerpen, Brugge)
 
-**55 kleine hotels in 33 Europese steden hebben volgens hun eigen website een zwembad voor de winter: 46 een binnenzwembad, 9 een zwembad dat het hele jaar open is. De meeste staan in Palma de Mallorca (4), Sevilla (4), Lissabon (3), Porto (3), Dubrovnik (3) en Salzburg (3).**
+**54 kleine hotels in 33 Europese steden hebben volgens hun eigen website een zwembad voor de winter: 46 een binnenzwembad, 8 een zwembad dat het hele jaar open is. De meeste staan in Palma de Mallorca (4), Lissabon (3), Porto (3), Sevilla (3), Dubrovnik (3) en Salzburg (3).**
 
 Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
 
@@ -51,7 +51,6 @@ Kamers en prijzen van vandaag op de kaart, en alle kleine hotels met een zwembad
 ### Sevilla
 
 - [Hotel Amadeus Sevilla](https://boutiqo.co/nl/hotels/hotel-amadeus-sevilla-seville): buitenzwembad, het hele jaar open, verwarmd
-- [Alcázar de María](https://boutiqo.co/nl/hotels/alcazar-de-maria-seville): zwembad, het hele jaar open
 - [Monte Triana](https://boutiqo.co/nl/hotels/monte-triana-seville): zwembad op het dak, het hele jaar open, niet verwarmd
 - [Sweet Sevilla Suites - Smart Hotel](https://boutiqo.co/nl/hotels/sweet-sevilla-suites-smart-hotel-seville): zwembad op het dak, het hele jaar open
 
@@ -172,6 +171,6 @@ Kamers en prijzen van vandaag op de kaart, en alle kleine hotels met een zwembad
 
 ## Zo is de lijst gemaakt
 
-Op 24 december 2026 lazen we de websites van 2.335 kleine hotels in 60 steden. 235 zeggen dat gasten een zwembad kunnen gebruiken. Hier staan de hotels waarvan het zwembad binnen ligt of het hele jaar open is.
+Op 24 december 2026 lazen we de websites van 2.289 kleine hotels in 60 steden. 234 zeggen dat gasten een zwembad kunnen gebruiken. Hier staan de hotels waarvan het zwembad binnen ligt of het hele jaar open is.
 
 Vrij te gebruiken met Boutiqo (https://boutiqo.co) als bron ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl)).
