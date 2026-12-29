@@ -1,6 +1,6 @@
-# Hotels met parkeerplaats in Frankrijk: 58 kleine hotels met de prijs van het parkeren (Parijs, Nice, Bordeaux, Lyon en Marseille)
+# Hotels met parkeerplaats in Frankrijk: 57 kleine hotels met de prijs van het parkeren (Parijs, Nice, Bordeaux, Lyon en Marseille)
 
-**58 kleine hotels in Frankrijk zeggen op hun eigen website wat parkeren kost. Bij 7 is het gratis. 51 noemen een prijs: van € 12 tot € 79 voor een dag of een nacht, en de helft daarvan vraagt hooguit € 29.**
+**57 kleine hotels in Frankrijk zeggen op hun eigen website wat parkeren kost. Bij 7 is het gratis. 50 noemen een prijs: van € 12 tot € 79 voor een dag of een nacht, en de helft daarvan vraagt hooguit € 29,02.**
 
 Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
 
@@ -45,7 +45,6 @@ Kamers en prijzen van vandaag op de kaart, en alle hotels in Frankrijk die zegge
 - [Le Relais Montmartre](https://boutiqo.co/nl/hotels/le-relais-montmartre-paris): parkeren voor gasten, € 79 per dag, vooraf reserveren
 - [Hôtel des Arts Montmartre](https://boutiqo.co/nl/hotels/hotel-des-arts-montmartre-paris): parkeren in de buurt, € 19 per dag, vooraf reserveren
 - [Hotel Touraine Opera](https://boutiqo.co/nl/hotels/hotel-touraine-opera-paris): parkeren in de buurt, € 19 per dag
-- [Rochester Champs Elysees](https://boutiqo.co/nl/hotels/rochester-champs-elysees-paris): parkeren in de buurt, € 25 per dag
 - [Hotel West-End](https://boutiqo.co/nl/hotels/hotel-west-end-paris): parkeren in de buurt, € 29,05 per dag
 - [Hôtel Elysées Régencia](https://boutiqo.co/nl/hotels/hotel-elysees-regencia-paris): parkeren in de buurt, op 50 m, € 35 per dag
 - [Hotel Mademoiselle](https://boutiqo.co/nl/hotels/hotel-mademoiselle-paris): parkeren in de buurt, op 100 m, € 39 per dag
@@ -116,6 +115,6 @@ Kamers en prijzen van vandaag in Marseille, met kaart en foto's: https://boutiqo
 
 ## Zo is de lijst gemaakt
 
-Op 24 december 2026 lazen we de websites van kleine hotels. Een hotel staat hier alleen als de eigen website zegt dat parkeren gratis is of de prijs noemt. Nog 85 kleine hotels in Frankrijk bieden parkeren aan zonder de prijs te noemen. Prijzen veranderen, dus vraag het voordat u boekt.
+Op 24 december 2026 lazen we de websites van kleine hotels. Een hotel staat hier alleen als de eigen website zegt dat parkeren gratis is of de prijs noemt. Nog 84 kleine hotels in Frankrijk bieden parkeren aan zonder de prijs te noemen. Prijzen veranderen, dus vraag het voordat u boekt.
 
 Vrij te gebruiken met Boutiqo (https://boutiqo.co) als bron ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl)).
