@@ -242,3 +242,11 @@ Free to use, also commercially, under [CC BY 4.0](https://creativecommons.org/li
 - [Zenodo (permanent copy)](https://doi.org/10.5281/zenodo.25645396)
 
 Made by [Boutiqo](https://boutiqo.co/?utm_source=github&utm_medium=dataset&utm_campaign=open_data_2027), a guide to small hotels in Europe. Boutiqo earns a commission when someone books through its partner links. No hotel paid to be in this data or to be left out. Something wrong? Write to hello@boutiqo.co.
+
+## Alpine Ski-Train Stopovers & Walkable Boutique Hotel GPX Routes (2027)
+
+- **Ski-city stopovers (Jan to Mar 2027):** 30 verified open station-side boutique hotels walking distance from Zurich HB, Geneva-Cornavin, Munich Hbf, Salzburg Hbf, Milano Centrale, and Lyon Part-Dieu: [boutiqo.co/ski-stopovers-2027](https://boutiqo.co/ski-stopovers-2027?utm_source=github&utm_medium=open-data&utm_campaign=ski-stopovers-2027)
+- **Walkable European Boutique Hotel Quarter Routes (Komoot + GPX):**
+  - Paris (Le Marais, Louvre, 8e): [Komoot Route](https://www.komoot.com/tour/3443518513) · [Paris Atlas](https://boutiqo.co/cities/paris)
+  - London (Marylebone to Soho): [Komoot Route](https://www.komoot.com/tour/3443521516) · [London Atlas](https://boutiqo.co/cities/london)
+  - Rome (Piazza del Popolo to Palatine): [Komoot Route](https://www.komoot.com/tour/3443524984) · [Rome Atlas](https://boutiqo.co/cities/rome)
