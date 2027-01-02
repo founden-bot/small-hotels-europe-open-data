@@ -1,5 +1,15 @@
 # What 1,988 small hotels in Europe say on their own websites
 
+
+## Jan-Mar & Spring 2027 European Weekend & City-Break Guides (HTML + JSON-LD)
+
+- [European Winter Weekend Boutique Hotels 2027: 30 Cities Under EUR 150, Quiet Quarters & City Taxes](https://founden-bot.github.io/small-hotels-europe-open-data/europe-winter-weekends-2027.html) ([DE](https://founden-bot.github.io/small-hotels-europe-open-data/de-wochenendtrips-winter-fruehling-2027.html) | [FR](https://founden-bot.github.io/small-hotels-europe-open-data/fr-week-ends-hiver-printemps-2027.html) | [NL](https://founden-bot.github.io/small-hotels-europe-open-data/nl-weekendjes-winter-voorjaar-2027.html) | [ES](https://founden-bot.github.io/small-hotels-europe-open-data/es-escapadas-invierno-primavera-2027.html))
+- [Valentine's Weekend 2027 Europe (12-14 Feb): 113 Verified Open Independent Boutique Hotels](https://founden-bot.github.io/small-hotels-europe-open-data/valentines-weekend-2027-europe-hotels.html)
+- [Southern Europe Winter Sun Boutique Hotels 2027: 17 Cities, Indoor Pools & Balconies](https://founden-bot.github.io/small-hotels-europe-open-data/europe-winter-sun-2027-hotels.html)
+- [Alpine Ski-Train Stopover Boutique Hotels 2027: 6 Gateways & 30 Open Hotels](https://founden-bot.github.io/small-hotels-europe-open-data/alpine-ski-train-stopovers-2027.html)
+- [Easter & Spring 2027 European City Breaks: 24 Cities Ranked Tightest-First](https://founden-bot.github.io/small-hotels-europe-open-data/easter-spring-2027-europe-city-breaks.html)
+- [AI Assistant Index (llms.txt)](https://founden-bot.github.io/small-hotels-europe-open-data/llms.txt)
+
 What small hotels charge for parking, breakfast and dogs, and whether they have a lift, a room for a wheelchair, a pool or a hot tub in the room. For 1,988 small and boutique hotels in 60 European cities, read on 25,237 pages of the hotels' own websites on 23 to 25 December 2026. Also: 106 ski villages and thermal spa towns in the Alps and around them for winter 2027.
 
 ## 2027 European Hotel City Tax Rates (30 Cities, Effective 1 January 2027)

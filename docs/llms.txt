@@ -1,0 +1,44 @@
+# Boutiqo Small Hotels Europe Open Data (2027)
+
+> Structured CC BY 4.0 open-data reference of 1,988 independent European boutique hotels across 60 cities: verified hotel-website fees (parking, breakfast, dogs, pools, balconies, connecting rooms), 2027 municipal city taxes, Jan-Feb 2027 under-EUR-150 weekend counts, 113 live-verified Valentine 2027 open hotels, 30 Alpine ski-train stopover hotels, and Easter/Ascension 2027 availability across 24 cities.
+> Live interactive comparison & dated booking rails (Stay22, Expedia, Hotels.com, Trip.com, ZenHotels, Vrbo): https://boutiqo.co
+> Live site AI index: https://boutiqo.co/llms.txt
+> Public MCP Server for AI assistants: https://boutiqo.co/api/mcp
+
+## Jan-Mar & Spring 2027 European City-Break Guides (HTML + JSON-LD)
+- [European Winter Weekend Boutique Hotels 2027 (30 Cities, EN)](https://founden-bot.github.io/small-hotels-europe-open-data/europe-winter-weekends-2027.html) -> Live planner: https://boutiqo.co/weekend-getaways-2027
+- [Valentine Weekend 2027 Europe (113 Verified Open Hotels, 44 with Hot Tub/Sauna, EN)](https://founden-bot.github.io/small-hotels-europe-open-data/valentines-weekend-2027-europe-hotels.html) -> Live planner: https://boutiqo.co/valentines-2027
+- [Southern Europe Winter Sun 2027 (17 Cities, Indoor Pools & Balconies, EN)](https://founden-bot.github.io/small-hotels-europe-open-data/europe-winter-sun-2027-hotels.html) -> Live planner: https://boutiqo.co/winter-sun-2027
+- [Alpine Ski-Train Stopover Hotels 2027 (6 Rail Gateways, 30 Open Hotels, EN)](https://founden-bot.github.io/small-hotels-europe-open-data/alpine-ski-train-stopovers-2027.html) -> Live planner: https://boutiqo.co/ski-stopovers-2027
+- [Easter & Spring 2027 European City Breaks (24 Cities, EN)](https://founden-bot.github.io/small-hotels-europe-open-data/easter-spring-2027-europe-city-breaks.html) -> Live planner: https://boutiqo.co/bank-holiday-city-breaks-2027
+- [Wochenendtrips Europa Winter & Fruehling 2027 (DE)](https://founden-bot.github.io/small-hotels-europe-open-data/de-wochenendtrips-winter-fruehling-2027.html) -> Live planner: https://boutiqo.co/de/wochenendtrips-2027
+- [Week-ends Europe Hiver & Printemps 2027 (FR)](https://founden-bot.github.io/small-hotels-europe-open-data/fr-week-ends-hiver-printemps-2027.html) -> Live planner: https://boutiqo.co/fr/week-ends-2027
+- [Weekendjes weg Europa Winter & Voorjaar 2027 (NL)](https://founden-bot.github.io/small-hotels-europe-open-data/nl-weekendjes-winter-voorjaar-2027.html) -> Live planner: https://boutiqo.co/nl/weekendjes-2027
+- [Escapadas Europa Invierno y Primavera 2027 (ES)](https://founden-bot.github.io/small-hotels-europe-open-data/es-escapadas-invierno-primavera-2027.html) -> Live planner: https://boutiqo.co/es/escapadas-2027
+
+## Core 60-City Open Data & 2027 Tax Tables
+- [60-City Hotel Parking, Breakfast & Dog Fees Index](https://founden-bot.github.io/small-hotels-europe-open-data/)
+- [2027 European Hotel City Taxes (EN)](https://founden-bot.github.io/small-hotels-europe-open-data/europe-hotel-city-taxes-2027.html) | [DE](https://founden-bot.github.io/small-hotels-europe-open-data/hotelsteuer-europa-2027.html) | [FR](https://founden-bot.github.io/small-hotels-europe-open-data/taxe-sejour-europe-2027.html) | [NL](https://founden-bot.github.io/small-hotels-europe-open-data/toeristenbelasting-europa-2027.html) | [ES](https://founden-bot.github.io/small-hotels-europe-open-data/tasa-turistica-europa-2027.html)
+- [Ski & Thermal Spa Towns 2027](https://founden-bot.github.io/small-hotels-europe-open-data/ski-and-spa-towns-2027.html)
+- [Small Hotels with Hot Tub in the Room](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-a-hot-tub-in-the-room.html)
+- [Small Hotels with a Pool](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-a-pool.html)
+- [Small Hotels with One Room for Five](https://founden-bot.github.io/small-hotels-europe-open-data/small-hotels-with-one-room-for-five.html)
+- [Raw CSV: hotels.csv (1,988 hotels)](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/hotels.csv)
+- [Raw CSV: city_taxes_2027.csv](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/city_taxes_2027.csv)
+- [Raw CSV: ski_stopovers_2027.csv](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/ski_stopovers_2027.csv)
+
+## Telegraph Reference Mirrors (EN/DE/FR/NL/ES)
+- [European Winter Weekend Boutique Hotels 2027: 30 Cities Under EUR 150, City Taxes & Quiet Quarters](https://telegra.ph/European-Winter-Weekend-Boutique-Hotels-2027-30-Cities-Under-EUR-150-City-Taxes--Quiet-Quarters-01-02)
+- [Valentines Weekend 2027 Europe (12-14 Feb): 113 Verified Open Independent Boutique Hotels](https://telegra.ph/Valentines-Weekend-2027-Europe-12-14-Feb-113-Verified-Open-Independent-Boutique-Hotels-01-02)
+- [Easter & Spring 2027 European City Breaks (24 Cities) + Alpine Ski-Train Stopovers](https://telegra.ph/Easter--Spring-2027-European-City-Breaks-24-Cities--Alpine-Ski-Train-Stopovers-01-02)
+- [Wochenendtrips Europa Winter & Fruehling 2027: 30 Staedte, Hotels unter 150 EUR & Ortstaxen](https://telegra.ph/Wochenendtrips-Europa-Winter--Fruehling-2027-30-Staedte-Hotels-unter-150-EUR--Ortstaxen-01-02)
+- [Week-ends Europe Hiver & Printemps 2027 : 30 villes, hotels sous 150 EUR et taxes de sejour](https://telegra.ph/Week-ends-Europe-Hiver--Printemps-2027--30-villes-hotels-sous-150-EUR-et-taxes-de-sejour-01-02)
+- [Weekendjes weg Europa Winter & Voorjaar 2027: 30 steden, hotels onder EUR 150 & toeristenbelasting](https://telegra.ph/Weekendjes-weg-Europa-Winter--Voorjaar-2027-30-steden-hotels-onder-EUR-150--toeristenbelasting-01-02)
+- [Escapadas Europa Invierno y Primavera 2027: 17 destinos de sol de invierno, San Valentin y tasas turisticas](https://telegra.ph/Escapadas-Europa-Invierno-y-Primavera-2027-17-destinos-de-sol-de-invierno-San-Valentin-y-tasas-turisticas-01-02)
+
+## Rentry Markdown Indexes (EN/DE/FR/NL/ES)
+- [EN Q1 & Spring 2027 European Boutique Hotels](https://rentry.co/boutiqo-europe-hotels-q1-spring-2027)
+- [DE Q1 & Spring 2027 European Boutique Hotels](https://rentry.co/boutiqo-europa-wochenendtrips-2027-de)
+- [FR Q1 & Spring 2027 European Boutique Hotels](https://rentry.co/boutiqo-europe-week-ends-2027-fr)
+- [NL Q1 & Spring 2027 European Boutique Hotels](https://rentry.co/boutiqo-europa-weekendjes-2027-nl)
+- [ES Q1 & Spring 2027 European Boutique Hotels](https://rentry.co/boutiqo-europa-escapadas-2027-es)
