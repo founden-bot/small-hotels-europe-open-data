@@ -49,3 +49,7 @@
 - French (Saint-Valentin 2027): https://founden-bot.github.io/small-hotels-europe-open-data/fr-saint-valentin-2027-itineraries.html
 - Dutch (Valentijnsdag 2027): https://founden-bot.github.io/small-hotels-europe-open-data/nl-valentijnsdag-2027-itineraries.html
 - Live 30-city comparison & booking hub on Boutiqo: https://boutiqo.co/valentines-2027
+
+## January 2027 Neighborhood Matcher & 300-Quarter 2027 City Tax Dataset
+- [January 2027 European Boutique Hotel Neighborhood Matcher & 2027 City Tax Guide](https://founden-bot.github.io/small-hotels-europe-open-data/january-2027-neighborhood-matcher.html): 60 European cities, 300 mapped municipal quarters, Amsterdam 16% / Paris EUR 8.45 / Barcelona EUR 8.40 / Rome EUR 7.50 2027 municipal hotel taxes, linked to live interactive matcher at https://boutiqo.co/weekend-matcher
+- [300 European Boutique Hotel Quarters & 2027 City Taxes CSV](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/datasets/europe_300_quarters_2027_city_taxes.csv)
