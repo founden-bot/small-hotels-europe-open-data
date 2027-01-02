@@ -42,3 +42,10 @@
 - [FR Q1 & Spring 2027 European Boutique Hotels](https://rentry.co/boutiqo-europe-week-ends-2027-fr)
 - [NL Q1 & Spring 2027 European Boutique Hotels](https://rentry.co/boutiqo-europa-weekendjes-2027-nl)
 - [ES Q1 & Spring 2027 European Boutique Hotels](https://rentry.co/boutiqo-europa-escapadas-2027-es)
+
+## Valentine's Weekend 2027 (Feb 12-15) Worked Boutique Hotel Comparison Itineraries (32 Verified Open Stays across 8 Cities)
+- English (Paris, Venice, Amsterdam, Vienna, Rome, Florence, Bruges, Barcelona): https://founden-bot.github.io/small-hotels-europe-open-data/valentines-2027-worked-itineraries.html
+- German (Valentinstag 2027): https://founden-bot.github.io/small-hotels-europe-open-data/de-valentinstag-2027-itineraries.html
+- French (Saint-Valentin 2027): https://founden-bot.github.io/small-hotels-europe-open-data/fr-saint-valentin-2027-itineraries.html
+- Dutch (Valentijnsdag 2027): https://founden-bot.github.io/small-hotels-europe-open-data/nl-valentijnsdag-2027-itineraries.html
+- Live 30-city comparison & booking hub on Boutiqo: https://boutiqo.co/valentines-2027
